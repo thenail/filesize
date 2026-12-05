@@ -23,7 +23,7 @@
 
 ## Install
 
-From the Microsoft Store, or the installer from the latest build:
+From the Microsoft Store, or the installer from the [latest release](https://github.com/thenail/filesize/releases/latest):
 
 | Your PC | File |
 | --- | --- |

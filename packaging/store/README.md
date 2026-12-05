@@ -26,7 +26,7 @@ Packaged, the app's settings and saved scans go where Windows keeps a package's 
 
 ## First submission
 
-1. Build both packages, or take the `store` artifact of the latest pipeline run.
+1. Build both packages, or take the `store` artifact of the latest [Build](https://github.com/thenail/filesize/actions/workflows/build.yml) run.
 2. Start a submission:
    - **Pricing and availability**: Free.
    - **Properties**: category *Utilities & tools*. Privacy policy URL: `https://thenail.github.io/filesize/#privacy`. Website: `https://thenail.github.io/filesize/`. Support: `https://github.com/thenail/filesize/issues`. That repository holds only the website, in `docs/`; the source stays on Azure DevOps.
