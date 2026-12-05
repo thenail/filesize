@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  "app": the app's own binaries, for both platforms, as the workflow uploads
+  them (build/<Platform>/Release/...). Signed before the installers, zips and
+  Store packages are made from them. The workflow passes the version.
+-->
+<artifact-configuration xmlns="http://signpath.io/artifact-configuration/v1">
+  <parameters>
+    <parameter name="version" required="true" />
+  </parameters>
+  <zip-file>
+    <pe-file-set product-name="File Size" product-version="${version}">
+      <include path="x64/Release/FileSize/FileSize.exe" />
+      <include path="x64/Release/FileSize/filesize-mcp.exe" />
+      <include path="x64/Release/FileSize/FileSizeShell.dll" />
+      <include path="ARM64/Release/FileSize/FileSize.exe" />
+      <include path="ARM64/Release/FileSize/filesize-mcp.exe" />
+      <include path="ARM64/Release/FileSize/FileSizeShell.dll" />
+      <for-each>
+        <authenticode-sign />
+      </for-each>
+    </pe-file-set>
+  </zip-file>
+</artifact-configuration>

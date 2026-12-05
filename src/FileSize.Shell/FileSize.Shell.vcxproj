@@ -78,6 +78,9 @@
     <ClCompile Include="OpenCommand.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ResourceCompile Include="FileSize.Shell.rc" />
+  </ItemGroup>
+  <ItemGroup>
     <ClInclude Include="MenuTitles.h" />
   </ItemGroup>
   <ItemGroup>

@@ -75,6 +75,9 @@
     <ClCompile Include="Main.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ResourceCompile Include="FileSize.Mcp.rc" />
+  </ItemGroup>
+  <ItemGroup>
     <ProjectReference Include="..\FileSize.Core\FileSize.Core.vcxproj">
       <Project>{3C5E7A91-2B4D-4F6A-8C1E-9D0B2A4C6E81}</Project>
     </ProjectReference>
