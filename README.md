@@ -23,7 +23,7 @@
 
 ## Install
 
-From the Microsoft Store, or the installer from the [latest release](https://github.com/thenail/filesize/releases/latest):
+From the [Microsoft Store](https://apps.microsoft.com/detail/9P0FSLPLM85S) (or `winget install 9P0FSLPLM85S`), or the installer from the [latest release](https://github.com/thenail/filesize/releases/latest):
 
 | Your PC | File |
 | --- | --- |
