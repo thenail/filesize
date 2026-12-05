@@ -97,3 +97,7 @@ File Size does not collect any data. It has no account, no analytics and no trac
 ## License
 
 [MIT](LICENSE)
+
+## Code signing policy
+
+See [the website](https://thenail.github.io/filesize/#code-signing).
