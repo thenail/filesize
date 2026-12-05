@@ -1,0 +1,41 @@
+# Builds both platforms, runs the tests, and makes the installers, the zips
+# and the Microsoft Store packages, as the pipeline's three artifacts.
+#
+# build.ps1 picks the newest Visual Studio on the agent. The project builds
+# with Visual Studio 2022 (v143) as well as 2026 (v145); the agent image below
+# needs one of them with the C++ desktop workload and the Windows App SDK C++
+# component.
+
+trigger:
+  branches:
+    include: [main]
+  tags:
+    include: ['v*']
+
+pr:
+  branches:
+    include: [main]
+
+pool:
+  vmImage: windows-latest
+
+steps:
+  - checkout: self
+
+  - pwsh: .\build.ps1 -Configuration Release -Platform x64
+    displayName: Build and test x64
+
+  - pwsh: .\build.ps1 -Configuration Release -Platform ARM64
+    displayName: Build ARM64
+
+  - pwsh: |
+      .\build.ps1 -Platform x64 -Installer -Zip -Store -SkipBuild
+      .\build.ps1 -Platform ARM64 -Installer -Zip -Store -SkipBuild
+    displayName: Make the installers, zips and Store packages
+
+  - publish: build/installer
+    artifact: installers
+  - publish: build/zip
+    artifact: zips
+  - publish: build/store
+    artifact: store

@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from tools\strings.json by tools\Generate-Strings.ps1: edit that, not this. -->
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>Параметры</value>
+  </data>
+  <data name="DrivesGroup.Text" xml:space="preserve">
+    <value>Диски</value>
+  </data>
+  <data name="OtherDrivesCard.Header" xml:space="preserve">
+    <value>Съемные и сетевые диски</value>
+  </data>
+  <data name="OtherDrivesCard.Description" xml:space="preserve">
+    <value>Показывать USB-накопители, карты памяти и сетевые диски, а не только диски этого компьютера. Они сканируются при открытии.</value>
+  </data>
+  <data name="OtherDrives.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Съемные и сетевые диски</value>
+  </data>
+  <data name="ScansGroup.Text" xml:space="preserve">
+    <value>Сохраненные сканирования</value>
+  </data>
+  <data name="SavedScansCard.Header" xml:space="preserve">
+    <value>Удалить сохраненные сканирования</value>
+  </data>
+  <data name="SavedScansCard.Description" xml:space="preserve">
+    <value>File Size хранит последнее сканирование каждого диска на этом компьютере и поэтому сразу открывается с результатами.</value>
+  </data>
+  <data name="ClearScansButton.Content" xml:space="preserve">
+    <value>Удалить</value>
+  </data>
+  <data name="AboutGroup.Text" xml:space="preserve">
+    <value>О программе</value>
+  </data>
+  <data name="PrivacyCard.Header" xml:space="preserve">
+    <value>Конфиденциальность</value>
+  </data>
+  <data name="PrivacyCard.Description" xml:space="preserve">
+    <value>File Size не собирает никаких данных и никуда ничего не отправляет.</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>Вкл.</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Откл.</value>
+  </data>
+  <data name="OpenInFileSize" xml:space="preserve">
+    <value>Открыть в File Size</value>
+  </data>
+  <data name="SuggestLooking" xml:space="preserve">
+    <value>Просмотр дисков…</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>Выбрать все</value>
+  </data>
+  <data name="RecycleWithSize" xml:space="preserve">
+    <value>Переместить {0} в корзину</value>
+  </data>
+  <data name="DoneRecycled" xml:space="preserve">
+    <value>{0} перемещено в корзину. Место освободится, когда корзина будет очищена.</value>
+  </data>
+  <data name="DoneDeleted" xml:space="preserve">
+    <value>Освобождено {0}.</value>
+  </data>
+  <data name="EmptyRecycleBin" xml:space="preserve">
+    <value>Очистить корзину</value>
+  </data>
+  <data name="SuggestCleanup" xml:space="preserve">
+    <value>Кэш и временные файлы</value>
+  </data>
+  <data name="SuggestCleanupTip" xml:space="preserve">
+    <value>Временные файлы, кэш, отчеты о сбоях, старые установщики в папке «Загрузки» и результаты сборки проектов, которые не трогали три месяца. То, чему они нужны, создаст или скачает их заново.</value>
+  </data>
+  <data name="SuggestDuplicates" xml:space="preserve">
+    <value>Дубликаты и образы дисков</value>
+  </data>
+  <data name="SuggestDuplicatesTip" xml:space="preserve">
+    <value>Копии одного и того же большого файла, кроме одной, и образы дисков, не использовавшиеся полгода. Просмотрите их перед удалением.</value>
+  </data>
+  <data name="SuggestOld" xml:space="preserve">
+    <value>Большие файлы, не изменявшиеся годами</value>
+  </data>
+  <data name="SuggestOldTip" xml:space="preserve">
+    <value>Файлы размером от 100 МБ, не изменявшиеся два года. Только вы знаете, нужны ли они еще.</value>
+  </data>
+  <data name="SuggestNothingText" xml:space="preserve">
+    <value>На просканированных дисках нет ничего для этого списка.</value>
+  </data>
+  <data name="NoteTemp" xml:space="preserve">
+    <value>Временный файл</value>
+  </data>
+  <data name="NoteCache" xml:space="preserve">
+    <value>Кэш {0}, заполняется заново при необходимости</value>
+  </data>
+  <data name="NoteCrashDumps" xml:space="preserve">
+    <value>Отчеты о сбоях</value>
+  </data>
+  <data name="NoteBuild" xml:space="preserve">
+    <value>Результат сборки {0}, без изменений с {1}</value>
+  </data>
+  <data name="NoteInstaller" xml:space="preserve">
+    <value>Установщик, скачан {0}</value>
+  </data>
+  <data name="NoteDuplicate" xml:space="preserve">
+    <value>Совпадает с {0}, который сохраняется</value>
+  </data>
+  <data name="NoteDiskImage" xml:space="preserve">
+    <value>Образ диска, без изменений с {0}</value>
+  </data>
+  <data name="NoteOld" xml:space="preserve">
+    <value>Без изменений с {0}</value>
+  </data>
+  <data name="TagCache" xml:space="preserve">
+    <value>Кэш {0}</value>
+  </data>
+  <data name="TagBuild" xml:space="preserve">
+    <value>Результат сборки {0}</value>
+  </data>
+  <data name="TagInstaller" xml:space="preserve">
+    <value>Установщик</value>
+  </data>
+  <data name="TagDuplicate" xml:space="preserve">
+    <value>Копия</value>
+  </data>
+  <data name="TagDiskImage" xml:space="preserve">
+    <value>Образ диска</value>
+  </data>
+  <data name="GroupAi" xml:space="preserve">
+    <value>Предложено приложением ИИ</value>
+  </data>
+  <data name="DeletingCount" xml:space="preserve">
+    <value>Удаление… пока {0} файлов</value>
+  </data>
+  <data name="GroupWorth" xml:space="preserve">
+    <value>Предложено в {0}</value>
+  </data>
+  <data name="WorthHere" xml:space="preserve">
+    <value>{0} в {1} можно удалить</value>
+  </data>
+  <data name="WorthSelect" xml:space="preserve">
+    <value>Выбрать все</value>
+  </data>
+  <data name="WorthShow" xml:space="preserve">
+    <value>Показать</value>
+  </data>
+  <data name="WorthInside" xml:space="preserve">
+    <value>{0} можно очистить внутри</value>
+  </data>
+  <data name="WorthTitle" xml:space="preserve">
+    <value>Можно удалить</value>
+  </data>
+  <data name="WorthTip" xml:space="preserve">
+    <value>Что списки под дисками нашли в {0}, с причиной для каждого элемента.</value>
+  </data>
+  <data name="SuggestRecycle" xml:space="preserve">
+    <value>Корзина</value>
+  </data>
+  <data name="SuggestRecycleTip" xml:space="preserve">
+    <value>То, что вы удаляете в корзину, занимает место, пока корзина не очищена. При очистке всё её содержимое удаляется безвозвратно.</value>
+  </data>
+  <data name="SuggestDownloads" xml:space="preserve">
+    <value>Старые загрузки</value>
+  </data>
+  <data name="SuggestDownloadsTip" xml:space="preserve">
+    <value>Файлы и папки размером от 1 МБ в папке «Загрузки», не изменявшиеся три месяца.</value>
+  </data>
+  <data name="SuggestWindows" xml:space="preserve">
+    <value>Остатки Windows</value>
+  </data>
+  <data name="SuggestWindowsTip" xml:space="preserve">
+    <value>Предыдущая Windows после обновления, загрузки установленных обновлений и аварийные дампы. Для их удаления Windows запросит права администратора.</value>
+  </data>
+  <data name="SuggestVersions" xml:space="preserve">
+    <value>Старые версии приложений</value>
+  </data>
+  <data name="SuggestVersionsTip" xml:space="preserve">
+    <value>Старые версии SDK и инструментов рядом с новейшей, старые резервные копии телефона и редакторы Unity, которые не использует ни один из ваших проектов.</value>
+  </data>
+  <data name="NoteDownload" xml:space="preserve">
+    <value>В «Загрузках», без изменений с {0}</value>
+  </data>
+  <data name="TagWindowsOld" xml:space="preserve">
+    <value>Предыдущая Windows</value>
+  </data>
+  <data name="NoteWindowsOld" xml:space="preserve">
+    <value>Windows до последнего обновления. Без неё вернуться уже не получится.</value>
+  </data>
+  <data name="TagUpgrade" xml:space="preserve">
+    <value>Файлы обновления</value>
+  </data>
+  <data name="NoteUpgrade" xml:space="preserve">
+    <value>Файлы, оставшиеся после обновления Windows</value>
+  </data>
+  <data name="TagUpdateCache" xml:space="preserve">
+    <value>Загрузка обновления</value>
+  </data>
+  <data name="NoteUpdateCache" xml:space="preserve">
+    <value>Загруженное обновление Windows; при необходимости Windows скачает его снова</value>
+  </data>
+  <data name="TagDelivery" xml:space="preserve">
+    <value>Обмен обновлениями</value>
+  </data>
+  <data name="NoteDelivery" xml:space="preserve">
+    <value>Обновления, хранящиеся для раздачи другим компьютерам</value>
+  </data>
+  <data name="TagSystemDump" xml:space="preserve">
+    <value>Аварийный дамп</value>
+  </data>
+  <data name="NoteSystemDump" xml:space="preserve">
+    <value>Записан Windows при сбое, для устранения неполадок</value>
+  </data>
+  <data name="TagOlderVersion" xml:space="preserve">
+    <value>Старая версия</value>
+  </data>
+  <data name="NoteOlderVersion" xml:space="preserve">
+    <value>Старая версия; {0} новее и остаётся</value>
+  </data>
+  <data name="TagUnusedEditor" xml:space="preserve">
+    <value>Не используется проектами</value>
+  </data>
+  <data name="NoteUnusedEditor" xml:space="preserve">
+    <value>Unity {0}: ни один из ваших проектов на просканированных дисках не использует этот редактор</value>
+  </data>
+  <data name="TagBackup" xml:space="preserve">
+    <value>Старая резервная копия</value>
+  </data>
+  <data name="NoteBackup" xml:space="preserve">
+    <value>Резервная копия телефона от {0}; более новая остаётся</value>
+  </data>
+  <data name="TagRecycled" xml:space="preserve">
+    <value>Удалено {0}</value>
+  </data>
+  <data name="NoteRecycled" xml:space="preserve">
+    <value>Удалено {0}, из {1}</value>
+  </data>
+  <data name="Cleared" xml:space="preserve">
+    <value>Удалено</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Версия {0}</value>
+  </data>
+  <data name="DriveUsed" xml:space="preserve">
+    <value>Занято {0} из {1}</value>
+  </data>
+  <data name="DriveFree" xml:space="preserve">
+    <value>Свободно {0}</value>
+  </data>
+  <data name="StatusShowingSaved" xml:space="preserve">
+    <value>Показано последнее сканирование от {0}</value>
+  </data>
+  <data name="StatusLoading" xml:space="preserve">
+    <value>Открытие последнего сканирования…</value>
+  </data>
+  <data name="StatusScanned" xml:space="preserve">
+    <value>Просканировано {0}</value>
+  </data>
+  <data name="StatusWatching" xml:space="preserve">
+    <value>Обновляется при изменении файлов</value>
+  </data>
+  <data name="StatusNotScanned" xml:space="preserve">
+    <value>Еще не сканировался</value>
+  </data>
+  <data name="Unreadable" xml:space="preserve">
+    <value>{0} занятого места приходится на системные файлы и папки, которые File Size не может открыть.</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Остановить</value>
+  </data>
+  <data name="ScanAgain" xml:space="preserve">
+    <value>Сканировать снова</value>
+  </data>
+  <data name="Scan" xml:space="preserve">
+    <value>Сканировать</value>
+  </data>
+  <data name="TodayAt" xml:space="preserve">
+    <value>сегодня в {0}</value>
+  </data>
+  <data name="Percent" xml:space="preserve">
+    <value>{0} %</value>
+  </data>
+  <data name="ColName" xml:space="preserve">
+    <value>Имя</value>
+  </data>
+  <data name="ColOnDisk" xml:space="preserve">
+    <value>На диске</value>
+  </data>
+  <data name="ColShare" xml:space="preserve">
+    <value>Доля</value>
+  </data>
+  <data name="ColSize" xml:space="preserve">
+    <value>Размер</value>
+  </data>
+  <data name="ColFiles" xml:space="preserve">
+    <value>Файлы</value>
+  </data>
+  <data name="ColFolders" xml:space="preserve">
+    <value>Папки</value>
+  </data>
+  <data name="ColModified" xml:space="preserve">
+    <value>Дата изменения</value>
+  </data>
+  <data name="Link" xml:space="preserve">
+    <value>Ссылка</value>
+  </data>
+  <data name="NoAccess" xml:space="preserve">
+    <value>Нет доступа</value>
+  </data>
+  <data name="MoreItems" xml:space="preserve">
+    <value>Еще {0} ({1})</value>
+  </data>
+  <data name="FirstScan" xml:space="preserve">
+    <value>Этот диск сканируется впервые. На большом диске это займет несколько минут; после этого File Size будет сразу открываться с результатами.</value>
+  </data>
+  <data name="EmptyFolder" xml:space="preserve">
+    <value>Эта папка пуста.</value>
+  </data>
+  <data name="MenuOpen" xml:space="preserve">
+    <value>Открыть</value>
+  </data>
+  <data name="MenuShow" xml:space="preserve">
+    <value>Показать в проводнике</value>
+  </data>
+  <data name="OpenInExplorer" xml:space="preserve">
+    <value>Открыть в проводнике</value>
+  </data>
+  <data name="MenuCopyPath" xml:space="preserve">
+    <value>Копировать путь</value>
+  </data>
+  <data name="MenuRecycle" xml:space="preserve">
+    <value>Переместить в корзину</value>
+  </data>
+  <data name="MenuDelete" xml:space="preserve">
+    <value>Удалить навсегда</value>
+  </data>
+  <data name="MenuProperties" xml:space="preserve">
+    <value>Свойства</value>
+  </data>
+  <data name="RefusedTitle" xml:space="preserve">
+    <value>File Size не будет это удалять</value>
+  </data>
+  <data name="RefusedText" xml:space="preserve">
+    <value>«{0}» принадлежит Windows или содержит папки, нужные Windows.</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>ОК</value>
+  </data>
+  <data name="RecycleTitle" xml:space="preserve">
+    <value>Переместить в корзину?</value>
+  </data>
+  <data name="DeleteTitle" xml:space="preserve">
+    <value>Удалить навсегда?</value>
+  </data>
+  <data name="RecycleOne" xml:space="preserve">
+    <value>«{0}» ({1}) будет перемещен в корзину.</value>
+  </data>
+  <data name="DeleteOne" xml:space="preserve">
+    <value>«{0}» ({1}) будет удален. Это действие нельзя отменить.</value>
+  </data>
+  <data name="RecycleMany" xml:space="preserve">
+    <value>Элементы ({0}, {1}) будут перемещены в корзину.</value>
+  </data>
+  <data name="DeleteMany" xml:space="preserve">
+    <value>Элементы ({0}, {1}) будут удалены. Это действие нельзя отменить.</value>
+  </data>
+  <data name="CautionNote" xml:space="preserve">
+    <value>Это часть установленной программы или приложения, которые без этого могут перестать работать.</value>
+  </data>
+  <data name="RecycleButton" xml:space="preserve">
+    <value>Переместить в корзину</value>
+  </data>
+  <data name="DeleteButton" xml:space="preserve">
+    <value>Удалить</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Отмена</value>
+  </data>
+  <data name="ColType" xml:space="preserve">
+    <value>Тип</value>
+  </data>
+  <data name="ChooseColumns" xml:space="preserve">
+    <value>Выбрать столбцы…</value>
+  </data>
+  <data name="ColumnsTitle" xml:space="preserve">
+    <value>Столбцы</value>
+  </data>
+  <data name="ColumnsHint" xml:space="preserve">
+    <value>Отметьте столбцы, которые нужно показать, и расставьте их в нужном порядке.</value>
+  </data>
+  <data name="MoveUp" xml:space="preserve">
+    <value>Вверх</value>
+  </data>
+  <data name="MoveDown" xml:space="preserve">
+    <value>Вниз</value>
+  </data>
+  <data name="FilterPlaceholder" xml:space="preserve">
+    <value>Фильтр по имени или .расширению</value>
+  </data>
+  <data name="FlatList" xml:space="preserve">
+    <value>Все файлы одним списком</value>
+  </data>
+  <data name="NoMatches" xml:space="preserve">
+    <value>Нет совпадений с «{0}».</value>
+  </data>
+  <data name="FlatLargestOnly" xml:space="preserve">
+    <value>Для такой большой папки показаны только {0} самых больших файлов диска.</value>
+  </data>
+  <data name="OfCapacity" xml:space="preserve">
+    <value>из {0}</value>
+  </data>
+  <data name="Scanning" xml:space="preserve">
+    <value>Сканирование</value>
+  </data>
+  <data name="ScanProgress" xml:space="preserve">
+    <value>Пока папок — {0}, файлов — {1}, {2}</value>
+  </data>
+  <data name="LastScanned" xml:space="preserve">
+    <value>Последнее сканирование: {0}</value>
+  </data>
+  <data name="SavedHint" xml:space="preserve">
+    <value>Изменения с тех пор появятся после следующего сканирования</value>
+  </data>
+  <data name="PcFree" xml:space="preserve">
+    <value>Свободно {0} из {1}</value>
+  </data>
+  <data name="SelectedTitle.Text" xml:space="preserve">
+    <value>Выбрано</value>
+  </data>
+  <data name="SelectedEmpty.Text" xml:space="preserve">
+    <value>Отмечайте файлы и папки в таблице - в любой папке, на любом диске - или позвольте приложению ИИ предложить их через MCP-сервер File Size. Кнопка удаления действует только на то, что здесь.</value>
+  </data>
+  <data name="SelectedCount" xml:space="preserve">
+    <value>Элементов: {0}, {1}</value>
+  </data>
+  <data name="ClearSelection" xml:space="preserve">
+    <value>Очистить выбор</value>
+  </data>
+  <data name="RemoveFromSelection" xml:space="preserve">
+    <value>Убрать из выбора</value>
+  </data>
+  <data name="ResizePane" xml:space="preserve">
+    <value>Перетащите, чтобы изменить ширину панели</value>
+  </data>
+  <data name="SelectionPaneTip" xml:space="preserve">
+    <value>Показать или скрыть выбранные элементы</value>
+  </data>
+  <data name="HideSelection" xml:space="preserve">
+    <value>Скрыть</value>
+  </data>
+  <data name="DeleteTooltip" xml:space="preserve">
+    <value>Удалить выбранные элементы: в корзину или навсегда с Shift</value>
+  </data>
+  <data name="ClearShort" xml:space="preserve">
+    <value>Очистить</value>
+  </data>
+  <data name="SelectedCountOne" xml:space="preserve">
+    <value>Элементов: 1, {1}</value>
+  </data>
+</root>

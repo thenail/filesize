@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from tools\strings.json by tools\Generate-Strings.ps1: edit that, not this. -->
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="DrivesGroup.Text" xml:space="preserve">
+    <value>驱动器</value>
+  </data>
+  <data name="OtherDrivesCard.Header" xml:space="preserve">
+    <value>可移动驱动器和网络驱动器</value>
+  </data>
+  <data name="OtherDrivesCard.Description" xml:space="preserve">
+    <value>除了这台电脑自己的驱动器，还显示 U 盘、存储卡和网络驱动器。打开时会进行扫描。</value>
+  </data>
+  <data name="OtherDrives.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>可移动驱动器和网络驱动器</value>
+  </data>
+  <data name="ScansGroup.Text" xml:space="preserve">
+    <value>已保存的扫描</value>
+  </data>
+  <data name="SavedScansCard.Header" xml:space="preserve">
+    <value>清除已保存的扫描</value>
+  </data>
+  <data name="SavedScansCard.Description" xml:space="preserve">
+    <value>File Size 会在这台电脑上保存每个驱动器的上次扫描结果，因此一打开就能看到结果。</value>
+  </data>
+  <data name="ClearScansButton.Content" xml:space="preserve">
+    <value>清除</value>
+  </data>
+  <data name="AboutGroup.Text" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="PrivacyCard.Header" xml:space="preserve">
+    <value>隐私</value>
+  </data>
+  <data name="PrivacyCard.Description" xml:space="preserve">
+    <value>File Size 不收集任何数据，也从不向任何地方发送任何内容。</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>开</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>关</value>
+  </data>
+  <data name="OpenInFileSize" xml:space="preserve">
+    <value>在 File Size 中打开</value>
+  </data>
+  <data name="SuggestLooking" xml:space="preserve">
+    <value>正在检查驱动器…</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>全选</value>
+  </data>
+  <data name="RecycleWithSize" xml:space="preserve">
+    <value>将 {0} 移到回收站</value>
+  </data>
+  <data name="DoneRecycled" xml:space="preserve">
+    <value>已将 {0} 移到回收站。清空回收站后才会释放空间。</value>
+  </data>
+  <data name="DoneDeleted" xml:space="preserve">
+    <value>已释放 {0}。</value>
+  </data>
+  <data name="EmptyRecycleBin" xml:space="preserve">
+    <value>清空回收站</value>
+  </data>
+  <data name="SuggestCleanup" xml:space="preserve">
+    <value>缓存和临时文件</value>
+  </data>
+  <data name="SuggestCleanupTip" xml:space="preserve">
+    <value>临时文件、缓存、崩溃报告、“下载”中的旧安装程序，以及三个月未改动的项目的生成输出。需要它们的程序会重新创建或下载。</value>
+  </data>
+  <data name="SuggestDuplicates" xml:space="preserve">
+    <value>重复文件和磁盘映像</value>
+  </data>
+  <data name="SuggestDuplicatesTip" xml:space="preserve">
+    <value>同一大文件的副本(保留一个)，以及六个月未使用的磁盘映像。删除前请先查看。</value>
+  </data>
+  <data name="SuggestOld" xml:space="preserve">
+    <value>多年未改动的大文件</value>
+  </data>
+  <data name="SuggestOldTip" xml:space="preserve">
+    <value>两年未更改且不小于 100 MB 的文件。它们是否仍然重要，只有你知道。</value>
+  </data>
+  <data name="SuggestNothingText" xml:space="preserve">
+    <value>已扫描的驱动器上没有符合此列表的内容。</value>
+  </data>
+  <data name="NoteTemp" xml:space="preserve">
+    <value>临时文件</value>
+  </data>
+  <data name="NoteCache" xml:space="preserve">
+    <value>{0} 的缓存，需要时会重新填充</value>
+  </data>
+  <data name="NoteCrashDumps" xml:space="preserve">
+    <value>崩溃报告</value>
+  </data>
+  <data name="NoteBuild" xml:space="preserve">
+    <value>{0} 的生成输出，自 {1} 起未更改</value>
+  </data>
+  <data name="NoteInstaller" xml:space="preserve">
+    <value>安装程序，下载于 {0}</value>
+  </data>
+  <data name="NoteDuplicate" xml:space="preserve">
+    <value>与 {0} 相同，保留该文件</value>
+  </data>
+  <data name="NoteDiskImage" xml:space="preserve">
+    <value>磁盘映像，自 {0} 起未更改</value>
+  </data>
+  <data name="NoteOld" xml:space="preserve">
+    <value>自 {0} 起未更改</value>
+  </data>
+  <data name="TagCache" xml:space="preserve">
+    <value>{0} 的缓存</value>
+  </data>
+  <data name="TagBuild" xml:space="preserve">
+    <value>{0} 的生成输出</value>
+  </data>
+  <data name="TagInstaller" xml:space="preserve">
+    <value>安装程序</value>
+  </data>
+  <data name="TagDuplicate" xml:space="preserve">
+    <value>副本</value>
+  </data>
+  <data name="TagDiskImage" xml:space="preserve">
+    <value>磁盘映像</value>
+  </data>
+  <data name="GroupAi" xml:space="preserve">
+    <value>由 AI 应用建议</value>
+  </data>
+  <data name="DeletingCount" xml:space="preserve">
+    <value>正在删除… 已删除 {0} 个文件</value>
+  </data>
+  <data name="GroupWorth" xml:space="preserve">
+    <value>{0} 中的建议</value>
+  </data>
+  <data name="WorthHere" xml:space="preserve">
+    <value>{1} 中有 {0} 可以删除</value>
+  </data>
+  <data name="WorthSelect" xml:space="preserve">
+    <value>全部选择</value>
+  </data>
+  <data name="WorthShow" xml:space="preserve">
+    <value>显示</value>
+  </data>
+  <data name="WorthInside" xml:space="preserve">
+    <value>内含 {0} 可清理</value>
+  </data>
+  <data name="WorthTitle" xml:space="preserve">
+    <value>可以删除的内容</value>
+  </data>
+  <data name="WorthTip" xml:space="preserve">
+    <value>驱动器下方的列表在 {0} 中找到的内容，每项都附有原因。</value>
+  </data>
+  <data name="SuggestRecycle" xml:space="preserve">
+    <value>回收站</value>
+  </data>
+  <data name="SuggestRecycleTip" xml:space="preserve">
+    <value>删除到回收站的内容在清空回收站之前仍会占用空间。清空后，其中的所有内容将被永久删除。</value>
+  </data>
+  <data name="SuggestDownloads" xml:space="preserve">
+    <value>旧的下载</value>
+  </data>
+  <data name="SuggestDownloadsTip" xml:space="preserve">
+    <value>“下载”中三个月未更改、大小为 1 MB 或以上的文件和文件夹。</value>
+  </data>
+  <data name="SuggestWindows" xml:space="preserve">
+    <value>Windows 残留</value>
+  </data>
+  <data name="SuggestWindowsTip" xml:space="preserve">
+    <value>升级后的旧版 Windows、已安装更新的下载文件以及故障转储。删除它们时 Windows 会请求管理员权限。</value>
+  </data>
+  <data name="SuggestVersions" xml:space="preserve">
+    <value>旧版应用</value>
+  </data>
+  <data name="SuggestVersionsTip" xml:space="preserve">
+    <value>与最新版并存的旧版 SDK 和工具、较旧的手机备份，以及你的项目都未使用的 Unity 编辑器。</value>
+  </data>
+  <data name="NoteDownload" xml:space="preserve">
+    <value>位于“下载”，自 {0} 起未更改</value>
+  </data>
+  <data name="TagWindowsOld" xml:space="preserve">
+    <value>旧版 Windows</value>
+  </data>
+  <data name="NoteWindowsOld" xml:space="preserve">
+    <value>上次升级前的 Windows。删除后将无法回退。</value>
+  </data>
+  <data name="TagUpgrade" xml:space="preserve">
+    <value>升级文件</value>
+  </data>
+  <data name="NoteUpgrade" xml:space="preserve">
+    <value>Windows 升级留下的文件</value>
+  </data>
+  <data name="TagUpdateCache" xml:space="preserve">
+    <value>更新下载</value>
+  </data>
+  <data name="NoteUpdateCache" xml:space="preserve">
+    <value>已下载的 Windows 更新；需要时 Windows 会重新下载</value>
+  </data>
+  <data name="TagDelivery" xml:space="preserve">
+    <value>更新共享</value>
+  </data>
+  <data name="NoteDelivery" xml:space="preserve">
+    <value>为与其他电脑共享而保留的更新</value>
+  </data>
+  <data name="TagSystemDump" xml:space="preserve">
+    <value>故障转储</value>
+  </data>
+  <data name="NoteSystemDump" xml:space="preserve">
+    <value>Windows 崩溃时写入，用于排查问题</value>
+  </data>
+  <data name="TagOlderVersion" xml:space="preserve">
+    <value>旧版本</value>
+  </data>
+  <data name="NoteOlderVersion" xml:space="preserve">
+    <value>旧版本；较新的 {0} 会保留</value>
+  </data>
+  <data name="TagUnusedEditor" xml:space="preserve">
+    <value>没有项目使用</value>
+  </data>
+  <data name="NoteUnusedEditor" xml:space="preserve">
+    <value>Unity {0}：已扫描驱动器上的项目都未使用此编辑器</value>
+  </data>
+  <data name="TagBackup" xml:space="preserve">
+    <value>旧备份</value>
+  </data>
+  <data name="NoteBackup" xml:space="preserve">
+    <value>{0} 的手机备份；较新的备份会保留</value>
+  </data>
+  <data name="TagRecycled" xml:space="preserve">
+    <value>删除于 {0}</value>
+  </data>
+  <data name="NoteRecycled" xml:space="preserve">
+    <value>于 {0} 从 {1} 删除</value>
+  </data>
+  <data name="Cleared" xml:space="preserve">
+    <value>已清除</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>版本 {0}</value>
+  </data>
+  <data name="DriveUsed" xml:space="preserve">
+    <value>已用 {0}，共 {1}</value>
+  </data>
+  <data name="DriveFree" xml:space="preserve">
+    <value>可用 {0}</value>
+  </data>
+  <data name="StatusShowingSaved" xml:space="preserve">
+    <value>正在显示上次扫描 ({0})</value>
+  </data>
+  <data name="StatusLoading" xml:space="preserve">
+    <value>正在打开上次扫描…</value>
+  </data>
+  <data name="StatusScanned" xml:space="preserve">
+    <value>扫描时间: {0}</value>
+  </data>
+  <data name="StatusWatching" xml:space="preserve">
+    <value>随文件变化保持最新</value>
+  </data>
+  <data name="StatusNotScanned" xml:space="preserve">
+    <value>尚未扫描</value>
+  </data>
+  <data name="Unreadable" xml:space="preserve">
+    <value>已用空间中有 {0} 位于 File Size 无法打开的系统文件和文件夹中。</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="ScanAgain" xml:space="preserve">
+    <value>重新扫描</value>
+  </data>
+  <data name="Scan" xml:space="preserve">
+    <value>扫描</value>
+  </data>
+  <data name="TodayAt" xml:space="preserve">
+    <value>今天 {0}</value>
+  </data>
+  <data name="Percent" xml:space="preserve">
+    <value>{0}%</value>
+  </data>
+  <data name="ColName" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="ColOnDisk" xml:space="preserve">
+    <value>占用空间</value>
+  </data>
+  <data name="ColShare" xml:space="preserve">
+    <value>占比</value>
+  </data>
+  <data name="ColSize" xml:space="preserve">
+    <value>大小</value>
+  </data>
+  <data name="ColFiles" xml:space="preserve">
+    <value>文件</value>
+  </data>
+  <data name="ColFolders" xml:space="preserve">
+    <value>文件夹</value>
+  </data>
+  <data name="ColModified" xml:space="preserve">
+    <value>修改日期</value>
+  </data>
+  <data name="Link" xml:space="preserve">
+    <value>链接</value>
+  </data>
+  <data name="NoAccess" xml:space="preserve">
+    <value>无法访问</value>
+  </data>
+  <data name="MoreItems" xml:space="preserve">
+    <value>另外 {0} 项 ({1})</value>
+  </data>
+  <data name="FirstScan" xml:space="preserve">
+    <value>正在首次扫描此驱动器。大型驱动器需要几分钟；之后打开 File Size 就能直接看到结果。</value>
+  </data>
+  <data name="EmptyFolder" xml:space="preserve">
+    <value>此文件夹为空。</value>
+  </data>
+  <data name="MenuOpen" xml:space="preserve">
+    <value>打开</value>
+  </data>
+  <data name="MenuShow" xml:space="preserve">
+    <value>在文件资源管理器中显示</value>
+  </data>
+  <data name="OpenInExplorer" xml:space="preserve">
+    <value>在文件资源管理器中打开</value>
+  </data>
+  <data name="MenuCopyPath" xml:space="preserve">
+    <value>复制路径</value>
+  </data>
+  <data name="MenuRecycle" xml:space="preserve">
+    <value>移到回收站</value>
+  </data>
+  <data name="MenuDelete" xml:space="preserve">
+    <value>永久删除</value>
+  </data>
+  <data name="MenuProperties" xml:space="preserve">
+    <value>属性</value>
+  </data>
+  <data name="RefusedTitle" xml:space="preserve">
+    <value>File Size 不会删除此项</value>
+  </data>
+  <data name="RefusedText" xml:space="preserve">
+    <value>“{0}”属于 Windows，或包含 Windows 需要的文件夹。</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="RecycleTitle" xml:space="preserve">
+    <value>移到回收站?</value>
+  </data>
+  <data name="DeleteTitle" xml:space="preserve">
+    <value>永久删除?</value>
+  </data>
+  <data name="RecycleOne" xml:space="preserve">
+    <value>“{0}”({1}) 将被移到回收站。</value>
+  </data>
+  <data name="DeleteOne" xml:space="preserve">
+    <value>“{0}”({1}) 将被删除。此操作无法撤消。</value>
+  </data>
+  <data name="RecycleMany" xml:space="preserve">
+    <value>{0} 个项目 ({1}) 将被移到回收站。</value>
+  </data>
+  <data name="DeleteMany" xml:space="preserve">
+    <value>{0} 个项目 ({1}) 将被删除。此操作无法撤消。</value>
+  </data>
+  <data name="CautionNote" xml:space="preserve">
+    <value>它属于已安装的程序或应用，删除后该程序可能无法正常工作。</value>
+  </data>
+  <data name="RecycleButton" xml:space="preserve">
+    <value>移到回收站</value>
+  </data>
+  <data name="DeleteButton" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="ColType" xml:space="preserve">
+    <value>类型</value>
+  </data>
+  <data name="ChooseColumns" xml:space="preserve">
+    <value>选择列…</value>
+  </data>
+  <data name="ColumnsTitle" xml:space="preserve">
+    <value>列</value>
+  </data>
+  <data name="ColumnsHint" xml:space="preserve">
+    <value>勾选要显示的列，并按需要调整顺序。</value>
+  </data>
+  <data name="MoveUp" xml:space="preserve">
+    <value>上移</value>
+  </data>
+  <data name="MoveDown" xml:space="preserve">
+    <value>下移</value>
+  </data>
+  <data name="FilterPlaceholder" xml:space="preserve">
+    <value>按名称或 .扩展名筛选</value>
+  </data>
+  <data name="FlatList" xml:space="preserve">
+    <value>所有文件显示在一个列表中</value>
+  </data>
+  <data name="NoMatches" xml:space="preserve">
+    <value>没有与“{0}”匹配的项目。</value>
+  </data>
+  <data name="FlatLargestOnly" xml:space="preserve">
+    <value>对于这么大的文件夹，只列出驱动器上最大的 {0} 个文件。</value>
+  </data>
+  <data name="OfCapacity" xml:space="preserve">
+    <value>共 {0}</value>
+  </data>
+  <data name="Scanning" xml:space="preserve">
+    <value>正在扫描</value>
+  </data>
+  <data name="ScanProgress" xml:space="preserve">
+    <value>目前 {0} 个文件夹，{1} 个文件，{2}</value>
+  </data>
+  <data name="LastScanned" xml:space="preserve">
+    <value>上次扫描时间: {0}</value>
+  </data>
+  <data name="SavedHint" xml:space="preserve">
+    <value>此后的更改将在下次扫描后显示</value>
+  </data>
+  <data name="PcFree" xml:space="preserve">
+    <value>可用 {0}，共 {1}</value>
+  </data>
+  <data name="SelectedTitle.Text" xml:space="preserve">
+    <value>已选择</value>
+  </data>
+  <data name="SelectedEmpty.Text" xml:space="preserve">
+    <value>在表中勾选文件和文件夹(任何文件夹、任何驱动器)，或让 AI 应用通过 File Size 的 MCP 服务器提出建议。删除按钮只作用于这里的项目。</value>
+  </data>
+  <data name="SelectedCount" xml:space="preserve">
+    <value>{0} 个项目，{1}</value>
+  </data>
+  <data name="ClearSelection" xml:space="preserve">
+    <value>清除选择</value>
+  </data>
+  <data name="RemoveFromSelection" xml:space="preserve">
+    <value>从选择中移除</value>
+  </data>
+  <data name="ResizePane" xml:space="preserve">
+    <value>拖动以调整窗格宽度</value>
+  </data>
+  <data name="SelectionPaneTip" xml:space="preserve">
+    <value>显示或隐藏所选项目</value>
+  </data>
+  <data name="HideSelection" xml:space="preserve">
+    <value>隐藏</value>
+  </data>
+  <data name="DeleteTooltip" xml:space="preserve">
+    <value>删除所选项目: 移到回收站，或按住 Shift 永久删除</value>
+  </data>
+  <data name="ClearShort" xml:space="preserve">
+    <value>清除</value>
+  </data>
+  <data name="SelectedCountOne" xml:space="preserve">
+    <value>1 个项目，{1}</value>
+  </data>
+</root>

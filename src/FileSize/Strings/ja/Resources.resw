@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from tools\strings.json by tools\Generate-Strings.ps1: edit that, not this. -->
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="DrivesGroup.Text" xml:space="preserve">
+    <value>ドライブ</value>
+  </data>
+  <data name="OtherDrivesCard.Header" xml:space="preserve">
+    <value>リムーバブル ドライブとネットワーク ドライブ</value>
+  </data>
+  <data name="OtherDrivesCard.Description" xml:space="preserve">
+    <value>この PC のドライブに加えて、USB ドライブ、メモリ カード、ネットワーク ドライブも表示します。開いたときにスキャンされます。</value>
+  </data>
+  <data name="OtherDrives.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>リムーバブル ドライブとネットワーク ドライブ</value>
+  </data>
+  <data name="ScansGroup.Text" xml:space="preserve">
+    <value>保存されたスキャン</value>
+  </data>
+  <data name="SavedScansCard.Header" xml:space="preserve">
+    <value>保存されたスキャンを消去</value>
+  </data>
+  <data name="SavedScansCard.Description" xml:space="preserve">
+    <value>File Size は各ドライブの最新のスキャンをこの PC に保存するので、起動するとすぐに結果が表示されます。</value>
+  </data>
+  <data name="ClearScansButton.Content" xml:space="preserve">
+    <value>消去</value>
+  </data>
+  <data name="AboutGroup.Text" xml:space="preserve">
+    <value>バージョン情報</value>
+  </data>
+  <data name="PrivacyCard.Header" xml:space="preserve">
+    <value>プライバシー</value>
+  </data>
+  <data name="PrivacyCard.Description" xml:space="preserve">
+    <value>File Size はデータを一切収集せず、どこにも何も送信しません。</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>オン</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>オフ</value>
+  </data>
+  <data name="OpenInFileSize" xml:space="preserve">
+    <value>File Size で開く</value>
+  </data>
+  <data name="SuggestLooking" xml:space="preserve">
+    <value>ドライブを調べています…</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>すべて選択</value>
+  </data>
+  <data name="RecycleWithSize" xml:space="preserve">
+    <value>{0} をごみ箱に移動</value>
+  </data>
+  <data name="DoneRecycled" xml:space="preserve">
+    <value>{0} をごみ箱に移動しました。ごみ箱を空にすると領域が解放されます。</value>
+  </data>
+  <data name="DoneDeleted" xml:space="preserve">
+    <value>{0} を解放しました。</value>
+  </data>
+  <data name="EmptyRecycleBin" xml:space="preserve">
+    <value>ごみ箱を空にする</value>
+  </data>
+  <data name="SuggestCleanup" xml:space="preserve">
+    <value>キャッシュと一時ファイル</value>
+  </data>
+  <data name="SuggestCleanupTip" xml:space="preserve">
+    <value>一時ファイル、キャッシュ、クラッシュ レポート、ダウンロード フォルダーの古いインストーラー、3 か月間変更のないプロジェクトのビルド出力。必要なものは再作成または再ダウンロードされます。</value>
+  </data>
+  <data name="SuggestDuplicates" xml:space="preserve">
+    <value>重複とディスク イメージ</value>
+  </data>
+  <data name="SuggestDuplicatesTip" xml:space="preserve">
+    <value>同じ大きなファイルのコピー (1 つを除く) と、6 か月間使われていないディスク イメージ。削除する前に確認してください。</value>
+  </data>
+  <data name="SuggestOld" xml:space="preserve">
+    <value>何年も変更のない大きなファイル</value>
+  </data>
+  <data name="SuggestOldTip" xml:space="preserve">
+    <value>2 年間変更されていない 100 MB 以上のファイル。まだ必要かどうかは、あなたにしかわかりません。</value>
+  </data>
+  <data name="SuggestNothingText" xml:space="preserve">
+    <value>スキャンしたドライブには、このリストに該当するものがありません。</value>
+  </data>
+  <data name="NoteTemp" xml:space="preserve">
+    <value>一時ファイル</value>
+  </data>
+  <data name="NoteCache" xml:space="preserve">
+    <value>{0} のキャッシュ (必要に応じて再作成されます)</value>
+  </data>
+  <data name="NoteCrashDumps" xml:space="preserve">
+    <value>クラッシュ レポート</value>
+  </data>
+  <data name="NoteBuild" xml:space="preserve">
+    <value>{0} のビルド出力 ({1} 以降変更なし)</value>
+  </data>
+  <data name="NoteInstaller" xml:space="preserve">
+    <value>インストーラー ({0} にダウンロード)</value>
+  </data>
+  <data name="NoteDuplicate" xml:space="preserve">
+    <value>{0} と同じ内容 (そちらを残します)</value>
+  </data>
+  <data name="NoteDiskImage" xml:space="preserve">
+    <value>ディスク イメージ ({0} 以降変更なし)</value>
+  </data>
+  <data name="NoteOld" xml:space="preserve">
+    <value>{0} 以降変更なし</value>
+  </data>
+  <data name="TagCache" xml:space="preserve">
+    <value>{0} のキャッシュ</value>
+  </data>
+  <data name="TagBuild" xml:space="preserve">
+    <value>{0} のビルド出力</value>
+  </data>
+  <data name="TagInstaller" xml:space="preserve">
+    <value>インストーラー</value>
+  </data>
+  <data name="TagDuplicate" xml:space="preserve">
+    <value>コピー</value>
+  </data>
+  <data name="TagDiskImage" xml:space="preserve">
+    <value>ディスク イメージ</value>
+  </data>
+  <data name="GroupAi" xml:space="preserve">
+    <value>AI アプリからの提案</value>
+  </data>
+  <data name="DeletingCount" xml:space="preserve">
+    <value>削除中… これまでに {0} 個のファイル</value>
+  </data>
+  <data name="GroupWorth" xml:space="preserve">
+    <value>{0} で提案</value>
+  </data>
+  <data name="WorthHere" xml:space="preserve">
+    <value>{1} の {0} は削除できます</value>
+  </data>
+  <data name="WorthSelect" xml:space="preserve">
+    <value>すべて選択</value>
+  </data>
+  <data name="WorthShow" xml:space="preserve">
+    <value>表示</value>
+  </data>
+  <data name="WorthInside" xml:space="preserve">
+    <value>中に {0} 削除可能</value>
+  </data>
+  <data name="WorthTitle" xml:space="preserve">
+    <value>削除できるもの</value>
+  </data>
+  <data name="WorthTip" xml:space="preserve">
+    <value>ドライブの下のリストが {0} で見つけたもの。それぞれに理由が付いています。</value>
+  </data>
+  <data name="SuggestRecycle" xml:space="preserve">
+    <value>ごみ箱</value>
+  </data>
+  <data name="SuggestRecycleTip" xml:space="preserve">
+    <value>ごみ箱に削除したものは、ごみ箱を空にするまで領域を使い続けます。空にすると、中身はすべて完全に削除されます。</value>
+  </data>
+  <data name="SuggestDownloads" xml:space="preserve">
+    <value>古いダウンロード</value>
+  </data>
+  <data name="SuggestDownloadsTip" xml:space="preserve">
+    <value>ダウンロード フォルダー内の 1 MB 以上で、3 か月間変更されていないファイルとフォルダー。</value>
+  </data>
+  <data name="SuggestWindows" xml:space="preserve">
+    <value>Windows の残り物</value>
+  </data>
+  <data name="SuggestWindowsTip" xml:space="preserve">
+    <value>アップグレード後の以前の Windows、インストール済み更新プログラムのダウンロード、クラッシュ ダンプ。削除には管理者の許可が求められます。</value>
+  </data>
+  <data name="SuggestVersions" xml:space="preserve">
+    <value>古いアプリのバージョン</value>
+  </data>
+  <data name="SuggestVersionsTip" xml:space="preserve">
+    <value>最新版と並んで残っている SDK やツールの古いバージョン、古い電話のバックアップ、どのプロジェクトも使っていない Unity エディター。</value>
+  </data>
+  <data name="NoteDownload" xml:space="preserve">
+    <value>ダウンロード内、{0} 以降変更なし</value>
+  </data>
+  <data name="TagWindowsOld" xml:space="preserve">
+    <value>以前の Windows</value>
+  </data>
+  <data name="NoteWindowsOld" xml:space="preserve">
+    <value>前回のアップグレード前の Windows。これがないと元に戻せません。</value>
+  </data>
+  <data name="TagUpgrade" xml:space="preserve">
+    <value>アップグレード ファイル</value>
+  </data>
+  <data name="NoteUpgrade" xml:space="preserve">
+    <value>Windows のアップグレードで残されたファイル</value>
+  </data>
+  <data name="TagUpdateCache" xml:space="preserve">
+    <value>更新プログラムのダウンロード</value>
+  </data>
+  <data name="NoteUpdateCache" xml:space="preserve">
+    <value>ダウンロード済みの Windows 更新プログラム。必要なら Windows が再取得します</value>
+  </data>
+  <data name="TagDelivery" xml:space="preserve">
+    <value>更新プログラムの共有</value>
+  </data>
+  <data name="NoteDelivery" xml:space="preserve">
+    <value>他の PC と共有するために保持されている更新プログラム</value>
+  </data>
+  <data name="TagSystemDump" xml:space="preserve">
+    <value>クラッシュ ダンプ</value>
+  </data>
+  <data name="NoteSystemDump" xml:space="preserve">
+    <value>クラッシュ時に Windows が書き出したトラブルシューティング用のファイル</value>
+  </data>
+  <data name="TagOlderVersion" xml:space="preserve">
+    <value>古いバージョン</value>
+  </data>
+  <data name="NoteOlderVersion" xml:space="preserve">
+    <value>古いバージョンです。新しい {0} は残ります</value>
+  </data>
+  <data name="TagUnusedEditor" xml:space="preserve">
+    <value>どのプロジェクトも使用していません</value>
+  </data>
+  <data name="NoteUnusedEditor" xml:space="preserve">
+    <value>Unity {0}: スキャンしたドライブ上のどのプロジェクトもこのエディターを使用していません</value>
+  </data>
+  <data name="TagBackup" xml:space="preserve">
+    <value>古いバックアップ</value>
+  </data>
+  <data name="NoteBackup" xml:space="preserve">
+    <value>{0} の電話のバックアップ。新しいものは残ります</value>
+  </data>
+  <data name="TagRecycled" xml:space="preserve">
+    <value>{0} に削除</value>
+  </data>
+  <data name="NoteRecycled" xml:space="preserve">
+    <value>{0} に {1} から削除</value>
+  </data>
+  <data name="Cleared" xml:space="preserve">
+    <value>消去しました</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>バージョン {0}</value>
+  </data>
+  <data name="DriveUsed" xml:space="preserve">
+    <value>{1} 中 {0} 使用</value>
+  </data>
+  <data name="DriveFree" xml:space="preserve">
+    <value>空き {0}</value>
+  </data>
+  <data name="StatusShowingSaved" xml:space="preserve">
+    <value>前回 ({0}) のスキャンを表示しています</value>
+  </data>
+  <data name="StatusLoading" xml:space="preserve">
+    <value>前回のスキャンを開いています…</value>
+  </data>
+  <data name="StatusScanned" xml:space="preserve">
+    <value>スキャン日時: {0}</value>
+  </data>
+  <data name="StatusWatching" xml:space="preserve">
+    <value>ファイルの変更に合わせて最新の状態に保たれます</value>
+  </data>
+  <data name="StatusNotScanned" xml:space="preserve">
+    <value>まだスキャンされていません</value>
+  </data>
+  <data name="Unreadable" xml:space="preserve">
+    <value>使用領域のうち {0} は、File Size が開けないシステム ファイルとフォルダーにあります。</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="ScanAgain" xml:space="preserve">
+    <value>再スキャン</value>
+  </data>
+  <data name="Scan" xml:space="preserve">
+    <value>スキャン</value>
+  </data>
+  <data name="TodayAt" xml:space="preserve">
+    <value>今日 {0}</value>
+  </data>
+  <data name="Percent" xml:space="preserve">
+    <value>{0}%</value>
+  </data>
+  <data name="ColName" xml:space="preserve">
+    <value>名前</value>
+  </data>
+  <data name="ColOnDisk" xml:space="preserve">
+    <value>ディスク上のサイズ</value>
+  </data>
+  <data name="ColShare" xml:space="preserve">
+    <value>割合</value>
+  </data>
+  <data name="ColSize" xml:space="preserve">
+    <value>サイズ</value>
+  </data>
+  <data name="ColFiles" xml:space="preserve">
+    <value>ファイル</value>
+  </data>
+  <data name="ColFolders" xml:space="preserve">
+    <value>フォルダー</value>
+  </data>
+  <data name="ColModified" xml:space="preserve">
+    <value>更新日時</value>
+  </data>
+  <data name="Link" xml:space="preserve">
+    <value>リンク</value>
+  </data>
+  <data name="NoAccess" xml:space="preserve">
+    <value>アクセス不可</value>
+  </data>
+  <data name="MoreItems" xml:space="preserve">
+    <value>ほか {0} 個 ({1})</value>
+  </data>
+  <data name="FirstScan" xml:space="preserve">
+    <value>このドライブを初めてスキャンしています。大きなドライブでは数分かかります。次回からは File Size を開くとすぐに結果が表示されます。</value>
+  </data>
+  <data name="EmptyFolder" xml:space="preserve">
+    <value>このフォルダーは空です。</value>
+  </data>
+  <data name="MenuOpen" xml:space="preserve">
+    <value>開く</value>
+  </data>
+  <data name="MenuShow" xml:space="preserve">
+    <value>エクスプローラーで表示</value>
+  </data>
+  <data name="OpenInExplorer" xml:space="preserve">
+    <value>エクスプローラーで開く</value>
+  </data>
+  <data name="MenuCopyPath" xml:space="preserve">
+    <value>パスのコピー</value>
+  </data>
+  <data name="MenuRecycle" xml:space="preserve">
+    <value>ごみ箱に移動</value>
+  </data>
+  <data name="MenuDelete" xml:space="preserve">
+    <value>完全に削除</value>
+  </data>
+  <data name="MenuProperties" xml:space="preserve">
+    <value>プロパティ</value>
+  </data>
+  <data name="RefusedTitle" xml:space="preserve">
+    <value>File Size はこれを削除しません</value>
+  </data>
+  <data name="RefusedText" xml:space="preserve">
+    <value>「{0}」は Windows のもの、または Windows が必要とするフォルダーを含んでいます。</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="RecycleTitle" xml:space="preserve">
+    <value>ごみ箱に移動しますか?</value>
+  </data>
+  <data name="DeleteTitle" xml:space="preserve">
+    <value>完全に削除しますか?</value>
+  </data>
+  <data name="RecycleOne" xml:space="preserve">
+    <value>「{0}」({1}) をごみ箱に移動します。</value>
+  </data>
+  <data name="DeleteOne" xml:space="preserve">
+    <value>「{0}」({1}) を削除します。元に戻すことはできません。</value>
+  </data>
+  <data name="RecycleMany" xml:space="preserve">
+    <value>{0} 個の項目 ({1}) をごみ箱に移動します。</value>
+  </data>
+  <data name="DeleteMany" xml:space="preserve">
+    <value>{0} 個の項目 ({1}) を削除します。元に戻すことはできません。</value>
+  </data>
+  <data name="CautionNote" xml:space="preserve">
+    <value>これはインストールされているプログラムまたはアプリの一部で、削除すると動作しなくなる可能性があります。</value>
+  </data>
+  <data name="RecycleButton" xml:space="preserve">
+    <value>ごみ箱に移動</value>
+  </data>
+  <data name="DeleteButton" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="ColType" xml:space="preserve">
+    <value>種類</value>
+  </data>
+  <data name="ChooseColumns" xml:space="preserve">
+    <value>列の選択…</value>
+  </data>
+  <data name="ColumnsTitle" xml:space="preserve">
+    <value>列</value>
+  </data>
+  <data name="ColumnsHint" xml:space="preserve">
+    <value>表示する列にチェックを付け、好きな順序に並べ替えます。</value>
+  </data>
+  <data name="MoveUp" xml:space="preserve">
+    <value>上へ移動</value>
+  </data>
+  <data name="MoveDown" xml:space="preserve">
+    <value>下へ移動</value>
+  </data>
+  <data name="FilterPlaceholder" xml:space="preserve">
+    <value>名前または .拡張子 で絞り込み</value>
+  </data>
+  <data name="FlatList" xml:space="preserve">
+    <value>すべてのファイルを 1 つの一覧に表示</value>
+  </data>
+  <data name="NoMatches" xml:space="preserve">
+    <value>「{0}」に一致する項目はありません。</value>
+  </data>
+  <data name="FlatLargestOnly" xml:space="preserve">
+    <value>このように大きなフォルダーでは、ドライブ上の大きい順に {0} 個のファイルのみが表示されます。</value>
+  </data>
+  <data name="OfCapacity" xml:space="preserve">
+    <value>{0} 中</value>
+  </data>
+  <data name="Scanning" xml:space="preserve">
+    <value>スキャン中</value>
+  </data>
+  <data name="ScanProgress" xml:space="preserve">
+    <value>これまでに {0} 個のフォルダー、{1} 個のファイル、{2}</value>
+  </data>
+  <data name="LastScanned" xml:space="preserve">
+    <value>前回のスキャン: {0}</value>
+  </data>
+  <data name="SavedHint" xml:space="preserve">
+    <value>それ以降の変更は次回のスキャン後に表示されます</value>
+  </data>
+  <data name="PcFree" xml:space="preserve">
+    <value>{1} 中 {0} 空き</value>
+  </data>
+  <data name="SelectedTitle.Text" xml:space="preserve">
+    <value>選択済み</value>
+  </data>
+  <data name="SelectedEmpty.Text" xml:space="preserve">
+    <value>表でファイルやフォルダーにチェックを付けるか (どのフォルダー、どのドライブでも)、File Size の MCP サーバーを通じて AI アプリに提案させます。削除ボタンはここにあるものだけに作用します。</value>
+  </data>
+  <data name="SelectedCount" xml:space="preserve">
+    <value>{0} 個の項目、{1}</value>
+  </data>
+  <data name="ClearSelection" xml:space="preserve">
+    <value>選択をクリア</value>
+  </data>
+  <data name="RemoveFromSelection" xml:space="preserve">
+    <value>選択から削除</value>
+  </data>
+  <data name="ResizePane" xml:space="preserve">
+    <value>ドラッグしてウィンドウの幅を変更</value>
+  </data>
+  <data name="SelectionPaneTip" xml:space="preserve">
+    <value>選択した項目の表示/非表示</value>
+  </data>
+  <data name="HideSelection" xml:space="preserve">
+    <value>非表示</value>
+  </data>
+  <data name="DeleteTooltip" xml:space="preserve">
+    <value>選択した項目を削除: ごみ箱へ、または Shift キーで完全に削除</value>
+  </data>
+  <data name="ClearShort" xml:space="preserve">
+    <value>クリア</value>
+  </data>
+  <data name="SelectedCountOne" xml:space="preserve">
+    <value>1 個の項目、{1}</value>
+  </data>
+</root>

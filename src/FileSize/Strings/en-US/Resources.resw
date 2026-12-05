@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from tools\strings.json by tools\Generate-Strings.ps1: edit that, not this. -->
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="DrivesGroup.Text" xml:space="preserve">
+    <value>Drives</value>
+  </data>
+  <data name="OtherDrivesCard.Header" xml:space="preserve">
+    <value>Removable and network drives</value>
+  </data>
+  <data name="OtherDrivesCard.Description" xml:space="preserve">
+    <value>Show USB drives, memory cards and network drives as well as this PC&apos;s own. They are scanned when you open them.</value>
+  </data>
+  <data name="OtherDrives.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Removable and network drives</value>
+  </data>
+  <data name="ScansGroup.Text" xml:space="preserve">
+    <value>Saved scans</value>
+  </data>
+  <data name="SavedScansCard.Header" xml:space="preserve">
+    <value>Clear saved scans</value>
+  </data>
+  <data name="SavedScansCard.Description" xml:space="preserve">
+    <value>File Size keeps the last scan of each drive on this PC, so it opens with your results straight away.</value>
+  </data>
+  <data name="ClearScansButton.Content" xml:space="preserve">
+    <value>Clear</value>
+  </data>
+  <data name="AboutGroup.Text" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="PrivacyCard.Header" xml:space="preserve">
+    <value>Privacy</value>
+  </data>
+  <data name="PrivacyCard.Description" xml:space="preserve">
+    <value>File Size doesn&apos;t collect any data, and never sends anything anywhere.</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>On</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="OpenInFileSize" xml:space="preserve">
+    <value>Open in File Size</value>
+  </data>
+  <data name="SuggestLooking" xml:space="preserve">
+    <value>Going through the drives…</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>Select all</value>
+  </data>
+  <data name="RecycleWithSize" xml:space="preserve">
+    <value>Move {0} to the Recycle Bin</value>
+  </data>
+  <data name="DoneRecycled" xml:space="preserve">
+    <value>{0} moved to the Recycle Bin. The space is freed when the Recycle Bin is emptied.</value>
+  </data>
+  <data name="DoneDeleted" xml:space="preserve">
+    <value>{0} freed.</value>
+  </data>
+  <data name="EmptyRecycleBin" xml:space="preserve">
+    <value>Empty Recycle Bin</value>
+  </data>
+  <data name="SuggestCleanup" xml:space="preserve">
+    <value>Caches and temporary files</value>
+  </data>
+  <data name="SuggestCleanupTip" xml:space="preserve">
+    <value>Temporary files, caches, crash reports, old installers in Downloads, and the build output of projects left alone for three months. Whatever needs them makes or fetches them again.</value>
+  </data>
+  <data name="SuggestDuplicates" xml:space="preserve">
+    <value>Duplicates and disk images</value>
+  </data>
+  <data name="SuggestDuplicatesTip" xml:space="preserve">
+    <value>Copies of the same large file, all but one, and disk images not used for six months. Look them over before deleting.</value>
+  </data>
+  <data name="SuggestOld" xml:space="preserve">
+    <value>Large files untouched for years</value>
+  </data>
+  <data name="SuggestOldTip" xml:space="preserve">
+    <value>Files of 100 MB or more not changed for two years. Only you know whether they still matter.</value>
+  </data>
+  <data name="SuggestNothingText" xml:space="preserve">
+    <value>None of the scanned drives has anything for this list.</value>
+  </data>
+  <data name="NoteTemp" xml:space="preserve">
+    <value>Temporary file</value>
+  </data>
+  <data name="NoteCache" xml:space="preserve">
+    <value>Cache for {0}, filled again when needed</value>
+  </data>
+  <data name="NoteCrashDumps" xml:space="preserve">
+    <value>Crash reports</value>
+  </data>
+  <data name="NoteBuild" xml:space="preserve">
+    <value>Build output of {0}, unchanged since {1}</value>
+  </data>
+  <data name="NoteInstaller" xml:space="preserve">
+    <value>Installer, downloaded {0}</value>
+  </data>
+  <data name="NoteDuplicate" xml:space="preserve">
+    <value>Same as {0}, which is kept</value>
+  </data>
+  <data name="NoteDiskImage" xml:space="preserve">
+    <value>Disk image, unchanged since {0}</value>
+  </data>
+  <data name="NoteOld" xml:space="preserve">
+    <value>Unchanged since {0}</value>
+  </data>
+  <data name="TagCache" xml:space="preserve">
+    <value>Cache for {0}</value>
+  </data>
+  <data name="TagBuild" xml:space="preserve">
+    <value>Build output of {0}</value>
+  </data>
+  <data name="TagInstaller" xml:space="preserve">
+    <value>Installer</value>
+  </data>
+  <data name="TagDuplicate" xml:space="preserve">
+    <value>Copy</value>
+  </data>
+  <data name="TagDiskImage" xml:space="preserve">
+    <value>Disk image</value>
+  </data>
+  <data name="GroupAi" xml:space="preserve">
+    <value>Suggested by an AI app</value>
+  </data>
+  <data name="DeletingCount" xml:space="preserve">
+    <value>Deleting… {0} files so far</value>
+  </data>
+  <data name="GroupWorth" xml:space="preserve">
+    <value>Suggested in {0}</value>
+  </data>
+  <data name="WorthHere" xml:space="preserve">
+    <value>{0} in {1} is worth deleting</value>
+  </data>
+  <data name="WorthSelect" xml:space="preserve">
+    <value>Select them</value>
+  </data>
+  <data name="WorthShow" xml:space="preserve">
+    <value>Show</value>
+  </data>
+  <data name="WorthInside" xml:space="preserve">
+    <value>{0} to clear inside</value>
+  </data>
+  <data name="WorthTitle" xml:space="preserve">
+    <value>Worth deleting</value>
+  </data>
+  <data name="WorthTip" xml:space="preserve">
+    <value>What the lists below the drives found in {0}, each with the reason it is there.</value>
+  </data>
+  <data name="SuggestRecycle" xml:space="preserve">
+    <value>Recycle Bin</value>
+  </data>
+  <data name="SuggestRecycleTip" xml:space="preserve">
+    <value>What you delete to the Recycle Bin still takes space until it is emptied. Emptying it deletes everything in it for good.</value>
+  </data>
+  <data name="SuggestDownloads" xml:space="preserve">
+    <value>Old downloads</value>
+  </data>
+  <data name="SuggestDownloadsTip" xml:space="preserve">
+    <value>Files and folders in Downloads of 1 MB or more, not changed for three months.</value>
+  </data>
+  <data name="SuggestWindows" xml:space="preserve">
+    <value>Windows leftovers</value>
+  </data>
+  <data name="SuggestWindowsTip" xml:space="preserve">
+    <value>The previous Windows after an upgrade, downloads of installed updates, and crash dumps. Windows asks for administrator permission to delete them.</value>
+  </data>
+  <data name="SuggestVersions" xml:space="preserve">
+    <value>Old app versions</value>
+  </data>
+  <data name="SuggestVersionsTip" xml:space="preserve">
+    <value>Older versions of SDKs and tools kept beside the newest, older phone backups, and Unity editors none of your projects uses.</value>
+  </data>
+  <data name="NoteDownload" xml:space="preserve">
+    <value>In Downloads, unchanged since {0}</value>
+  </data>
+  <data name="TagWindowsOld" xml:space="preserve">
+    <value>Previous Windows</value>
+  </data>
+  <data name="NoteWindowsOld" xml:space="preserve">
+    <value>The Windows from before the last upgrade. Without it, you can no longer go back.</value>
+  </data>
+  <data name="TagUpgrade" xml:space="preserve">
+    <value>Upgrade files</value>
+  </data>
+  <data name="NoteUpgrade" xml:space="preserve">
+    <value>Files a Windows upgrade left behind</value>
+  </data>
+  <data name="TagUpdateCache" xml:space="preserve">
+    <value>Update download</value>
+  </data>
+  <data name="NoteUpdateCache" xml:space="preserve">
+    <value>A downloaded Windows update; Windows fetches it again if it needs it</value>
+  </data>
+  <data name="TagDelivery" xml:space="preserve">
+    <value>Update sharing</value>
+  </data>
+  <data name="NoteDelivery" xml:space="preserve">
+    <value>Updates kept to share with other PCs</value>
+  </data>
+  <data name="TagSystemDump" xml:space="preserve">
+    <value>Crash dump</value>
+  </data>
+  <data name="NoteSystemDump" xml:space="preserve">
+    <value>Written by Windows when it crashed, for troubleshooting</value>
+  </data>
+  <data name="TagOlderVersion" xml:space="preserve">
+    <value>Older version</value>
+  </data>
+  <data name="NoteOlderVersion" xml:space="preserve">
+    <value>An older version; {0} is newer and stays</value>
+  </data>
+  <data name="TagUnusedEditor" xml:space="preserve">
+    <value>No project uses it</value>
+  </data>
+  <data name="NoteUnusedEditor" xml:space="preserve">
+    <value>Unity {0}: none of your projects on the scanned drives uses this editor</value>
+  </data>
+  <data name="TagBackup" xml:space="preserve">
+    <value>Older backup</value>
+  </data>
+  <data name="NoteBackup" xml:space="preserve">
+    <value>A phone backup from {0}; a newer one stays</value>
+  </data>
+  <data name="TagRecycled" xml:space="preserve">
+    <value>Deleted {0}</value>
+  </data>
+  <data name="NoteRecycled" xml:space="preserve">
+    <value>Deleted {0}, from {1}</value>
+  </data>
+  <data name="Cleared" xml:space="preserve">
+    <value>Cleared</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Version {0}</value>
+  </data>
+  <data name="DriveUsed" xml:space="preserve">
+    <value>{0} used of {1}</value>
+  </data>
+  <data name="DriveFree" xml:space="preserve">
+    <value>{0} free</value>
+  </data>
+  <data name="StatusShowingSaved" xml:space="preserve">
+    <value>Showing the last scan, from {0}</value>
+  </data>
+  <data name="StatusLoading" xml:space="preserve">
+    <value>Opening the last scan…</value>
+  </data>
+  <data name="StatusScanned" xml:space="preserve">
+    <value>Scanned {0}</value>
+  </data>
+  <data name="StatusWatching" xml:space="preserve">
+    <value>Kept up to date as files change</value>
+  </data>
+  <data name="StatusNotScanned" xml:space="preserve">
+    <value>Not scanned yet</value>
+  </data>
+  <data name="Unreadable" xml:space="preserve">
+    <value>{0} of the used space is in system files and folders File Size can&apos;t open.</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="ScanAgain" xml:space="preserve">
+    <value>Scan again</value>
+  </data>
+  <data name="Scan" xml:space="preserve">
+    <value>Scan</value>
+  </data>
+  <data name="TodayAt" xml:space="preserve">
+    <value>today at {0}</value>
+  </data>
+  <data name="Percent" xml:space="preserve">
+    <value>{0}%</value>
+  </data>
+  <data name="ColName" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="ColOnDisk" xml:space="preserve">
+    <value>Size on disk</value>
+  </data>
+  <data name="ColShare" xml:space="preserve">
+    <value>Share</value>
+  </data>
+  <data name="ColSize" xml:space="preserve">
+    <value>Size</value>
+  </data>
+  <data name="ColFiles" xml:space="preserve">
+    <value>Files</value>
+  </data>
+  <data name="ColFolders" xml:space="preserve">
+    <value>Folders</value>
+  </data>
+  <data name="ColModified" xml:space="preserve">
+    <value>Date modified</value>
+  </data>
+  <data name="Link" xml:space="preserve">
+    <value>Link</value>
+  </data>
+  <data name="NoAccess" xml:space="preserve">
+    <value>No access</value>
+  </data>
+  <data name="MoreItems" xml:space="preserve">
+    <value>{0} more ({1})</value>
+  </data>
+  <data name="FirstScan" xml:space="preserve">
+    <value>Scanning this drive for the first time. On a large drive this takes a few minutes; after that, File Size opens with your results straight away.</value>
+  </data>
+  <data name="EmptyFolder" xml:space="preserve">
+    <value>This folder is empty.</value>
+  </data>
+  <data name="MenuOpen" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="MenuShow" xml:space="preserve">
+    <value>Show in File Explorer</value>
+  </data>
+  <data name="OpenInExplorer" xml:space="preserve">
+    <value>Open in File Explorer</value>
+  </data>
+  <data name="MenuCopyPath" xml:space="preserve">
+    <value>Copy path</value>
+  </data>
+  <data name="MenuRecycle" xml:space="preserve">
+    <value>Move to Recycle Bin</value>
+  </data>
+  <data name="MenuDelete" xml:space="preserve">
+    <value>Delete permanently</value>
+  </data>
+  <data name="MenuProperties" xml:space="preserve">
+    <value>Properties</value>
+  </data>
+  <data name="RefusedTitle" xml:space="preserve">
+    <value>File Size won&apos;t delete this</value>
+  </data>
+  <data name="RefusedText" xml:space="preserve">
+    <value>“{0}” belongs to Windows, or holds folders Windows needs.</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="RecycleTitle" xml:space="preserve">
+    <value>Move to the Recycle Bin?</value>
+  </data>
+  <data name="DeleteTitle" xml:space="preserve">
+    <value>Delete permanently?</value>
+  </data>
+  <data name="RecycleOne" xml:space="preserve">
+    <value>“{0}” ({1}) will be moved to the Recycle Bin.</value>
+  </data>
+  <data name="DeleteOne" xml:space="preserve">
+    <value>“{0}” ({1}) will be deleted. This can&apos;t be undone.</value>
+  </data>
+  <data name="RecycleMany" xml:space="preserve">
+    <value>{0} items ({1}) will be moved to the Recycle Bin.</value>
+  </data>
+  <data name="DeleteMany" xml:space="preserve">
+    <value>{0} items ({1}) will be deleted. This can&apos;t be undone.</value>
+  </data>
+  <data name="CautionNote" xml:space="preserve">
+    <value>It belongs to an installed program or app, which may stop working without it.</value>
+  </data>
+  <data name="RecycleButton" xml:space="preserve">
+    <value>Move to Recycle Bin</value>
+  </data>
+  <data name="DeleteButton" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="ColType" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="ChooseColumns" xml:space="preserve">
+    <value>Choose columns…</value>
+  </data>
+  <data name="ColumnsTitle" xml:space="preserve">
+    <value>Columns</value>
+  </data>
+  <data name="ColumnsHint" xml:space="preserve">
+    <value>Tick the columns to show, and move them into the order you want.</value>
+  </data>
+  <data name="MoveUp" xml:space="preserve">
+    <value>Move up</value>
+  </data>
+  <data name="MoveDown" xml:space="preserve">
+    <value>Move down</value>
+  </data>
+  <data name="FilterPlaceholder" xml:space="preserve">
+    <value>Filter by name or .ext</value>
+  </data>
+  <data name="FlatList" xml:space="preserve">
+    <value>All files in one list</value>
+  </data>
+  <data name="NoMatches" xml:space="preserve">
+    <value>Nothing here matches “{0}”.</value>
+  </data>
+  <data name="FlatLargestOnly" xml:space="preserve">
+    <value>Only the drive&apos;s {0} largest files are listed for a folder this big.</value>
+  </data>
+  <data name="OfCapacity" xml:space="preserve">
+    <value>of {0}</value>
+  </data>
+  <data name="Scanning" xml:space="preserve">
+    <value>Scanning</value>
+  </data>
+  <data name="ScanProgress" xml:space="preserve">
+    <value>{0} folders, {1} files, {2} so far</value>
+  </data>
+  <data name="LastScanned" xml:space="preserve">
+    <value>Last scanned {0}</value>
+  </data>
+  <data name="SavedHint" xml:space="preserve">
+    <value>Changes since then show after the next scan</value>
+  </data>
+  <data name="PcFree" xml:space="preserve">
+    <value>{0} free of {1}</value>
+  </data>
+  <data name="SelectedTitle.Text" xml:space="preserve">
+    <value>Selected</value>
+  </data>
+  <data name="SelectedEmpty.Text" xml:space="preserve">
+    <value>Tick files and folders in the table - in any folder, on any drive - or let an AI app suggest them through File Size&apos;s MCP server. The delete button acts only on what is here.</value>
+  </data>
+  <data name="SelectedCount" xml:space="preserve">
+    <value>{0} items, {1}</value>
+  </data>
+  <data name="ClearSelection" xml:space="preserve">
+    <value>Clear the selection</value>
+  </data>
+  <data name="RemoveFromSelection" xml:space="preserve">
+    <value>Remove from the selection</value>
+  </data>
+  <data name="ResizePane" xml:space="preserve">
+    <value>Drag to resize the pane</value>
+  </data>
+  <data name="SelectionPaneTip" xml:space="preserve">
+    <value>Show or hide the selected items</value>
+  </data>
+  <data name="HideSelection" xml:space="preserve">
+    <value>Hide</value>
+  </data>
+  <data name="DeleteTooltip" xml:space="preserve">
+    <value>Delete the selected items: to the Recycle Bin, or for good with Shift</value>
+  </data>
+  <data name="ClearShort" xml:space="preserve">
+    <value>Clear</value>
+  </data>
+  <data name="SelectedCountOne" xml:space="preserve">
+    <value>1 item, {1}</value>
+  </data>
+</root>

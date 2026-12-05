@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>File Size</title>
+<meta name="description" content="File Size shows what takes up the space on your drives, finds what is worth deleting, and frees it up safely. For Windows 10 and 11.">
+<meta property="og:title" content="File Size: see what takes up the space on your drives">
+<meta property="og:description" content="Every folder sized, seven lists of what is worth deleting, and a safe way to delete it. For Windows 10 and 11.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://thenail.github.io/filesize/">
+<link rel="icon" type="image/png" href="img/icon.png">
+<style>
+  :root {
+    --bg: #f3f3f3;
+    --surface: #ffffff;
+    --ink: #1b1b1b;
+    --ink-soft: #5d5d5d;
+    --line: #e5e5e5;
+    --accent: #005fb8;
+    --accent-ink: #ffffff;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .05), 0 8px 24px rgba(0, 0, 0, .07);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1f1f1f;
+      --surface: #2b2b2b;
+      --ink: #f3f3f3;
+      --ink-soft: #b4b4b4;
+      --line: #3a3a3a;
+      --accent: #60cdff;
+      --accent-ink: #000000;
+      --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .3);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.55 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
+  header { text-align: center; margin-bottom: 40px; }
+  header img { width: 88px; height: 88px; }
+  h1 { font: 600 40px/1.15 "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; margin: 12px 0 8px; }
+  .lead { font-size: 19px; color: var(--ink-soft); margin: 0 auto 24px; max-width: 34em; }
+  .button {
+    display: inline-block; padding: 10px 22px; border-radius: 6px;
+    background: var(--accent); color: var(--accent-ink); text-decoration: none; font-weight: 600;
+  }
+  .button:hover { opacity: .9; }
+  .shot { display: block; width: 100%; height: auto; border-radius: 8px; box-shadow: var(--shadow); margin: 8px 0 40px; }
+  section {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+    box-shadow: var(--shadow); padding: 8px 28px 20px; margin-bottom: 24px;
+  }
+  h2 { font-size: 20px; font-weight: 600; margin: 20px 0 8px; }
+  ul { padding-left: 1.2em; margin: 0; }
+  li { margin: 6px 0; }
+  p { margin: 8px 0; }
+  .soft { color: var(--ink-soft); }
+  a { color: var(--accent); }
+  footer { text-align: center; color: var(--ink-soft); font-size: 14px; margin-top: 32px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="img/icon.png" alt="">
+    <h1>File Size</h1>
+    <p class="lead">See what takes up the space on your drives, find what is worth deleting, and free it up safely.</p>
+    <a class="button" href="https://apps.microsoft.com/detail/9P0FSLPLM85S">Get it from the Microsoft Store</a>
+  </header>
+
+  <section>
+    <h2>What it does</h2>
+    <ul>
+      <li><strong>Every folder, sized.</strong> File Size scans your drives and shows how much each folder and file takes, in a table like File Explorer's. Sizes fill in while the scan runs, and stay current while the app is open.</li>
+      <li><strong>What is worth deleting.</strong> Seven lists, drawn up across all your drives: caches and temporary files, the Recycle Bin, old downloads, duplicate files and disk images, what Windows leaves behind after updates, older versions of tools, and large files untouched for years. Each item says why it is there.</li>
+      <li><strong>Collect, then delete.</strong> Tick items in any list, folder or drive. They gather in one pane with their total, and one button moves them to the Recycle Bin, always after a confirmation.</li>
+      <li><strong>Careful by design.</strong> File Size won't delete Windows itself or the folders Windows needs, and warns about files that belong to installed programs.</li>
+      <li><strong>From File Explorer.</strong> Right-click a folder and choose <em>Open in File Size</em>.</li>
+      <li><strong>For AI apps.</strong> An MCP server lets AI apps on your PC look at sizes and suggest what to delete. They can't delete anything: that stays with you.</li>
+    </ul>
+    <p class="soft">For Windows 11, and Windows 10 from version 1809. No administrator rights needed. In 19 languages.</p>
+  </section>
+
+  <section id="privacy">
+    <h2>Privacy</h2>
+    <p>File Size does not collect any data. It has no account, no analytics and no tracking, and it never connects to the internet.</p>
+    <p>It reads the names and sizes of files and folders on your PC to show them to you. Its settings, its saved scans and the list of items you have selected are stored only on your computer, in the app's own folder. Uninstalling the app removes them.</p>
+    <p>The MCP server that comes with it answers only AI apps running on the same PC, and only when they ask. What those apps do with the answers is up to them and their own privacy policies.</p>
+    <p>File Size never shares anything with the developer or with anyone else.</p>
+  </section>
+
+  <section id="support">
+    <h2>Support</h2>
+    <p>Found a problem, or have an idea? <a href="https://github.com/thenail/filesize/issues">Open an issue on GitHub</a>.</p>
+  </section>
+
+  <footer>File Size &middot; <a href="#privacy">Privacy</a> &middot; <a href="#support">Support</a></footer>
+</main>
+</body>
+</html>

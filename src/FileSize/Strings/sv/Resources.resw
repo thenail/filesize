@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from tools\strings.json by tools\Generate-Strings.ps1: edit that, not this. -->
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>Inställningar</value>
+  </data>
+  <data name="DrivesGroup.Text" xml:space="preserve">
+    <value>Enheter</value>
+  </data>
+  <data name="OtherDrivesCard.Header" xml:space="preserve">
+    <value>Flyttbara enheter och nätverksenheter</value>
+  </data>
+  <data name="OtherDrivesCard.Description" xml:space="preserve">
+    <value>Visa USB-enheter, minneskort och nätverksenheter utöver datorns egna. De genomsöks när du öppnar dem.</value>
+  </data>
+  <data name="OtherDrives.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Flyttbara enheter och nätverksenheter</value>
+  </data>
+  <data name="ScansGroup.Text" xml:space="preserve">
+    <value>Sparade genomsökningar</value>
+  </data>
+  <data name="SavedScansCard.Header" xml:space="preserve">
+    <value>Rensa sparade genomsökningar</value>
+  </data>
+  <data name="SavedScansCard.Description" xml:space="preserve">
+    <value>File Size sparar den senaste genomsökningen av varje enhet på den här datorn, så att den öppnas med dina resultat direkt.</value>
+  </data>
+  <data name="ClearScansButton.Content" xml:space="preserve">
+    <value>Rensa</value>
+  </data>
+  <data name="AboutGroup.Text" xml:space="preserve">
+    <value>Om</value>
+  </data>
+  <data name="PrivacyCard.Header" xml:space="preserve">
+    <value>Sekretess</value>
+  </data>
+  <data name="PrivacyCard.Description" xml:space="preserve">
+    <value>File Size samlar inte in några data och skickar aldrig något någonstans.</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>På</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Av</value>
+  </data>
+  <data name="OpenInFileSize" xml:space="preserve">
+    <value>Öppna i File Size</value>
+  </data>
+  <data name="SuggestLooking" xml:space="preserve">
+    <value>Går igenom enheterna…</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>Markera alla</value>
+  </data>
+  <data name="RecycleWithSize" xml:space="preserve">
+    <value>Flytta {0} till Papperskorgen</value>
+  </data>
+  <data name="DoneRecycled" xml:space="preserve">
+    <value>{0} flyttat till Papperskorgen. Utrymmet frigörs när Papperskorgen töms.</value>
+  </data>
+  <data name="DoneDeleted" xml:space="preserve">
+    <value>{0} frigjort.</value>
+  </data>
+  <data name="EmptyRecycleBin" xml:space="preserve">
+    <value>Töm Papperskorgen</value>
+  </data>
+  <data name="SuggestCleanup" xml:space="preserve">
+    <value>Cacheminnen och tillfälliga filer</value>
+  </data>
+  <data name="SuggestCleanupTip" xml:space="preserve">
+    <value>Tillfälliga filer, cacheminnen, kraschrapporter, gamla installationsprogram i Hämtade filer och byggresultat från projekt som inte rörts på tre månader. Det som behöver dem skapar eller hämtar dem igen.</value>
+  </data>
+  <data name="SuggestDuplicates" xml:space="preserve">
+    <value>Dubbletter och diskavbildningar</value>
+  </data>
+  <data name="SuggestDuplicatesTip" xml:space="preserve">
+    <value>Kopior av samma stora fil, alla utom en, och diskavbildningar som inte använts på sex månader. Gå igenom dem innan du tar bort.</value>
+  </data>
+  <data name="SuggestOld" xml:space="preserve">
+    <value>Stora filer som inte rörts på flera år</value>
+  </data>
+  <data name="SuggestOldTip" xml:space="preserve">
+    <value>Filer på 100 MB eller mer som inte ändrats på två år. Bara du vet om de fortfarande spelar roll.</value>
+  </data>
+  <data name="SuggestNothingText" xml:space="preserve">
+    <value>Ingen av de skannade enheterna har något för den här listan.</value>
+  </data>
+  <data name="NoteTemp" xml:space="preserve">
+    <value>Tillfällig fil</value>
+  </data>
+  <data name="NoteCache" xml:space="preserve">
+    <value>Cacheminne för {0}, fylls på igen vid behov</value>
+  </data>
+  <data name="NoteCrashDumps" xml:space="preserve">
+    <value>Kraschrapporter</value>
+  </data>
+  <data name="NoteBuild" xml:space="preserve">
+    <value>Byggresultat från {0}, oförändrat sedan {1}</value>
+  </data>
+  <data name="NoteInstaller" xml:space="preserve">
+    <value>Installationsprogram, hämtat {0}</value>
+  </data>
+  <data name="NoteDuplicate" xml:space="preserve">
+    <value>Samma som {0}, som behålls</value>
+  </data>
+  <data name="NoteDiskImage" xml:space="preserve">
+    <value>Diskavbildning, oförändrad sedan {0}</value>
+  </data>
+  <data name="NoteOld" xml:space="preserve">
+    <value>Oförändrad sedan {0}</value>
+  </data>
+  <data name="TagCache" xml:space="preserve">
+    <value>Cacheminne för {0}</value>
+  </data>
+  <data name="TagBuild" xml:space="preserve">
+    <value>Byggresultat från {0}</value>
+  </data>
+  <data name="TagInstaller" xml:space="preserve">
+    <value>Installationsprogram</value>
+  </data>
+  <data name="TagDuplicate" xml:space="preserve">
+    <value>Kopia</value>
+  </data>
+  <data name="TagDiskImage" xml:space="preserve">
+    <value>Diskavbildning</value>
+  </data>
+  <data name="GroupAi" xml:space="preserve">
+    <value>Föreslaget av en AI-app</value>
+  </data>
+  <data name="DeletingCount" xml:space="preserve">
+    <value>Tar bort… {0} filer hittills</value>
+  </data>
+  <data name="GroupWorth" xml:space="preserve">
+    <value>Föreslaget i {0}</value>
+  </data>
+  <data name="WorthHere" xml:space="preserve">
+    <value>{0} i {1} är värt att ta bort</value>
+  </data>
+  <data name="WorthSelect" xml:space="preserve">
+    <value>Markera dem</value>
+  </data>
+  <data name="WorthShow" xml:space="preserve">
+    <value>Visa</value>
+  </data>
+  <data name="WorthInside" xml:space="preserve">
+    <value>{0} att rensa inuti</value>
+  </data>
+  <data name="WorthTitle" xml:space="preserve">
+    <value>Värt att ta bort</value>
+  </data>
+  <data name="WorthTip" xml:space="preserve">
+    <value>Det som listorna under enheterna hittade i {0}, var och en med sitt skäl.</value>
+  </data>
+  <data name="SuggestRecycle" xml:space="preserve">
+    <value>Papperskorgen</value>
+  </data>
+  <data name="SuggestRecycleTip" xml:space="preserve">
+    <value>Det du tar bort till Papperskorgen tar fortfarande plats tills den töms. När den töms tas allt i den bort för gott.</value>
+  </data>
+  <data name="SuggestDownloads" xml:space="preserve">
+    <value>Gamla hämtade filer</value>
+  </data>
+  <data name="SuggestDownloadsTip" xml:space="preserve">
+    <value>Filer och mappar på 1 MB eller mer i Hämtade filer som inte ändrats på tre månader.</value>
+  </data>
+  <data name="SuggestWindows" xml:space="preserve">
+    <value>Rester från Windows</value>
+  </data>
+  <data name="SuggestWindowsTip" xml:space="preserve">
+    <value>Tidigare Windows efter en uppgradering, nedladdningar av installerade uppdateringar och kraschdumpar. Windows ber om administratörsbehörighet för att ta bort dem.</value>
+  </data>
+  <data name="SuggestVersions" xml:space="preserve">
+    <value>Gamla appversioner</value>
+  </data>
+  <data name="SuggestVersionsTip" xml:space="preserve">
+    <value>Äldre versioner av SDK:er och verktyg bredvid den senaste, äldre telefonsäkerhetskopior och Unity-redigerare som inget av dina projekt använder.</value>
+  </data>
+  <data name="NoteDownload" xml:space="preserve">
+    <value>I Hämtade filer, oförändrad sedan {0}</value>
+  </data>
+  <data name="TagWindowsOld" xml:space="preserve">
+    <value>Tidigare Windows</value>
+  </data>
+  <data name="NoteWindowsOld" xml:space="preserve">
+    <value>Windows från före den senaste uppgraderingen. Utan den kan du inte gå tillbaka.</value>
+  </data>
+  <data name="TagUpgrade" xml:space="preserve">
+    <value>Uppgraderingsfiler</value>
+  </data>
+  <data name="NoteUpgrade" xml:space="preserve">
+    <value>Filer som en Windows-uppgradering lämnat kvar</value>
+  </data>
+  <data name="TagUpdateCache" xml:space="preserve">
+    <value>Uppdateringsnedladdning</value>
+  </data>
+  <data name="NoteUpdateCache" xml:space="preserve">
+    <value>En nedladdad Windows-uppdatering; Windows hämtar den igen om den behövs</value>
+  </data>
+  <data name="TagDelivery" xml:space="preserve">
+    <value>Uppdateringsdelning</value>
+  </data>
+  <data name="NoteDelivery" xml:space="preserve">
+    <value>Uppdateringar som sparas för att delas med andra datorer</value>
+  </data>
+  <data name="TagSystemDump" xml:space="preserve">
+    <value>Kraschdump</value>
+  </data>
+  <data name="NoteSystemDump" xml:space="preserve">
+    <value>Skriven av Windows vid en krasch, för felsökning</value>
+  </data>
+  <data name="TagOlderVersion" xml:space="preserve">
+    <value>Äldre version</value>
+  </data>
+  <data name="NoteOlderVersion" xml:space="preserve">
+    <value>En äldre version; {0} är nyare och blir kvar</value>
+  </data>
+  <data name="TagUnusedEditor" xml:space="preserve">
+    <value>Inget projekt använder den</value>
+  </data>
+  <data name="NoteUnusedEditor" xml:space="preserve">
+    <value>Unity {0}: inget av dina projekt på de genomsökta enheterna använder den här redigeraren</value>
+  </data>
+  <data name="TagBackup" xml:space="preserve">
+    <value>Äldre säkerhetskopia</value>
+  </data>
+  <data name="NoteBackup" xml:space="preserve">
+    <value>En telefonsäkerhetskopia från {0}; en nyare blir kvar</value>
+  </data>
+  <data name="TagRecycled" xml:space="preserve">
+    <value>Borttagen {0}</value>
+  </data>
+  <data name="NoteRecycled" xml:space="preserve">
+    <value>Borttagen {0}, från {1}</value>
+  </data>
+  <data name="Cleared" xml:space="preserve">
+    <value>Rensat</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Version {0}</value>
+  </data>
+  <data name="DriveUsed" xml:space="preserve">
+    <value>{0} använt av {1}</value>
+  </data>
+  <data name="DriveFree" xml:space="preserve">
+    <value>{0} ledigt</value>
+  </data>
+  <data name="StatusShowingSaved" xml:space="preserve">
+    <value>Visar den senaste genomsökningen från {0}</value>
+  </data>
+  <data name="StatusLoading" xml:space="preserve">
+    <value>Öppnar den senaste genomsökningen…</value>
+  </data>
+  <data name="StatusScanned" xml:space="preserve">
+    <value>Genomsökt {0}</value>
+  </data>
+  <data name="StatusWatching" xml:space="preserve">
+    <value>Hålls uppdaterad när filer ändras</value>
+  </data>
+  <data name="StatusNotScanned" xml:space="preserve">
+    <value>Inte genomsökt än</value>
+  </data>
+  <data name="Unreadable" xml:space="preserve">
+    <value>{0} av det använda utrymmet finns i systemfiler och mappar som File Size inte kan öppna.</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Stoppa</value>
+  </data>
+  <data name="ScanAgain" xml:space="preserve">
+    <value>Sök igenom igen</value>
+  </data>
+  <data name="Scan" xml:space="preserve">
+    <value>Sök igenom</value>
+  </data>
+  <data name="TodayAt" xml:space="preserve">
+    <value>i dag kl. {0}</value>
+  </data>
+  <data name="Percent" xml:space="preserve">
+    <value>{0} %</value>
+  </data>
+  <data name="ColName" xml:space="preserve">
+    <value>Namn</value>
+  </data>
+  <data name="ColOnDisk" xml:space="preserve">
+    <value>Storlek på disk</value>
+  </data>
+  <data name="ColShare" xml:space="preserve">
+    <value>Andel</value>
+  </data>
+  <data name="ColSize" xml:space="preserve">
+    <value>Storlek</value>
+  </data>
+  <data name="ColFiles" xml:space="preserve">
+    <value>Filer</value>
+  </data>
+  <data name="ColFolders" xml:space="preserve">
+    <value>Mappar</value>
+  </data>
+  <data name="ColModified" xml:space="preserve">
+    <value>Ändringsdatum</value>
+  </data>
+  <data name="Link" xml:space="preserve">
+    <value>Länk</value>
+  </data>
+  <data name="NoAccess" xml:space="preserve">
+    <value>Ingen åtkomst</value>
+  </data>
+  <data name="MoreItems" xml:space="preserve">
+    <value>{0} till ({1})</value>
+  </data>
+  <data name="FirstScan" xml:space="preserve">
+    <value>Enheten genomsöks för första gången. På en stor enhet tar det några minuter; sedan öppnas File Size med dina resultat direkt.</value>
+  </data>
+  <data name="EmptyFolder" xml:space="preserve">
+    <value>Den här mappen är tom.</value>
+  </data>
+  <data name="MenuOpen" xml:space="preserve">
+    <value>Öppna</value>
+  </data>
+  <data name="MenuShow" xml:space="preserve">
+    <value>Visa i Utforskaren</value>
+  </data>
+  <data name="OpenInExplorer" xml:space="preserve">
+    <value>Öppna i Utforskaren</value>
+  </data>
+  <data name="MenuCopyPath" xml:space="preserve">
+    <value>Kopiera sökväg</value>
+  </data>
+  <data name="MenuRecycle" xml:space="preserve">
+    <value>Flytta till Papperskorgen</value>
+  </data>
+  <data name="MenuDelete" xml:space="preserve">
+    <value>Ta bort permanent</value>
+  </data>
+  <data name="MenuProperties" xml:space="preserve">
+    <value>Egenskaper</value>
+  </data>
+  <data name="RefusedTitle" xml:space="preserve">
+    <value>File Size tar inte bort det här</value>
+  </data>
+  <data name="RefusedText" xml:space="preserve">
+    <value>”{0}” hör till Windows eller innehåller mappar som Windows behöver.</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="RecycleTitle" xml:space="preserve">
+    <value>Flytta till Papperskorgen?</value>
+  </data>
+  <data name="DeleteTitle" xml:space="preserve">
+    <value>Ta bort permanent?</value>
+  </data>
+  <data name="RecycleOne" xml:space="preserve">
+    <value>”{0}” ({1}) flyttas till Papperskorgen.</value>
+  </data>
+  <data name="DeleteOne" xml:space="preserve">
+    <value>”{0}” ({1}) tas bort. Det går inte att ångra.</value>
+  </data>
+  <data name="RecycleMany" xml:space="preserve">
+    <value>{0} objekt ({1}) flyttas till Papperskorgen.</value>
+  </data>
+  <data name="DeleteMany" xml:space="preserve">
+    <value>{0} objekt ({1}) tas bort. Det går inte att ångra.</value>
+  </data>
+  <data name="CautionNote" xml:space="preserve">
+    <value>Det hör till ett installerat program eller en app som kanske slutar fungera utan det.</value>
+  </data>
+  <data name="RecycleButton" xml:space="preserve">
+    <value>Flytta till Papperskorgen</value>
+  </data>
+  <data name="DeleteButton" xml:space="preserve">
+    <value>Ta bort</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Avbryt</value>
+  </data>
+  <data name="ColType" xml:space="preserve">
+    <value>Typ</value>
+  </data>
+  <data name="ChooseColumns" xml:space="preserve">
+    <value>Välj kolumner…</value>
+  </data>
+  <data name="ColumnsTitle" xml:space="preserve">
+    <value>Kolumner</value>
+  </data>
+  <data name="ColumnsHint" xml:space="preserve">
+    <value>Markera kolumnerna som ska visas och flytta dem i den ordning du vill ha.</value>
+  </data>
+  <data name="MoveUp" xml:space="preserve">
+    <value>Flytta upp</value>
+  </data>
+  <data name="MoveDown" xml:space="preserve">
+    <value>Flytta ned</value>
+  </data>
+  <data name="FilterPlaceholder" xml:space="preserve">
+    <value>Filtrera på namn eller .ext</value>
+  </data>
+  <data name="FlatList" xml:space="preserve">
+    <value>Alla filer i en lista</value>
+  </data>
+  <data name="NoMatches" xml:space="preserve">
+    <value>Inget här matchar ”{0}”.</value>
+  </data>
+  <data name="FlatLargestOnly" xml:space="preserve">
+    <value>För en så stor mapp visas bara enhetens {0} största filer.</value>
+  </data>
+  <data name="OfCapacity" xml:space="preserve">
+    <value>av {0}</value>
+  </data>
+  <data name="Scanning" xml:space="preserve">
+    <value>Genomsöker</value>
+  </data>
+  <data name="ScanProgress" xml:space="preserve">
+    <value>{0} mappar, {1} filer, {2} hittills</value>
+  </data>
+  <data name="LastScanned" xml:space="preserve">
+    <value>Senast genomsökt {0}</value>
+  </data>
+  <data name="SavedHint" xml:space="preserve">
+    <value>Ändringar sedan dess visas efter nästa genomsökning</value>
+  </data>
+  <data name="PcFree" xml:space="preserve">
+    <value>{0} ledigt av {1}</value>
+  </data>
+  <data name="SelectedTitle.Text" xml:space="preserve">
+    <value>Markerat</value>
+  </data>
+  <data name="SelectedEmpty.Text" xml:space="preserve">
+    <value>Markera filer och mappar i tabellen - i vilken mapp som helst, på vilken enhet som helst - eller låt en AI-app föreslå dem via File Sizes MCP-server. Ta bort-knappen påverkar bara det som finns här.</value>
+  </data>
+  <data name="SelectedCount" xml:space="preserve">
+    <value>{0} objekt, {1}</value>
+  </data>
+  <data name="ClearSelection" xml:space="preserve">
+    <value>Rensa markeringen</value>
+  </data>
+  <data name="RemoveFromSelection" xml:space="preserve">
+    <value>Ta bort från markeringen</value>
+  </data>
+  <data name="ResizePane" xml:space="preserve">
+    <value>Dra för att ändra fönstrets bredd</value>
+  </data>
+  <data name="SelectionPaneTip" xml:space="preserve">
+    <value>Visa eller dölj de markerade objekten</value>
+  </data>
+  <data name="HideSelection" xml:space="preserve">
+    <value>Dölj</value>
+  </data>
+  <data name="DeleteTooltip" xml:space="preserve">
+    <value>Ta bort de markerade objekten: till Papperskorgen, eller permanent med Skift</value>
+  </data>
+  <data name="ClearShort" xml:space="preserve">
+    <value>Rensa</value>
+  </data>
+  <data name="SelectedCountOne" xml:space="preserve">
+    <value>1 objekt, {1}</value>
+  </data>
+</root>

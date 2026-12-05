@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from tools\strings.json by tools\Generate-Strings.ps1: edit that, not this. -->
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>설정</value>
+  </data>
+  <data name="DrivesGroup.Text" xml:space="preserve">
+    <value>드라이브</value>
+  </data>
+  <data name="OtherDrivesCard.Header" xml:space="preserve">
+    <value>이동식 드라이브 및 네트워크 드라이브</value>
+  </data>
+  <data name="OtherDrivesCard.Description" xml:space="preserve">
+    <value>이 PC의 드라이브 외에 USB 드라이브, 메모리 카드, 네트워크 드라이브도 표시합니다. 열 때 검사합니다.</value>
+  </data>
+  <data name="OtherDrives.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>이동식 드라이브 및 네트워크 드라이브</value>
+  </data>
+  <data name="ScansGroup.Text" xml:space="preserve">
+    <value>저장된 검사</value>
+  </data>
+  <data name="SavedScansCard.Header" xml:space="preserve">
+    <value>저장된 검사 지우기</value>
+  </data>
+  <data name="SavedScansCard.Description" xml:space="preserve">
+    <value>File Size는 각 드라이브의 마지막 검사 결과를 이 PC에 저장하므로 열자마자 결과가 표시됩니다.</value>
+  </data>
+  <data name="ClearScansButton.Content" xml:space="preserve">
+    <value>지우기</value>
+  </data>
+  <data name="AboutGroup.Text" xml:space="preserve">
+    <value>정보</value>
+  </data>
+  <data name="PrivacyCard.Header" xml:space="preserve">
+    <value>개인 정보</value>
+  </data>
+  <data name="PrivacyCard.Description" xml:space="preserve">
+    <value>File Size는 어떤 데이터도 수집하지 않으며 어디로도 아무것도 보내지 않습니다.</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>켬</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>끔</value>
+  </data>
+  <data name="OpenInFileSize" xml:space="preserve">
+    <value>File Size에서 열기</value>
+  </data>
+  <data name="SuggestLooking" xml:space="preserve">
+    <value>드라이브를 살펴보는 중…</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>모두 선택</value>
+  </data>
+  <data name="RecycleWithSize" xml:space="preserve">
+    <value>{0}을(를) 휴지통으로 이동</value>
+  </data>
+  <data name="DoneRecycled" xml:space="preserve">
+    <value>{0}을(를) 휴지통으로 이동했습니다. 휴지통을 비우면 공간이 확보됩니다.</value>
+  </data>
+  <data name="DoneDeleted" xml:space="preserve">
+    <value>{0}을(를) 확보했습니다.</value>
+  </data>
+  <data name="EmptyRecycleBin" xml:space="preserve">
+    <value>휴지통 비우기</value>
+  </data>
+  <data name="SuggestCleanup" xml:space="preserve">
+    <value>캐시 및 임시 파일</value>
+  </data>
+  <data name="SuggestCleanupTip" xml:space="preserve">
+    <value>임시 파일, 캐시, 충돌 보고서, 다운로드 폴더의 오래된 설치 프로그램, 3개월 동안 손대지 않은 프로젝트의 빌드 출력입니다. 필요한 프로그램이 다시 만들거나 다시 받습니다.</value>
+  </data>
+  <data name="SuggestDuplicates" xml:space="preserve">
+    <value>중복 파일 및 디스크 이미지</value>
+  </data>
+  <data name="SuggestDuplicatesTip" xml:space="preserve">
+    <value>같은 큰 파일의 사본(하나 제외)과 6개월 동안 사용하지 않은 디스크 이미지입니다. 삭제하기 전에 확인하세요.</value>
+  </data>
+  <data name="SuggestOld" xml:space="preserve">
+    <value>몇 년 동안 손대지 않은 큰 파일</value>
+  </data>
+  <data name="SuggestOldTip" xml:space="preserve">
+    <value>2년 동안 변경되지 않은 100MB 이상의 파일입니다. 아직 필요한지는 사용자만 알 수 있습니다.</value>
+  </data>
+  <data name="SuggestNothingText" xml:space="preserve">
+    <value>검사한 드라이브에 이 목록에 해당하는 항목이 없습니다.</value>
+  </data>
+  <data name="NoteTemp" xml:space="preserve">
+    <value>임시 파일</value>
+  </data>
+  <data name="NoteCache" xml:space="preserve">
+    <value>{0} 캐시, 필요할 때 다시 채워짐</value>
+  </data>
+  <data name="NoteCrashDumps" xml:space="preserve">
+    <value>충돌 보고서</value>
+  </data>
+  <data name="NoteBuild" xml:space="preserve">
+    <value>{0}의 빌드 출력, {1} 이후 변경 없음</value>
+  </data>
+  <data name="NoteInstaller" xml:space="preserve">
+    <value>설치 프로그램, {0}에 다운로드함</value>
+  </data>
+  <data name="NoteDuplicate" xml:space="preserve">
+    <value>{0}과(와) 같음, 해당 파일은 유지됨</value>
+  </data>
+  <data name="NoteDiskImage" xml:space="preserve">
+    <value>디스크 이미지, {0} 이후 변경 없음</value>
+  </data>
+  <data name="NoteOld" xml:space="preserve">
+    <value>{0} 이후 변경 없음</value>
+  </data>
+  <data name="TagCache" xml:space="preserve">
+    <value>{0} 캐시</value>
+  </data>
+  <data name="TagBuild" xml:space="preserve">
+    <value>{0}의 빌드 출력</value>
+  </data>
+  <data name="TagInstaller" xml:space="preserve">
+    <value>설치 프로그램</value>
+  </data>
+  <data name="TagDuplicate" xml:space="preserve">
+    <value>사본</value>
+  </data>
+  <data name="TagDiskImage" xml:space="preserve">
+    <value>디스크 이미지</value>
+  </data>
+  <data name="GroupAi" xml:space="preserve">
+    <value>AI 앱이 제안함</value>
+  </data>
+  <data name="DeletingCount" xml:space="preserve">
+    <value>삭제 중… 지금까지 {0}개 파일</value>
+  </data>
+  <data name="GroupWorth" xml:space="preserve">
+    <value>{0}에서 제안됨</value>
+  </data>
+  <data name="WorthHere" xml:space="preserve">
+    <value>{1}의 {0}을(를) 삭제할 수 있습니다</value>
+  </data>
+  <data name="WorthSelect" xml:space="preserve">
+    <value>모두 선택</value>
+  </data>
+  <data name="WorthShow" xml:space="preserve">
+    <value>보기</value>
+  </data>
+  <data name="WorthInside" xml:space="preserve">
+    <value>안에 {0} 정리 가능</value>
+  </data>
+  <data name="WorthTitle" xml:space="preserve">
+    <value>삭제할 만한 항목</value>
+  </data>
+  <data name="WorthTip" xml:space="preserve">
+    <value>드라이브 아래 목록이 {0}에서 찾은 항목과 각 항목의 이유입니다.</value>
+  </data>
+  <data name="SuggestRecycle" xml:space="preserve">
+    <value>휴지통</value>
+  </data>
+  <data name="SuggestRecycleTip" xml:space="preserve">
+    <value>휴지통으로 삭제한 항목은 휴지통을 비울 때까지 계속 공간을 차지합니다. 비우면 안의 모든 항목이 영구적으로 삭제됩니다.</value>
+  </data>
+  <data name="SuggestDownloads" xml:space="preserve">
+    <value>오래된 다운로드</value>
+  </data>
+  <data name="SuggestDownloadsTip" xml:space="preserve">
+    <value>다운로드 폴더에서 3개월 동안 변경되지 않은 1MB 이상의 파일과 폴더.</value>
+  </data>
+  <data name="SuggestWindows" xml:space="preserve">
+    <value>Windows 잔여 파일</value>
+  </data>
+  <data name="SuggestWindowsTip" xml:space="preserve">
+    <value>업그레이드 후 남은 이전 Windows, 설치된 업데이트의 다운로드, 크래시 덤프. 삭제하려면 Windows에서 관리자 권한을 요청합니다.</value>
+  </data>
+  <data name="SuggestVersions" xml:space="preserve">
+    <value>오래된 앱 버전</value>
+  </data>
+  <data name="SuggestVersionsTip" xml:space="preserve">
+    <value>최신 버전 옆에 남아 있는 SDK와 도구의 이전 버전, 오래된 휴대폰 백업, 어떤 프로젝트도 사용하지 않는 Unity 에디터.</value>
+  </data>
+  <data name="NoteDownload" xml:space="preserve">
+    <value>다운로드 폴더, {0} 이후 변경 없음</value>
+  </data>
+  <data name="TagWindowsOld" xml:space="preserve">
+    <value>이전 Windows</value>
+  </data>
+  <data name="NoteWindowsOld" xml:space="preserve">
+    <value>마지막 업그레이드 전의 Windows. 없으면 이전으로 되돌릴 수 없습니다.</value>
+  </data>
+  <data name="TagUpgrade" xml:space="preserve">
+    <value>업그레이드 파일</value>
+  </data>
+  <data name="NoteUpgrade" xml:space="preserve">
+    <value>Windows 업그레이드가 남긴 파일</value>
+  </data>
+  <data name="TagUpdateCache" xml:space="preserve">
+    <value>업데이트 다운로드</value>
+  </data>
+  <data name="NoteUpdateCache" xml:space="preserve">
+    <value>다운로드된 Windows 업데이트. 필요하면 Windows가 다시 받습니다</value>
+  </data>
+  <data name="TagDelivery" xml:space="preserve">
+    <value>업데이트 공유</value>
+  </data>
+  <data name="NoteDelivery" xml:space="preserve">
+    <value>다른 PC와 공유하려고 보관하는 업데이트</value>
+  </data>
+  <data name="TagSystemDump" xml:space="preserve">
+    <value>크래시 덤프</value>
+  </data>
+  <data name="NoteSystemDump" xml:space="preserve">
+    <value>Windows가 충돌 시 문제 해결용으로 기록한 파일</value>
+  </data>
+  <data name="TagOlderVersion" xml:space="preserve">
+    <value>이전 버전</value>
+  </data>
+  <data name="NoteOlderVersion" xml:space="preserve">
+    <value>이전 버전입니다. 더 새로운 {0}은(는) 유지됩니다</value>
+  </data>
+  <data name="TagUnusedEditor" xml:space="preserve">
+    <value>사용하는 프로젝트 없음</value>
+  </data>
+  <data name="NoteUnusedEditor" xml:space="preserve">
+    <value>Unity {0}: 검사한 드라이브의 어떤 프로젝트도 이 에디터를 사용하지 않습니다</value>
+  </data>
+  <data name="TagBackup" xml:space="preserve">
+    <value>이전 백업</value>
+  </data>
+  <data name="NoteBackup" xml:space="preserve">
+    <value>{0}의 휴대폰 백업. 더 새로운 백업은 유지됩니다</value>
+  </data>
+  <data name="TagRecycled" xml:space="preserve">
+    <value>{0}에 삭제됨</value>
+  </data>
+  <data name="NoteRecycled" xml:space="preserve">
+    <value>{0}에 {1}에서 삭제됨</value>
+  </data>
+  <data name="Cleared" xml:space="preserve">
+    <value>지웠음</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>버전 {0}</value>
+  </data>
+  <data name="DriveUsed" xml:space="preserve">
+    <value>{1} 중 {0} 사용</value>
+  </data>
+  <data name="DriveFree" xml:space="preserve">
+    <value>{0} 사용 가능</value>
+  </data>
+  <data name="StatusShowingSaved" xml:space="preserve">
+    <value>{0}의 마지막 검사 결과를 표시하는 중</value>
+  </data>
+  <data name="StatusLoading" xml:space="preserve">
+    <value>마지막 검사 결과를 여는 중…</value>
+  </data>
+  <data name="StatusScanned" xml:space="preserve">
+    <value>검사 시간: {0}</value>
+  </data>
+  <data name="StatusWatching" xml:space="preserve">
+    <value>파일이 바뀔 때마다 최신 상태로 유지됨</value>
+  </data>
+  <data name="StatusNotScanned" xml:space="preserve">
+    <value>아직 검사하지 않음</value>
+  </data>
+  <data name="Unreadable" xml:space="preserve">
+    <value>사용 중인 공간 중 {0}는 File Size가 열 수 없는 시스템 파일 및 폴더에 있습니다.</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>중지</value>
+  </data>
+  <data name="ScanAgain" xml:space="preserve">
+    <value>다시 검사</value>
+  </data>
+  <data name="Scan" xml:space="preserve">
+    <value>검사</value>
+  </data>
+  <data name="TodayAt" xml:space="preserve">
+    <value>오늘 {0}</value>
+  </data>
+  <data name="Percent" xml:space="preserve">
+    <value>{0}%</value>
+  </data>
+  <data name="ColName" xml:space="preserve">
+    <value>이름</value>
+  </data>
+  <data name="ColOnDisk" xml:space="preserve">
+    <value>디스크 할당 크기</value>
+  </data>
+  <data name="ColShare" xml:space="preserve">
+    <value>비율</value>
+  </data>
+  <data name="ColSize" xml:space="preserve">
+    <value>크기</value>
+  </data>
+  <data name="ColFiles" xml:space="preserve">
+    <value>파일</value>
+  </data>
+  <data name="ColFolders" xml:space="preserve">
+    <value>폴더</value>
+  </data>
+  <data name="ColModified" xml:space="preserve">
+    <value>수정한 날짜</value>
+  </data>
+  <data name="Link" xml:space="preserve">
+    <value>링크</value>
+  </data>
+  <data name="NoAccess" xml:space="preserve">
+    <value>액세스 불가</value>
+  </data>
+  <data name="MoreItems" xml:space="preserve">
+    <value>{0}개 더 보기({1})</value>
+  </data>
+  <data name="FirstScan" xml:space="preserve">
+    <value>이 드라이브를 처음 검사하는 중입니다. 큰 드라이브는 몇 분 걸리며, 그 후에는 File Size를 열자마자 결과가 표시됩니다.</value>
+  </data>
+  <data name="EmptyFolder" xml:space="preserve">
+    <value>이 폴더는 비어 있습니다.</value>
+  </data>
+  <data name="MenuOpen" xml:space="preserve">
+    <value>열기</value>
+  </data>
+  <data name="MenuShow" xml:space="preserve">
+    <value>파일 탐색기에서 표시</value>
+  </data>
+  <data name="OpenInExplorer" xml:space="preserve">
+    <value>파일 탐색기에서 열기</value>
+  </data>
+  <data name="MenuCopyPath" xml:space="preserve">
+    <value>경로 복사</value>
+  </data>
+  <data name="MenuRecycle" xml:space="preserve">
+    <value>휴지통으로 이동</value>
+  </data>
+  <data name="MenuDelete" xml:space="preserve">
+    <value>영구 삭제</value>
+  </data>
+  <data name="MenuProperties" xml:space="preserve">
+    <value>속성</value>
+  </data>
+  <data name="RefusedTitle" xml:space="preserve">
+    <value>File Size는 이 항목을 삭제하지 않습니다</value>
+  </data>
+  <data name="RefusedText" xml:space="preserve">
+    <value>&apos;{0}&apos;은(는) Windows에 속하거나 Windows에 필요한 폴더를 포함하고 있습니다.</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>확인</value>
+  </data>
+  <data name="RecycleTitle" xml:space="preserve">
+    <value>휴지통으로 이동하시겠습니까?</value>
+  </data>
+  <data name="DeleteTitle" xml:space="preserve">
+    <value>영구적으로 삭제하시겠습니까?</value>
+  </data>
+  <data name="RecycleOne" xml:space="preserve">
+    <value>&apos;{0}&apos;({1})을(를) 휴지통으로 이동합니다.</value>
+  </data>
+  <data name="DeleteOne" xml:space="preserve">
+    <value>&apos;{0}&apos;({1})을(를) 삭제합니다. 이 작업은 취소할 수 없습니다.</value>
+  </data>
+  <data name="RecycleMany" xml:space="preserve">
+    <value>항목 {0}개({1})를 휴지통으로 이동합니다.</value>
+  </data>
+  <data name="DeleteMany" xml:space="preserve">
+    <value>항목 {0}개({1})를 삭제합니다. 이 작업은 취소할 수 없습니다.</value>
+  </data>
+  <data name="CautionNote" xml:space="preserve">
+    <value>설치된 프로그램이나 앱에 속한 항목이므로, 삭제하면 해당 프로그램이 작동하지 않을 수 있습니다.</value>
+  </data>
+  <data name="RecycleButton" xml:space="preserve">
+    <value>휴지통으로 이동</value>
+  </data>
+  <data name="DeleteButton" xml:space="preserve">
+    <value>삭제</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>취소</value>
+  </data>
+  <data name="ColType" xml:space="preserve">
+    <value>유형</value>
+  </data>
+  <data name="ChooseColumns" xml:space="preserve">
+    <value>열 선택…</value>
+  </data>
+  <data name="ColumnsTitle" xml:space="preserve">
+    <value>열</value>
+  </data>
+  <data name="ColumnsHint" xml:space="preserve">
+    <value>표시할 열을 선택하고 원하는 순서로 옮기세요.</value>
+  </data>
+  <data name="MoveUp" xml:space="preserve">
+    <value>위로 이동</value>
+  </data>
+  <data name="MoveDown" xml:space="preserve">
+    <value>아래로 이동</value>
+  </data>
+  <data name="FilterPlaceholder" xml:space="preserve">
+    <value>이름 또는 .확장명으로 필터링</value>
+  </data>
+  <data name="FlatList" xml:space="preserve">
+    <value>모든 파일을 한 목록에 표시</value>
+  </data>
+  <data name="NoMatches" xml:space="preserve">
+    <value>&apos;{0}&apos;과(와) 일치하는 항목이 없습니다.</value>
+  </data>
+  <data name="FlatLargestOnly" xml:space="preserve">
+    <value>이렇게 큰 폴더에는 드라이브에서 가장 큰 파일 {0}개만 표시됩니다.</value>
+  </data>
+  <data name="OfCapacity" xml:space="preserve">
+    <value>{0} 중</value>
+  </data>
+  <data name="Scanning" xml:space="preserve">
+    <value>검사 중</value>
+  </data>
+  <data name="ScanProgress" xml:space="preserve">
+    <value>지금까지 폴더 {0}개, 파일 {1}개, {2}</value>
+  </data>
+  <data name="LastScanned" xml:space="preserve">
+    <value>마지막 검사: {0}</value>
+  </data>
+  <data name="SavedHint" xml:space="preserve">
+    <value>이후 변경 내용은 다음 검사 후에 표시됩니다</value>
+  </data>
+  <data name="PcFree" xml:space="preserve">
+    <value>{1} 중 {0} 사용 가능</value>
+  </data>
+  <data name="SelectedTitle.Text" xml:space="preserve">
+    <value>선택됨</value>
+  </data>
+  <data name="SelectedEmpty.Text" xml:space="preserve">
+    <value>표에서 파일과 폴더를 선택하거나(어느 폴더, 어느 드라이브든) File Size의 MCP 서버를 통해 AI 앱이 제안하도록 하세요. 삭제 단추는 여기 있는 항목에만 적용됩니다.</value>
+  </data>
+  <data name="SelectedCount" xml:space="preserve">
+    <value>항목 {0}개, {1}</value>
+  </data>
+  <data name="ClearSelection" xml:space="preserve">
+    <value>선택 지우기</value>
+  </data>
+  <data name="RemoveFromSelection" xml:space="preserve">
+    <value>선택에서 제거</value>
+  </data>
+  <data name="ResizePane" xml:space="preserve">
+    <value>끌어서 창 너비 조정</value>
+  </data>
+  <data name="SelectionPaneTip" xml:space="preserve">
+    <value>선택한 항목 표시 또는 숨기기</value>
+  </data>
+  <data name="HideSelection" xml:space="preserve">
+    <value>숨기기</value>
+  </data>
+  <data name="DeleteTooltip" xml:space="preserve">
+    <value>선택한 항목 삭제: 휴지통으로, 또는 Shift를 누르고 영구 삭제</value>
+  </data>
+  <data name="ClearShort" xml:space="preserve">
+    <value>지우기</value>
+  </data>
+  <data name="SelectedCountOne" xml:space="preserve">
+    <value>항목 1개, {1}</value>
+  </data>
+</root>

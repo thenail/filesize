@@ -1,0 +1,11 @@
+namespace FileSize
+{
+    /// A strip to drag sideways, showing the left-right resize cursor: the
+    /// edge of the navigation pane. A Grid of its own only because the
+    /// cursor is a protected property, which only a subclass can set.
+    [default_interface]
+    runtimeclass SizeGrip : Microsoft.UI.Xaml.Controls.Grid
+    {
+        SizeGrip();
+    }
+}

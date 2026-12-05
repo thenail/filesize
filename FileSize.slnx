@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="ARM64" />
+  </Configurations>
+  <Project Path="src/FileSize.Core/FileSize.Core.vcxproj" />
+  <Project Path="src/FileSize/FileSize.vcxproj" />
+  <Project Path="src/FileSize.Mcp/FileSize.Mcp.vcxproj" />
+  <Project Path="src/FileSize.Shell/FileSize.Shell.vcxproj" />
+  <Project Path="tests/FileSize.Tests/FileSize.Tests.vcxproj" />
+</Solution>

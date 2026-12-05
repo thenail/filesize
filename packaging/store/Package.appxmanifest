@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The Microsoft Store package: the same files the installer and the zip take,
+  packed as an MSIX by build.ps1 -Store, which fills in $Version$ and
+  $Architecture$. See README.md beside this file.
+
+  Identity Name, Publisher and PublisherDisplayName are exactly the values
+  Partner Center gives the app (Product management > Product identity), or it
+  refuses the upload. Never change them once the app is in the Store. The
+  Name comes from the first name reserved for the app, "Filstorlek".
+-->
+<!--
+  Two applications: File Size, and its MCP server (filesize-mcp.exe: no
+  Start entry; `filesize-mcp` on the command line for Claude Desktop, Claude
+  Code, VS Code..., and registered with Windows' on-device agent registry
+  through the com.microsoft.windows.ai.mcpServer extension, which reads
+  mcp\manifest.json - which build.ps1 has the server write itself).
+-->
+<Package
+  xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+  xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+  xmlns:uap3="http://schemas.microsoft.com/appx/manifest/uap/windows10/3"
+  xmlns:uap5="http://schemas.microsoft.com/appx/manifest/uap/windows10/5"
+  xmlns:uap10="http://schemas.microsoft.com/appx/manifest/uap/windows10/10"
+  xmlns:trustedlaunch="http://schemas.microsoft.com/appx/manifest/trustedlaunch/windows10"
+  xmlns:desktop4="http://schemas.microsoft.com/appx/manifest/desktop/windows10/4"
+  xmlns:desktop5="http://schemas.microsoft.com/appx/manifest/desktop/windows10/5"
+  xmlns:com="http://schemas.microsoft.com/appx/manifest/com/windows10"
+  xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+  IgnorableNamespaces="uap uap3 uap5 uap10 trustedlaunch desktop4 desktop5 com rescap">
+
+  <Identity
+    Name="10870thenail.Filstorlek"
+    Publisher="CN=29C2969E-723A-4E87-9379-787C2F8BA50C"
+    Version="$Version$"
+    ProcessorArchitecture="$Architecture$" />
+
+  <!-- The name reserved in Partner Center, which must match exactly. -->
+  <Properties>
+    <DisplayName>File Size</DisplayName>
+    <PublisherDisplayName>thenail</PublisherDisplayName>
+    <Logo>Images\StoreLogo.png</Logo>
+    <!-- The agent registry (the mcpServer extension) needs Trusted Launch:
+         only the package's own signed executables run under its identity. -->
+    <trustedlaunch:TrustedLaunch>true</trustedlaunch:TrustedLaunch>
+    <uap10:PackageIntegrity>
+      <uap10:Content Enforcement="on" />
+    </uap10:PackageIntegrity>
+  </Properties>
+
+  <!-- The same floor as the app (WindowsTargetPlatformMinVersion). -->
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.17763.0" MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+
+  <!-- The app's languages (src\FileSize\Strings). -->
+  <Resources>
+    <Resource Language="en-US" />
+    <Resource Language="da" />
+    <Resource Language="de" />
+    <Resource Language="es" />
+    <Resource Language="fi" />
+    <Resource Language="fr" />
+    <Resource Language="it" />
+    <Resource Language="ja" />
+    <Resource Language="ko" />
+    <Resource Language="nb" />
+    <Resource Language="nl" />
+    <Resource Language="pl" />
+    <Resource Language="pt-BR" />
+    <Resource Language="pt-PT" />
+    <Resource Language="ru" />
+    <Resource Language="sv" />
+    <Resource Language="tr" />
+    <Resource Language="zh-Hans" />
+    <Resource Language="zh-Hant" />
+  </Resources>
+
+  <Applications>
+    <Application Id="FileSize" Executable="FileSize.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements
+        DisplayName="File Size"
+        Description="Shows what takes up the space on your drives, and lets you delete it."
+        BackgroundColor="transparent"
+        Square150x150Logo="Images\Square150x150Logo.png"
+        Square44x44Logo="Images\Square44x44Logo.png" />
+      <Extensions>
+        <!-- `filesize` on the command line, and what the MCP server's
+             open_in_file_size starts. -->
+        <uap5:Extension Category="windows.appExecutionAlias">
+          <uap5:AppExecutionAlias>
+            <uap5:ExecutionAlias Alias="filesize.exe" />
+          </uap5:AppExecutionAlias>
+        </uap5:Extension>
+        <!-- "Open in File Size" on Explorer's right-click menu for a folder
+             and for the inside of one, a drive's included: FileSizeShell.dll
+             (src\FileSize.Shell), whose class ID this is. A drive itself, in
+             This PC, is not a type a package can add a command to. -->
+        <desktop4:Extension Category="windows.fileExplorerContextMenus">
+          <desktop4:FileExplorerContextMenus>
+            <desktop5:ItemType Type="Directory">
+              <desktop5:Verb Id="OpenInFileSize" Clsid="4BC405AC-8B63-4DDB-92C4-E3662F7B5249" />
+            </desktop5:ItemType>
+            <desktop5:ItemType Type="Directory\Background">
+              <desktop5:Verb Id="OpenInFileSize" Clsid="4BC405AC-8B63-4DDB-92C4-E3662F7B5249" />
+            </desktop5:ItemType>
+          </desktop4:FileExplorerContextMenus>
+        </desktop4:Extension>
+        <com:Extension Category="windows.comServer">
+          <com:ComServer>
+            <com:SurrogateServer DisplayName="Open in File Size">
+              <com:Class Id="4BC405AC-8B63-4DDB-92C4-E3662F7B5249" Path="FileSizeShell.dll" ThreadingModel="STA" />
+            </com:SurrogateServer>
+          </com:ComServer>
+        </com:Extension>
+      </Extensions>
+    </Application>
+
+    <Application
+      Id="McpServer"
+      Executable="filesize-mcp.exe"
+      EntryPoint="Windows.FullTrustApplication"
+      desktop4:Subsystem="console"
+      desktop4:SupportsMultipleInstances="true">
+      <uap:VisualElements
+        AppListEntry="none"
+        DisplayName="File Size MCP server"
+        Description="Lets AI apps see what takes up the space on this PC, and clear it up."
+        BackgroundColor="transparent"
+        Square150x150Logo="Images\Square150x150Logo.png"
+        Square44x44Logo="Images\Square44x44Logo.png" />
+      <Extensions>
+        <uap5:Extension Category="windows.appExecutionAlias">
+          <uap5:AppExecutionAlias desktop4:Subsystem="console">
+            <uap5:ExecutionAlias Alias="filesize-mcp.exe" />
+          </uap5:AppExecutionAlias>
+        </uap5:Extension>
+        <uap3:Extension Category="windows.appExtension">
+          <uap3:AppExtension
+            Name="com.microsoft.windows.ai.mcpServer"
+            Id="filesize"
+            DisplayName="File Size"
+            Description="See what takes up the space on this PC, and clear it up."
+            PublicFolder="mcp">
+            <uap3:Properties>
+              <Registration>manifest.json</Registration>
+            </uap3:Properties>
+          </uap3:AppExtension>
+        </uap3:Extension>
+      </Extensions>
+    </Application>
+  </Applications>
+
+  <Capabilities>
+    <!-- Reading every folder on every drive, and deleting through Windows'
+         own file operation: both need a full-trust desktop process. -->
+    <rescap:Capability Name="runFullTrust" />
+    <!-- For the MCP server when Windows runs it contained in an agent
+         session: the folders where big files usually are. The documents
+         library is a restricted capability the Store reviews, so it is left
+         out; Windows asks the user before an agent reads other folders. -->
+    <uap:Capability Name="picturesLibrary" />
+    <uap:Capability Name="videosLibrary" />
+    <uap:Capability Name="musicLibrary" />
+  </Capabilities>
+</Package>

@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from tools\strings.json by tools\Generate-Strings.ps1: edit that, not this. -->
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>Indstillinger</value>
+  </data>
+  <data name="DrivesGroup.Text" xml:space="preserve">
+    <value>Drev</value>
+  </data>
+  <data name="OtherDrivesCard.Header" xml:space="preserve">
+    <value>Flytbare drev og netværksdrev</value>
+  </data>
+  <data name="OtherDrivesCard.Description" xml:space="preserve">
+    <value>Vis USB-drev, hukommelseskort og netværksdrev ud over pc&apos;ens egne. De scannes, når du åbner dem.</value>
+  </data>
+  <data name="OtherDrives.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Flytbare drev og netværksdrev</value>
+  </data>
+  <data name="ScansGroup.Text" xml:space="preserve">
+    <value>Gemte scanninger</value>
+  </data>
+  <data name="SavedScansCard.Header" xml:space="preserve">
+    <value>Ryd gemte scanninger</value>
+  </data>
+  <data name="SavedScansCard.Description" xml:space="preserve">
+    <value>File Size gemmer den seneste scanning af hvert drev på denne pc, så den åbner med dine resultater med det samme.</value>
+  </data>
+  <data name="ClearScansButton.Content" xml:space="preserve">
+    <value>Ryd</value>
+  </data>
+  <data name="AboutGroup.Text" xml:space="preserve">
+    <value>Om</value>
+  </data>
+  <data name="PrivacyCard.Header" xml:space="preserve">
+    <value>Beskyttelse af personlige oplysninger</value>
+  </data>
+  <data name="PrivacyCard.Description" xml:space="preserve">
+    <value>File Size indsamler ingen data og sender aldrig noget nogen steder hen.</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>Til</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Fra</value>
+  </data>
+  <data name="OpenInFileSize" xml:space="preserve">
+    <value>Åbn i File Size</value>
+  </data>
+  <data name="SuggestLooking" xml:space="preserve">
+    <value>Gennemgår drevene…</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>Vælg alle</value>
+  </data>
+  <data name="RecycleWithSize" xml:space="preserve">
+    <value>Flyt {0} til Papirkurv</value>
+  </data>
+  <data name="DoneRecycled" xml:space="preserve">
+    <value>{0} flyttet til Papirkurv. Pladsen frigøres, når Papirkurven tømmes.</value>
+  </data>
+  <data name="DoneDeleted" xml:space="preserve">
+    <value>{0} frigjort.</value>
+  </data>
+  <data name="EmptyRecycleBin" xml:space="preserve">
+    <value>Tøm Papirkurv</value>
+  </data>
+  <data name="SuggestCleanup" xml:space="preserve">
+    <value>Cache og midlertidige filer</value>
+  </data>
+  <data name="SuggestCleanupTip" xml:space="preserve">
+    <value>Midlertidige filer, cache, nedbrudsrapporter, gamle installationsprogrammer i Overførsler og build-output fra projekter, der ikke er rørt i tre måneder. Det, der har brug for dem, laver eller henter dem igen.</value>
+  </data>
+  <data name="SuggestDuplicates" xml:space="preserve">
+    <value>Dubletter og diskbilleder</value>
+  </data>
+  <data name="SuggestDuplicatesTip" xml:space="preserve">
+    <value>Kopier af den samme store fil, alle undtagen én, og diskbilleder, der ikke er brugt i seks måneder. Se dem igennem, før du sletter.</value>
+  </data>
+  <data name="SuggestOld" xml:space="preserve">
+    <value>Store filer, der ikke er rørt i årevis</value>
+  </data>
+  <data name="SuggestOldTip" xml:space="preserve">
+    <value>Filer på 100 MB eller mere, der ikke er ændret i to år. Kun du ved, om de stadig betyder noget.</value>
+  </data>
+  <data name="SuggestNothingText" xml:space="preserve">
+    <value>Ingen af de scannede drev har noget til denne liste.</value>
+  </data>
+  <data name="NoteTemp" xml:space="preserve">
+    <value>Midlertidig fil</value>
+  </data>
+  <data name="NoteCache" xml:space="preserve">
+    <value>Cache for {0}, fyldes igen efter behov</value>
+  </data>
+  <data name="NoteCrashDumps" xml:space="preserve">
+    <value>Nedbrudsrapporter</value>
+  </data>
+  <data name="NoteBuild" xml:space="preserve">
+    <value>Build-output fra {0}, uændret siden {1}</value>
+  </data>
+  <data name="NoteInstaller" xml:space="preserve">
+    <value>Installationsprogram, hentet {0}</value>
+  </data>
+  <data name="NoteDuplicate" xml:space="preserve">
+    <value>Samme som {0}, som beholdes</value>
+  </data>
+  <data name="NoteDiskImage" xml:space="preserve">
+    <value>Diskbillede, uændret siden {0}</value>
+  </data>
+  <data name="NoteOld" xml:space="preserve">
+    <value>Uændret siden {0}</value>
+  </data>
+  <data name="TagCache" xml:space="preserve">
+    <value>Cache for {0}</value>
+  </data>
+  <data name="TagBuild" xml:space="preserve">
+    <value>Build-output fra {0}</value>
+  </data>
+  <data name="TagInstaller" xml:space="preserve">
+    <value>Installationsprogram</value>
+  </data>
+  <data name="TagDuplicate" xml:space="preserve">
+    <value>Kopi</value>
+  </data>
+  <data name="TagDiskImage" xml:space="preserve">
+    <value>Diskbillede</value>
+  </data>
+  <data name="GroupAi" xml:space="preserve">
+    <value>Foreslået af en AI-app</value>
+  </data>
+  <data name="DeletingCount" xml:space="preserve">
+    <value>Sletter… {0} filer indtil videre</value>
+  </data>
+  <data name="GroupWorth" xml:space="preserve">
+    <value>Foreslået i {0}</value>
+  </data>
+  <data name="WorthHere" xml:space="preserve">
+    <value>{0} i {1} er værd at slette</value>
+  </data>
+  <data name="WorthSelect" xml:space="preserve">
+    <value>Vælg dem</value>
+  </data>
+  <data name="WorthShow" xml:space="preserve">
+    <value>Vis</value>
+  </data>
+  <data name="WorthInside" xml:space="preserve">
+    <value>{0} at rydde indeni</value>
+  </data>
+  <data name="WorthTitle" xml:space="preserve">
+    <value>Værd at slette</value>
+  </data>
+  <data name="WorthTip" xml:space="preserve">
+    <value>Det, listerne under drevene fandt i {0}, hver med grunden til at den er med.</value>
+  </data>
+  <data name="SuggestRecycle" xml:space="preserve">
+    <value>Papirkurv</value>
+  </data>
+  <data name="SuggestRecycleTip" xml:space="preserve">
+    <value>Det, du sletter til Papirkurven, fylder stadig, indtil den tømmes. Når den tømmes, slettes alt i den for altid.</value>
+  </data>
+  <data name="SuggestDownloads" xml:space="preserve">
+    <value>Gamle overførsler</value>
+  </data>
+  <data name="SuggestDownloadsTip" xml:space="preserve">
+    <value>Filer og mapper på 1 MB eller mere i Overførsler, som ikke er ændret i tre måneder.</value>
+  </data>
+  <data name="SuggestWindows" xml:space="preserve">
+    <value>Rester fra Windows</value>
+  </data>
+  <data name="SuggestWindowsTip" xml:space="preserve">
+    <value>Den tidligere Windows efter en opgradering, overførsler af installerede opdateringer og nedbrudsdump. Windows beder om administratortilladelse til at slette dem.</value>
+  </data>
+  <data name="SuggestVersions" xml:space="preserve">
+    <value>Gamle appversioner</value>
+  </data>
+  <data name="SuggestVersionsTip" xml:space="preserve">
+    <value>Ældre versioner af SDK&apos;er og værktøjer ved siden af den nyeste, ældre telefonsikkerhedskopier og Unity-editorer, som ingen af dine projekter bruger.</value>
+  </data>
+  <data name="NoteDownload" xml:space="preserve">
+    <value>I Overførsler, uændret siden {0}</value>
+  </data>
+  <data name="TagWindowsOld" xml:space="preserve">
+    <value>Tidligere Windows</value>
+  </data>
+  <data name="NoteWindowsOld" xml:space="preserve">
+    <value>Den Windows, du havde før sidste opgradering. Uden den kan du ikke gå tilbage.</value>
+  </data>
+  <data name="TagUpgrade" xml:space="preserve">
+    <value>Opgraderingsfiler</value>
+  </data>
+  <data name="NoteUpgrade" xml:space="preserve">
+    <value>Filer, en Windows-opgradering har efterladt</value>
+  </data>
+  <data name="TagUpdateCache" xml:space="preserve">
+    <value>Opdateringsoverførsel</value>
+  </data>
+  <data name="NoteUpdateCache" xml:space="preserve">
+    <value>En overført Windows-opdatering; Windows henter den igen, hvis den skal bruges</value>
+  </data>
+  <data name="TagDelivery" xml:space="preserve">
+    <value>Opdateringsdeling</value>
+  </data>
+  <data name="NoteDelivery" xml:space="preserve">
+    <value>Opdateringer gemt til deling med andre pc&apos;er</value>
+  </data>
+  <data name="TagSystemDump" xml:space="preserve">
+    <value>Nedbrudsdump</value>
+  </data>
+  <data name="NoteSystemDump" xml:space="preserve">
+    <value>Skrevet af Windows ved et nedbrud, til fejlfinding</value>
+  </data>
+  <data name="TagOlderVersion" xml:space="preserve">
+    <value>Ældre version</value>
+  </data>
+  <data name="NoteOlderVersion" xml:space="preserve">
+    <value>En ældre version; {0} er nyere og bliver</value>
+  </data>
+  <data name="TagUnusedEditor" xml:space="preserve">
+    <value>Intet projekt bruger den</value>
+  </data>
+  <data name="NoteUnusedEditor" xml:space="preserve">
+    <value>Unity {0}: ingen af dine projekter på de scannede drev bruger denne editor</value>
+  </data>
+  <data name="TagBackup" xml:space="preserve">
+    <value>Ældre sikkerhedskopi</value>
+  </data>
+  <data name="NoteBackup" xml:space="preserve">
+    <value>En telefonsikkerhedskopi fra {0}; en nyere bliver</value>
+  </data>
+  <data name="TagRecycled" xml:space="preserve">
+    <value>Slettet {0}</value>
+  </data>
+  <data name="NoteRecycled" xml:space="preserve">
+    <value>Slettet {0}, fra {1}</value>
+  </data>
+  <data name="Cleared" xml:space="preserve">
+    <value>Ryddet</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Version {0}</value>
+  </data>
+  <data name="DriveUsed" xml:space="preserve">
+    <value>{0} brugt af {1}</value>
+  </data>
+  <data name="DriveFree" xml:space="preserve">
+    <value>{0} ledig</value>
+  </data>
+  <data name="StatusShowingSaved" xml:space="preserve">
+    <value>Viser den seneste scanning fra {0}</value>
+  </data>
+  <data name="StatusLoading" xml:space="preserve">
+    <value>Åbner den seneste scanning…</value>
+  </data>
+  <data name="StatusScanned" xml:space="preserve">
+    <value>Scannet {0}</value>
+  </data>
+  <data name="StatusWatching" xml:space="preserve">
+    <value>Holdes opdateret, når filer ændres</value>
+  </data>
+  <data name="StatusNotScanned" xml:space="preserve">
+    <value>Ikke scannet endnu</value>
+  </data>
+  <data name="Unreadable" xml:space="preserve">
+    <value>{0} af den brugte plads ligger i systemfiler og mapper, som File Size ikke kan åbne.</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="ScanAgain" xml:space="preserve">
+    <value>Scan igen</value>
+  </data>
+  <data name="Scan" xml:space="preserve">
+    <value>Scan</value>
+  </data>
+  <data name="TodayAt" xml:space="preserve">
+    <value>i dag kl. {0}</value>
+  </data>
+  <data name="Percent" xml:space="preserve">
+    <value>{0} %</value>
+  </data>
+  <data name="ColName" xml:space="preserve">
+    <value>Navn</value>
+  </data>
+  <data name="ColOnDisk" xml:space="preserve">
+    <value>Størrelse på disk</value>
+  </data>
+  <data name="ColShare" xml:space="preserve">
+    <value>Andel</value>
+  </data>
+  <data name="ColSize" xml:space="preserve">
+    <value>Størrelse</value>
+  </data>
+  <data name="ColFiles" xml:space="preserve">
+    <value>Filer</value>
+  </data>
+  <data name="ColFolders" xml:space="preserve">
+    <value>Mapper</value>
+  </data>
+  <data name="ColModified" xml:space="preserve">
+    <value>Ændringsdato</value>
+  </data>
+  <data name="Link" xml:space="preserve">
+    <value>Link</value>
+  </data>
+  <data name="NoAccess" xml:space="preserve">
+    <value>Ingen adgang</value>
+  </data>
+  <data name="MoreItems" xml:space="preserve">
+    <value>{0} mere ({1})</value>
+  </data>
+  <data name="FirstScan" xml:space="preserve">
+    <value>Drevet scannes for første gang. På et stort drev tager det et par minutter; derefter åbner File Size med dine resultater med det samme.</value>
+  </data>
+  <data name="EmptyFolder" xml:space="preserve">
+    <value>Denne mappe er tom.</value>
+  </data>
+  <data name="MenuOpen" xml:space="preserve">
+    <value>Åbn</value>
+  </data>
+  <data name="MenuShow" xml:space="preserve">
+    <value>Vis i Stifinder</value>
+  </data>
+  <data name="OpenInExplorer" xml:space="preserve">
+    <value>Åbn i Stifinder</value>
+  </data>
+  <data name="MenuCopyPath" xml:space="preserve">
+    <value>Kopiér sti</value>
+  </data>
+  <data name="MenuRecycle" xml:space="preserve">
+    <value>Flyt til Papirkurv</value>
+  </data>
+  <data name="MenuDelete" xml:space="preserve">
+    <value>Slet permanent</value>
+  </data>
+  <data name="MenuProperties" xml:space="preserve">
+    <value>Egenskaber</value>
+  </data>
+  <data name="RefusedTitle" xml:space="preserve">
+    <value>File Size sletter ikke dette</value>
+  </data>
+  <data name="RefusedText" xml:space="preserve">
+    <value>»{0}« tilhører Windows eller indeholder mapper, som Windows har brug for.</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="RecycleTitle" xml:space="preserve">
+    <value>Flyt til Papirkurv?</value>
+  </data>
+  <data name="DeleteTitle" xml:space="preserve">
+    <value>Slet permanent?</value>
+  </data>
+  <data name="RecycleOne" xml:space="preserve">
+    <value>»{0}« ({1}) flyttes til Papirkurv.</value>
+  </data>
+  <data name="DeleteOne" xml:space="preserve">
+    <value>»{0}« ({1}) slettes. Det kan ikke fortrydes.</value>
+  </data>
+  <data name="RecycleMany" xml:space="preserve">
+    <value>{0} elementer ({1}) flyttes til Papirkurv.</value>
+  </data>
+  <data name="DeleteMany" xml:space="preserve">
+    <value>{0} elementer ({1}) slettes. Det kan ikke fortrydes.</value>
+  </data>
+  <data name="CautionNote" xml:space="preserve">
+    <value>Det hører til et installeret program eller en app, som måske holder op med at virke uden det.</value>
+  </data>
+  <data name="RecycleButton" xml:space="preserve">
+    <value>Flyt til Papirkurv</value>
+  </data>
+  <data name="DeleteButton" xml:space="preserve">
+    <value>Slet</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Annuller</value>
+  </data>
+  <data name="ColType" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="ChooseColumns" xml:space="preserve">
+    <value>Vælg kolonner…</value>
+  </data>
+  <data name="ColumnsTitle" xml:space="preserve">
+    <value>Kolonner</value>
+  </data>
+  <data name="ColumnsHint" xml:space="preserve">
+    <value>Markér de kolonner, der skal vises, og flyt dem i den rækkefølge, du vil have.</value>
+  </data>
+  <data name="MoveUp" xml:space="preserve">
+    <value>Flyt op</value>
+  </data>
+  <data name="MoveDown" xml:space="preserve">
+    <value>Flyt ned</value>
+  </data>
+  <data name="FilterPlaceholder" xml:space="preserve">
+    <value>Filtrér efter navn eller .ext</value>
+  </data>
+  <data name="FlatList" xml:space="preserve">
+    <value>Alle filer i én liste</value>
+  </data>
+  <data name="NoMatches" xml:space="preserve">
+    <value>Intet her matcher »{0}«.</value>
+  </data>
+  <data name="FlatLargestOnly" xml:space="preserve">
+    <value>For en så stor mappe vises kun drevets {0} største filer.</value>
+  </data>
+  <data name="OfCapacity" xml:space="preserve">
+    <value>af {0}</value>
+  </data>
+  <data name="Scanning" xml:space="preserve">
+    <value>Scanner</value>
+  </data>
+  <data name="ScanProgress" xml:space="preserve">
+    <value>{0} mapper, {1} filer, {2} indtil videre</value>
+  </data>
+  <data name="LastScanned" xml:space="preserve">
+    <value>Senest scannet {0}</value>
+  </data>
+  <data name="SavedHint" xml:space="preserve">
+    <value>Ændringer siden da vises efter næste scanning</value>
+  </data>
+  <data name="PcFree" xml:space="preserve">
+    <value>{0} ledig af {1}</value>
+  </data>
+  <data name="SelectedTitle.Text" xml:space="preserve">
+    <value>Markeret</value>
+  </data>
+  <data name="SelectedEmpty.Text" xml:space="preserve">
+    <value>Markér filer og mapper i tabellen - i en hvilken som helst mappe, på et hvilket som helst drev - eller lad en AI-app foreslå dem via File Sizes MCP-server. Sletteknappen virker kun på det, der er her.</value>
+  </data>
+  <data name="SelectedCount" xml:space="preserve">
+    <value>{0} elementer, {1}</value>
+  </data>
+  <data name="ClearSelection" xml:space="preserve">
+    <value>Ryd markeringen</value>
+  </data>
+  <data name="RemoveFromSelection" xml:space="preserve">
+    <value>Fjern fra markeringen</value>
+  </data>
+  <data name="ResizePane" xml:space="preserve">
+    <value>Træk for at ændre rudens bredde</value>
+  </data>
+  <data name="SelectionPaneTip" xml:space="preserve">
+    <value>Vis eller skjul de markerede elementer</value>
+  </data>
+  <data name="HideSelection" xml:space="preserve">
+    <value>Skjul</value>
+  </data>
+  <data name="DeleteTooltip" xml:space="preserve">
+    <value>Slet de markerede elementer: til Papirkurv, eller permanent med Skift</value>
+  </data>
+  <data name="ClearShort" xml:space="preserve">
+    <value>Ryd</value>
+  </data>
+  <data name="SelectedCountOne" xml:space="preserve">
+    <value>1 element, {1}</value>
+  </data>
+</root>

@@ -1,0 +1,4 @@
+LIBRARY FileSizeShell
+EXPORTS
+    DllGetClassObject PRIVATE
+    DllCanUnloadNow PRIVATE

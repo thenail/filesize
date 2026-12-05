@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from tools\strings.json by tools\Generate-Strings.ps1: edit that, not this. -->
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>Ayarlar</value>
+  </data>
+  <data name="DrivesGroup.Text" xml:space="preserve">
+    <value>Sürücüler</value>
+  </data>
+  <data name="OtherDrivesCard.Header" xml:space="preserve">
+    <value>Çıkarılabilir ve ağ sürücüleri</value>
+  </data>
+  <data name="OtherDrivesCard.Description" xml:space="preserve">
+    <value>Bu bilgisayarın kendi sürücülerinin yanında USB sürücüleri, bellek kartları ve ağ sürücülerini de göster. Açtığınızda taranırlar.</value>
+  </data>
+  <data name="OtherDrives.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Çıkarılabilir ve ağ sürücüleri</value>
+  </data>
+  <data name="ScansGroup.Text" xml:space="preserve">
+    <value>Kaydedilen taramalar</value>
+  </data>
+  <data name="SavedScansCard.Header" xml:space="preserve">
+    <value>Kaydedilen taramaları temizle</value>
+  </data>
+  <data name="SavedScansCard.Description" xml:space="preserve">
+    <value>File Size her sürücünün son taramasını bu bilgisayarda saklar, böylece sonuçlarınızla hemen açılır.</value>
+  </data>
+  <data name="ClearScansButton.Content" xml:space="preserve">
+    <value>Temizle</value>
+  </data>
+  <data name="AboutGroup.Text" xml:space="preserve">
+    <value>Hakkında</value>
+  </data>
+  <data name="PrivacyCard.Header" xml:space="preserve">
+    <value>Gizlilik</value>
+  </data>
+  <data name="PrivacyCard.Description" xml:space="preserve">
+    <value>File Size hiçbir veri toplamaz ve hiçbir yere hiçbir şey göndermez.</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>Açık</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Kapalı</value>
+  </data>
+  <data name="OpenInFileSize" xml:space="preserve">
+    <value>File Size&apos;da aç</value>
+  </data>
+  <data name="SuggestLooking" xml:space="preserve">
+    <value>Sürücüler inceleniyor…</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>Tümünü seç</value>
+  </data>
+  <data name="RecycleWithSize" xml:space="preserve">
+    <value>{0} Geri Dönüşüm Kutusu&apos;na taşı</value>
+  </data>
+  <data name="DoneRecycled" xml:space="preserve">
+    <value>{0} Geri Dönüşüm Kutusu&apos;na taşındı. Alan, Geri Dönüşüm Kutusu boşaltıldığında açılır.</value>
+  </data>
+  <data name="DoneDeleted" xml:space="preserve">
+    <value>{0} boşaltıldı.</value>
+  </data>
+  <data name="EmptyRecycleBin" xml:space="preserve">
+    <value>Geri Dönüşüm Kutusu&apos;nu boşalt</value>
+  </data>
+  <data name="SuggestCleanup" xml:space="preserve">
+    <value>Önbellekler ve geçici dosyalar</value>
+  </data>
+  <data name="SuggestCleanupTip" xml:space="preserve">
+    <value>Geçici dosyalar, önbellekler, kilitlenme raporları, İndirilenler&apos;deki eski yükleyiciler ve üç aydır dokunulmamış projelerin derleme çıktıları. Bunlara ihtiyaç duyan ne varsa onları yeniden oluşturur veya indirir.</value>
+  </data>
+  <data name="SuggestDuplicates" xml:space="preserve">
+    <value>Yinelenenler ve disk görüntüleri</value>
+  </data>
+  <data name="SuggestDuplicatesTip" xml:space="preserve">
+    <value>Aynı büyük dosyanın kopyaları (biri hariç) ve altı aydır kullanılmayan disk görüntüleri. Silmeden önce gözden geçirin.</value>
+  </data>
+  <data name="SuggestOld" xml:space="preserve">
+    <value>Yıllardır dokunulmamış büyük dosyalar</value>
+  </data>
+  <data name="SuggestOldTip" xml:space="preserve">
+    <value>İki yıldır değiştirilmemiş, 100 MB veya daha büyük dosyalar. Hâlâ önemli olup olmadıklarını yalnızca siz bilirsiniz.</value>
+  </data>
+  <data name="SuggestNothingText" xml:space="preserve">
+    <value>Taranan sürücülerin hiçbirinde bu liste için bir şey yok.</value>
+  </data>
+  <data name="NoteTemp" xml:space="preserve">
+    <value>Geçici dosya</value>
+  </data>
+  <data name="NoteCache" xml:space="preserve">
+    <value>{0} önbelleği, gerektiğinde yeniden dolar</value>
+  </data>
+  <data name="NoteCrashDumps" xml:space="preserve">
+    <value>Kilitlenme raporları</value>
+  </data>
+  <data name="NoteBuild" xml:space="preserve">
+    <value>{0} derleme çıktısı, {1} tarihinden beri değişmedi</value>
+  </data>
+  <data name="NoteInstaller" xml:space="preserve">
+    <value>Yükleyici, {0} tarihinde indirildi</value>
+  </data>
+  <data name="NoteDuplicate" xml:space="preserve">
+    <value>{0} ile aynı; o dosya tutulur</value>
+  </data>
+  <data name="NoteDiskImage" xml:space="preserve">
+    <value>Disk görüntüsü, {0} tarihinden beri değişmedi</value>
+  </data>
+  <data name="NoteOld" xml:space="preserve">
+    <value>{0} tarihinden beri değişmedi</value>
+  </data>
+  <data name="TagCache" xml:space="preserve">
+    <value>{0} önbelleği</value>
+  </data>
+  <data name="TagBuild" xml:space="preserve">
+    <value>{0} derleme çıktısı</value>
+  </data>
+  <data name="TagInstaller" xml:space="preserve">
+    <value>Yükleyici</value>
+  </data>
+  <data name="TagDuplicate" xml:space="preserve">
+    <value>Kopya</value>
+  </data>
+  <data name="TagDiskImage" xml:space="preserve">
+    <value>Disk görüntüsü</value>
+  </data>
+  <data name="GroupAi" xml:space="preserve">
+    <value>Bir yapay zekâ uygulaması önerdi</value>
+  </data>
+  <data name="DeletingCount" xml:space="preserve">
+    <value>Siliniyor… şu ana kadar {0} dosya</value>
+  </data>
+  <data name="GroupWorth" xml:space="preserve">
+    <value>{0} içinde önerilen</value>
+  </data>
+  <data name="WorthHere" xml:space="preserve">
+    <value>{1} içindeki {0} silinebilir</value>
+  </data>
+  <data name="WorthSelect" xml:space="preserve">
+    <value>Hepsini seç</value>
+  </data>
+  <data name="WorthShow" xml:space="preserve">
+    <value>Göster</value>
+  </data>
+  <data name="WorthInside" xml:space="preserve">
+    <value>İçinde {0} temizlenebilir</value>
+  </data>
+  <data name="WorthTitle" xml:space="preserve">
+    <value>Silinebilir</value>
+  </data>
+  <data name="WorthTip" xml:space="preserve">
+    <value>Sürücülerin altındaki listelerin {0} içinde bulduğu öğeler, her biri nedeniyle.</value>
+  </data>
+  <data name="SuggestRecycle" xml:space="preserve">
+    <value>Geri Dönüşüm Kutusu</value>
+  </data>
+  <data name="SuggestRecycleTip" xml:space="preserve">
+    <value>Geri Dönüşüm Kutusu&apos;na sildikleriniz, kutu boşaltılana kadar yer kaplamaya devam eder. Boşaltmak içindeki her şeyi kalıcı olarak siler.</value>
+  </data>
+  <data name="SuggestDownloads" xml:space="preserve">
+    <value>Eski indirmeler</value>
+  </data>
+  <data name="SuggestDownloadsTip" xml:space="preserve">
+    <value>İndirilenler klasöründe üç aydır değişmemiş, 1 MB veya daha büyük dosya ve klasörler.</value>
+  </data>
+  <data name="SuggestWindows" xml:space="preserve">
+    <value>Windows artıkları</value>
+  </data>
+  <data name="SuggestWindowsTip" xml:space="preserve">
+    <value>Yükseltme sonrası önceki Windows, yüklü güncelleştirmelerin indirmeleri ve kilitlenme dökümleri. Windows bunları silmek için yönetici izni ister.</value>
+  </data>
+  <data name="SuggestVersions" xml:space="preserve">
+    <value>Eski uygulama sürümleri</value>
+  </data>
+  <data name="SuggestVersionsTip" xml:space="preserve">
+    <value>En yenisinin yanında duran eski SDK ve araç sürümleri, eski telefon yedekleri ve projelerinizden hiçbirinin kullanmadığı Unity düzenleyicileri.</value>
+  </data>
+  <data name="NoteDownload" xml:space="preserve">
+    <value>İndirilenler&apos;de, {0} tarihinden beri değişmedi</value>
+  </data>
+  <data name="TagWindowsOld" xml:space="preserve">
+    <value>Önceki Windows</value>
+  </data>
+  <data name="NoteWindowsOld" xml:space="preserve">
+    <value>Son yükseltmeden önceki Windows. Bu olmadan geri dönemezsiniz.</value>
+  </data>
+  <data name="TagUpgrade" xml:space="preserve">
+    <value>Yükseltme dosyaları</value>
+  </data>
+  <data name="NoteUpgrade" xml:space="preserve">
+    <value>Bir Windows yükseltmesinden kalan dosyalar</value>
+  </data>
+  <data name="TagUpdateCache" xml:space="preserve">
+    <value>Güncelleştirme indirmesi</value>
+  </data>
+  <data name="NoteUpdateCache" xml:space="preserve">
+    <value>İndirilmiş bir Windows güncelleştirmesi; gerekirse Windows yeniden indirir</value>
+  </data>
+  <data name="TagDelivery" xml:space="preserve">
+    <value>Güncelleştirme paylaşımı</value>
+  </data>
+  <data name="NoteDelivery" xml:space="preserve">
+    <value>Diğer bilgisayarlarla paylaşmak için tutulan güncelleştirmeler</value>
+  </data>
+  <data name="TagSystemDump" xml:space="preserve">
+    <value>Kilitlenme dökümü</value>
+  </data>
+  <data name="NoteSystemDump" xml:space="preserve">
+    <value>Windows çöktüğünde sorun giderme için yazıldı</value>
+  </data>
+  <data name="TagOlderVersion" xml:space="preserve">
+    <value>Eski sürüm</value>
+  </data>
+  <data name="NoteOlderVersion" xml:space="preserve">
+    <value>Eski bir sürüm; {0} daha yeni ve kalıyor</value>
+  </data>
+  <data name="TagUnusedEditor" xml:space="preserve">
+    <value>Hiçbir proje kullanmıyor</value>
+  </data>
+  <data name="NoteUnusedEditor" xml:space="preserve">
+    <value>Unity {0}: taranan sürücülerdeki projelerinizden hiçbiri bu düzenleyiciyi kullanmıyor</value>
+  </data>
+  <data name="TagBackup" xml:space="preserve">
+    <value>Eski yedek</value>
+  </data>
+  <data name="NoteBackup" xml:space="preserve">
+    <value>{0} tarihli bir telefon yedeği; daha yenisi kalıyor</value>
+  </data>
+  <data name="TagRecycled" xml:space="preserve">
+    <value>{0} tarihinde silindi</value>
+  </data>
+  <data name="NoteRecycled" xml:space="preserve">
+    <value>{0} tarihinde {1} konumundan silindi</value>
+  </data>
+  <data name="Cleared" xml:space="preserve">
+    <value>Temizlendi</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Sürüm {0}</value>
+  </data>
+  <data name="DriveUsed" xml:space="preserve">
+    <value>{1} alanın {0} kadarı kullanılıyor</value>
+  </data>
+  <data name="DriveFree" xml:space="preserve">
+    <value>{0} boş</value>
+  </data>
+  <data name="StatusShowingSaved" xml:space="preserve">
+    <value>{0} tarihli son tarama gösteriliyor</value>
+  </data>
+  <data name="StatusLoading" xml:space="preserve">
+    <value>Son tarama açılıyor…</value>
+  </data>
+  <data name="StatusScanned" xml:space="preserve">
+    <value>Tarandı: {0}</value>
+  </data>
+  <data name="StatusWatching" xml:space="preserve">
+    <value>Dosyalar değiştikçe güncel tutulur</value>
+  </data>
+  <data name="StatusNotScanned" xml:space="preserve">
+    <value>Henüz taranmadı</value>
+  </data>
+  <data name="Unreadable" xml:space="preserve">
+    <value>Kullanılan alanın {0} kadarı, File Size&apos;ın açamadığı sistem dosyalarında ve klasörlerinde.</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Durdur</value>
+  </data>
+  <data name="ScanAgain" xml:space="preserve">
+    <value>Yeniden tara</value>
+  </data>
+  <data name="Scan" xml:space="preserve">
+    <value>Tara</value>
+  </data>
+  <data name="TodayAt" xml:space="preserve">
+    <value>bugün {0}</value>
+  </data>
+  <data name="Percent" xml:space="preserve">
+    <value>%{0}</value>
+  </data>
+  <data name="ColName" xml:space="preserve">
+    <value>Ad</value>
+  </data>
+  <data name="ColOnDisk" xml:space="preserve">
+    <value>Diskteki boyut</value>
+  </data>
+  <data name="ColShare" xml:space="preserve">
+    <value>Pay</value>
+  </data>
+  <data name="ColSize" xml:space="preserve">
+    <value>Boyut</value>
+  </data>
+  <data name="ColFiles" xml:space="preserve">
+    <value>Dosyalar</value>
+  </data>
+  <data name="ColFolders" xml:space="preserve">
+    <value>Klasörler</value>
+  </data>
+  <data name="ColModified" xml:space="preserve">
+    <value>Değiştirme tarihi</value>
+  </data>
+  <data name="Link" xml:space="preserve">
+    <value>Bağlantı</value>
+  </data>
+  <data name="NoAccess" xml:space="preserve">
+    <value>Erişim yok</value>
+  </data>
+  <data name="MoreItems" xml:space="preserve">
+    <value>{0} tane daha ({1})</value>
+  </data>
+  <data name="FirstScan" xml:space="preserve">
+    <value>Bu sürücü ilk kez taranıyor. Büyük bir sürücüde bu birkaç dakika sürer; sonrasında File Size sonuçlarınızla hemen açılır.</value>
+  </data>
+  <data name="EmptyFolder" xml:space="preserve">
+    <value>Bu klasör boş.</value>
+  </data>
+  <data name="MenuOpen" xml:space="preserve">
+    <value>Aç</value>
+  </data>
+  <data name="MenuShow" xml:space="preserve">
+    <value>Dosya Gezgini&apos;nde göster</value>
+  </data>
+  <data name="OpenInExplorer" xml:space="preserve">
+    <value>Dosya Gezgini&apos;nde aç</value>
+  </data>
+  <data name="MenuCopyPath" xml:space="preserve">
+    <value>Yolu kopyala</value>
+  </data>
+  <data name="MenuRecycle" xml:space="preserve">
+    <value>Geri Dönüşüm Kutusu&apos;na taşı</value>
+  </data>
+  <data name="MenuDelete" xml:space="preserve">
+    <value>Kalıcı olarak sil</value>
+  </data>
+  <data name="MenuProperties" xml:space="preserve">
+    <value>Özellikler</value>
+  </data>
+  <data name="RefusedTitle" xml:space="preserve">
+    <value>File Size bunu silmez</value>
+  </data>
+  <data name="RefusedText" xml:space="preserve">
+    <value>&quot;{0}&quot; Windows&apos;a ait veya Windows&apos;un ihtiyaç duyduğu klasörleri içeriyor.</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>Tamam</value>
+  </data>
+  <data name="RecycleTitle" xml:space="preserve">
+    <value>Geri Dönüşüm Kutusu&apos;na taşınsın mı?</value>
+  </data>
+  <data name="DeleteTitle" xml:space="preserve">
+    <value>Kalıcı olarak silinsin mi?</value>
+  </data>
+  <data name="RecycleOne" xml:space="preserve">
+    <value>&quot;{0}&quot; ({1}) Geri Dönüşüm Kutusu&apos;na taşınacak.</value>
+  </data>
+  <data name="DeleteOne" xml:space="preserve">
+    <value>&quot;{0}&quot; ({1}) silinecek. Bu işlem geri alınamaz.</value>
+  </data>
+  <data name="RecycleMany" xml:space="preserve">
+    <value>{0} öğe ({1}) Geri Dönüşüm Kutusu&apos;na taşınacak.</value>
+  </data>
+  <data name="DeleteMany" xml:space="preserve">
+    <value>{0} öğe ({1}) silinecek. Bu işlem geri alınamaz.</value>
+  </data>
+  <data name="CautionNote" xml:space="preserve">
+    <value>Yüklü bir programa veya uygulamaya ait; onsuz çalışmayı durdurabilir.</value>
+  </data>
+  <data name="RecycleButton" xml:space="preserve">
+    <value>Geri Dönüşüm Kutusu&apos;na taşı</value>
+  </data>
+  <data name="DeleteButton" xml:space="preserve">
+    <value>Sil</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="ColType" xml:space="preserve">
+    <value>Tür</value>
+  </data>
+  <data name="ChooseColumns" xml:space="preserve">
+    <value>Sütunları seç…</value>
+  </data>
+  <data name="ColumnsTitle" xml:space="preserve">
+    <value>Sütunlar</value>
+  </data>
+  <data name="ColumnsHint" xml:space="preserve">
+    <value>Gösterilecek sütunları işaretleyin ve istediğiniz sıraya taşıyın.</value>
+  </data>
+  <data name="MoveUp" xml:space="preserve">
+    <value>Yukarı taşı</value>
+  </data>
+  <data name="MoveDown" xml:space="preserve">
+    <value>Aşağı taşı</value>
+  </data>
+  <data name="FilterPlaceholder" xml:space="preserve">
+    <value>Ada veya .uzantıya göre filtrele</value>
+  </data>
+  <data name="FlatList" xml:space="preserve">
+    <value>Tüm dosyalar tek listede</value>
+  </data>
+  <data name="NoMatches" xml:space="preserve">
+    <value>&quot;{0}&quot; ile eşleşen bir şey yok.</value>
+  </data>
+  <data name="FlatLargestOnly" xml:space="preserve">
+    <value>Bu kadar büyük bir klasör için yalnızca sürücünün en büyük {0} dosyası listelenir.</value>
+  </data>
+  <data name="OfCapacity" xml:space="preserve">
+    <value>/ {0}</value>
+  </data>
+  <data name="Scanning" xml:space="preserve">
+    <value>Taranıyor</value>
+  </data>
+  <data name="ScanProgress" xml:space="preserve">
+    <value>Şu ana kadar {0} klasör, {1} dosya, {2}</value>
+  </data>
+  <data name="LastScanned" xml:space="preserve">
+    <value>Son tarama: {0}</value>
+  </data>
+  <data name="SavedHint" xml:space="preserve">
+    <value>O zamandan beri yapılan değişiklikler bir sonraki taramadan sonra görünür</value>
+  </data>
+  <data name="PcFree" xml:space="preserve">
+    <value>{1} alanın {0} kadarı boş</value>
+  </data>
+  <data name="SelectedTitle.Text" xml:space="preserve">
+    <value>Seçilenler</value>
+  </data>
+  <data name="SelectedEmpty.Text" xml:space="preserve">
+    <value>Tablodaki dosya ve klasörleri işaretleyin (herhangi bir klasörde, herhangi bir sürücüde) ya da File Size&apos;ın MCP sunucusu aracılığıyla bir yapay zeka uygulamasının önermesine izin verin. Sil düğmesi yalnızca buradakilere uygulanır.</value>
+  </data>
+  <data name="SelectedCount" xml:space="preserve">
+    <value>{0} öğe, {1}</value>
+  </data>
+  <data name="ClearSelection" xml:space="preserve">
+    <value>Seçimi temizle</value>
+  </data>
+  <data name="RemoveFromSelection" xml:space="preserve">
+    <value>Seçimden kaldır</value>
+  </data>
+  <data name="ResizePane" xml:space="preserve">
+    <value>Bölmenin genişliğini değiştirmek için sürükleyin</value>
+  </data>
+  <data name="SelectionPaneTip" xml:space="preserve">
+    <value>Seçili öğeleri göster veya gizle</value>
+  </data>
+  <data name="HideSelection" xml:space="preserve">
+    <value>Gizle</value>
+  </data>
+  <data name="DeleteTooltip" xml:space="preserve">
+    <value>Seçili öğeleri sil: Geri Dönüşüm Kutusu&apos;na veya Shift ile kalıcı olarak</value>
+  </data>
+  <data name="ClearShort" xml:space="preserve">
+    <value>Temizle</value>
+  </data>
+  <data name="SelectedCountOne" xml:space="preserve">
+    <value>1 öğe, {1}</value>
+  </data>
+</root>

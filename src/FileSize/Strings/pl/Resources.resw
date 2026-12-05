@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from tools\strings.json by tools\Generate-Strings.ps1: edit that, not this. -->
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>Ustawienia</value>
+  </data>
+  <data name="DrivesGroup.Text" xml:space="preserve">
+    <value>Dyski</value>
+  </data>
+  <data name="OtherDrivesCard.Header" xml:space="preserve">
+    <value>Dyski wymienne i sieciowe</value>
+  </data>
+  <data name="OtherDrivesCard.Description" xml:space="preserve">
+    <value>Pokazuj oprócz dysków tego komputera także dyski USB, karty pamięci i dyski sieciowe. Są skanowane po otwarciu.</value>
+  </data>
+  <data name="OtherDrives.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Dyski wymienne i sieciowe</value>
+  </data>
+  <data name="ScansGroup.Text" xml:space="preserve">
+    <value>Zapisane skany</value>
+  </data>
+  <data name="SavedScansCard.Header" xml:space="preserve">
+    <value>Wyczyść zapisane skany</value>
+  </data>
+  <data name="SavedScansCard.Description" xml:space="preserve">
+    <value>File Size przechowuje ostatni skan każdego dysku na tym komputerze, więc od razu otwiera się z wynikami.</value>
+  </data>
+  <data name="ClearScansButton.Content" xml:space="preserve">
+    <value>Wyczyść</value>
+  </data>
+  <data name="AboutGroup.Text" xml:space="preserve">
+    <value>Informacje</value>
+  </data>
+  <data name="PrivacyCard.Header" xml:space="preserve">
+    <value>Prywatność</value>
+  </data>
+  <data name="PrivacyCard.Description" xml:space="preserve">
+    <value>File Size nie zbiera żadnych danych i nigdy niczego nigdzie nie wysyła.</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>Włączone</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Wyłączone</value>
+  </data>
+  <data name="OpenInFileSize" xml:space="preserve">
+    <value>Otwórz w programie File Size</value>
+  </data>
+  <data name="SuggestLooking" xml:space="preserve">
+    <value>Przeglądanie dysków…</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>Zaznacz wszystko</value>
+  </data>
+  <data name="RecycleWithSize" xml:space="preserve">
+    <value>Przenieś {0} do Kosza</value>
+  </data>
+  <data name="DoneRecycled" xml:space="preserve">
+    <value>Przeniesiono {0} do Kosza. Miejsce zostanie zwolnione po opróżnieniu Kosza.</value>
+  </data>
+  <data name="DoneDeleted" xml:space="preserve">
+    <value>Zwolniono {0}.</value>
+  </data>
+  <data name="EmptyRecycleBin" xml:space="preserve">
+    <value>Opróżnij Kosz</value>
+  </data>
+  <data name="SuggestCleanup" xml:space="preserve">
+    <value>Pamięć podręczna i pliki tymczasowe</value>
+  </data>
+  <data name="SuggestCleanupTip" xml:space="preserve">
+    <value>Pliki tymczasowe, pamięć podręczna, raporty o awariach, stare instalatory w folderze Pobrane i wyniki kompilacji projektów nieruszanych od trzech miesięcy. To, co ich potrzebuje, utworzy je lub pobierze ponownie.</value>
+  </data>
+  <data name="SuggestDuplicates" xml:space="preserve">
+    <value>Duplikaty i obrazy dysków</value>
+  </data>
+  <data name="SuggestDuplicatesTip" xml:space="preserve">
+    <value>Kopie tego samego dużego pliku, oprócz jednej, oraz obrazy dysków nieużywane od sześciu miesięcy. Przejrzyj je przed usunięciem.</value>
+  </data>
+  <data name="SuggestOld" xml:space="preserve">
+    <value>Duże pliki nieruszane od lat</value>
+  </data>
+  <data name="SuggestOldTip" xml:space="preserve">
+    <value>Pliki o rozmiarze 100 MB lub większym, niezmieniane od dwóch lat. Tylko Ty wiesz, czy są jeszcze ważne.</value>
+  </data>
+  <data name="SuggestNothingText" xml:space="preserve">
+    <value>Na żadnym ze skanowanych dysków nie ma nic do tej listy.</value>
+  </data>
+  <data name="NoteTemp" xml:space="preserve">
+    <value>Plik tymczasowy</value>
+  </data>
+  <data name="NoteCache" xml:space="preserve">
+    <value>Pamięć podręczna: {0}, wypełniana ponownie w razie potrzeby</value>
+  </data>
+  <data name="NoteCrashDumps" xml:space="preserve">
+    <value>Raporty o awariach</value>
+  </data>
+  <data name="NoteBuild" xml:space="preserve">
+    <value>Wynik kompilacji projektu {0}, bez zmian od {1}</value>
+  </data>
+  <data name="NoteInstaller" xml:space="preserve">
+    <value>Instalator, pobrany {0}</value>
+  </data>
+  <data name="NoteDuplicate" xml:space="preserve">
+    <value>Taki sam jak {0}, który zostaje</value>
+  </data>
+  <data name="NoteDiskImage" xml:space="preserve">
+    <value>Obraz dysku, bez zmian od {0}</value>
+  </data>
+  <data name="NoteOld" xml:space="preserve">
+    <value>Bez zmian od {0}</value>
+  </data>
+  <data name="TagCache" xml:space="preserve">
+    <value>Pamięć podręczna: {0}</value>
+  </data>
+  <data name="TagBuild" xml:space="preserve">
+    <value>Wynik kompilacji projektu {0}</value>
+  </data>
+  <data name="TagInstaller" xml:space="preserve">
+    <value>Instalator</value>
+  </data>
+  <data name="TagDuplicate" xml:space="preserve">
+    <value>Kopia</value>
+  </data>
+  <data name="TagDiskImage" xml:space="preserve">
+    <value>Obraz dysku</value>
+  </data>
+  <data name="GroupAi" xml:space="preserve">
+    <value>Zaproponowane przez aplikację AI</value>
+  </data>
+  <data name="DeletingCount" xml:space="preserve">
+    <value>Usuwanie… dotąd {0} plików</value>
+  </data>
+  <data name="GroupWorth" xml:space="preserve">
+    <value>Sugerowane w {0}</value>
+  </data>
+  <data name="WorthHere" xml:space="preserve">
+    <value>{0} w {1} warto usunąć</value>
+  </data>
+  <data name="WorthSelect" xml:space="preserve">
+    <value>Zaznacz je</value>
+  </data>
+  <data name="WorthShow" xml:space="preserve">
+    <value>Pokaż</value>
+  </data>
+  <data name="WorthInside" xml:space="preserve">
+    <value>{0} do wyczyszczenia w środku</value>
+  </data>
+  <data name="WorthTitle" xml:space="preserve">
+    <value>Warte usunięcia</value>
+  </data>
+  <data name="WorthTip" xml:space="preserve">
+    <value>Co listy pod dyskami znalazły w {0}, każdy element z powodem.</value>
+  </data>
+  <data name="SuggestRecycle" xml:space="preserve">
+    <value>Kosz</value>
+  </data>
+  <data name="SuggestRecycleTip" xml:space="preserve">
+    <value>To, co usuwasz do Kosza, nadal zajmuje miejsce, dopóki Kosz nie zostanie opróżniony. Opróżnienie usuwa całą zawartość na zawsze.</value>
+  </data>
+  <data name="SuggestDownloads" xml:space="preserve">
+    <value>Stare pobrane pliki</value>
+  </data>
+  <data name="SuggestDownloadsTip" xml:space="preserve">
+    <value>Pliki i foldery o rozmiarze co najmniej 1 MB w folderze Pobrane, niezmieniane od trzech miesięcy.</value>
+  </data>
+  <data name="SuggestWindows" xml:space="preserve">
+    <value>Pozostałości systemu Windows</value>
+  </data>
+  <data name="SuggestWindowsTip" xml:space="preserve">
+    <value>Poprzedni system Windows po uaktualnieniu, pobrane pliki zainstalowanych aktualizacji i zrzuty awaryjne. Do ich usunięcia Windows prosi o uprawnienia administratora.</value>
+  </data>
+  <data name="SuggestVersions" xml:space="preserve">
+    <value>Stare wersje aplikacji</value>
+  </data>
+  <data name="SuggestVersionsTip" xml:space="preserve">
+    <value>Starsze wersje zestawów SDK i narzędzi obok najnowszej, starsze kopie zapasowe telefonu oraz edytory Unity, których nie używa żaden z Twoich projektów.</value>
+  </data>
+  <data name="NoteDownload" xml:space="preserve">
+    <value>W folderze Pobrane, bez zmian od {0}</value>
+  </data>
+  <data name="TagWindowsOld" xml:space="preserve">
+    <value>Poprzedni Windows</value>
+  </data>
+  <data name="NoteWindowsOld" xml:space="preserve">
+    <value>Windows sprzed ostatniego uaktualnienia. Bez niego nie można już wrócić.</value>
+  </data>
+  <data name="TagUpgrade" xml:space="preserve">
+    <value>Pliki uaktualnienia</value>
+  </data>
+  <data name="NoteUpgrade" xml:space="preserve">
+    <value>Pliki pozostawione przez uaktualnienie systemu Windows</value>
+  </data>
+  <data name="TagUpdateCache" xml:space="preserve">
+    <value>Pobrana aktualizacja</value>
+  </data>
+  <data name="NoteUpdateCache" xml:space="preserve">
+    <value>Pobrana aktualizacja systemu Windows; Windows pobierze ją ponownie w razie potrzeby</value>
+  </data>
+  <data name="TagDelivery" xml:space="preserve">
+    <value>Udostępnianie aktualizacji</value>
+  </data>
+  <data name="NoteDelivery" xml:space="preserve">
+    <value>Aktualizacje przechowywane do udostępniania innym komputerom</value>
+  </data>
+  <data name="TagSystemDump" xml:space="preserve">
+    <value>Zrzut awaryjny</value>
+  </data>
+  <data name="NoteSystemDump" xml:space="preserve">
+    <value>Zapisany przez Windows podczas awarii, do rozwiązywania problemów</value>
+  </data>
+  <data name="TagOlderVersion" xml:space="preserve">
+    <value>Starsza wersja</value>
+  </data>
+  <data name="NoteOlderVersion" xml:space="preserve">
+    <value>Starsza wersja; {0} jest nowsza i zostaje</value>
+  </data>
+  <data name="TagUnusedEditor" xml:space="preserve">
+    <value>Nie używa go żaden projekt</value>
+  </data>
+  <data name="NoteUnusedEditor" xml:space="preserve">
+    <value>Unity {0}: żaden z Twoich projektów na przeskanowanych dyskach nie używa tego edytora</value>
+  </data>
+  <data name="TagBackup" xml:space="preserve">
+    <value>Starsza kopia zapasowa</value>
+  </data>
+  <data name="NoteBackup" xml:space="preserve">
+    <value>Kopia zapasowa telefonu z {0}; nowsza zostaje</value>
+  </data>
+  <data name="TagRecycled" xml:space="preserve">
+    <value>Usunięto {0}</value>
+  </data>
+  <data name="NoteRecycled" xml:space="preserve">
+    <value>Usunięto {0}, z {1}</value>
+  </data>
+  <data name="Cleared" xml:space="preserve">
+    <value>Wyczyszczono</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Wersja {0}</value>
+  </data>
+  <data name="DriveUsed" xml:space="preserve">
+    <value>Zajęte {0} z {1}</value>
+  </data>
+  <data name="DriveFree" xml:space="preserve">
+    <value>Wolne {0}</value>
+  </data>
+  <data name="StatusShowingSaved" xml:space="preserve">
+    <value>Wyświetlany jest ostatni skan z {0}</value>
+  </data>
+  <data name="StatusLoading" xml:space="preserve">
+    <value>Otwieranie ostatniego skanu…</value>
+  </data>
+  <data name="StatusScanned" xml:space="preserve">
+    <value>Zeskanowano: {0}</value>
+  </data>
+  <data name="StatusWatching" xml:space="preserve">
+    <value>Aktualizowane na bieżąco przy zmianach plików</value>
+  </data>
+  <data name="StatusNotScanned" xml:space="preserve">
+    <value>Jeszcze nie zeskanowano</value>
+  </data>
+  <data name="Unreadable" xml:space="preserve">
+    <value>{0} zajętego miejsca to pliki i foldery systemowe, których File Size nie może otworzyć.</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Zatrzymaj</value>
+  </data>
+  <data name="ScanAgain" xml:space="preserve">
+    <value>Skanuj ponownie</value>
+  </data>
+  <data name="Scan" xml:space="preserve">
+    <value>Skanuj</value>
+  </data>
+  <data name="TodayAt" xml:space="preserve">
+    <value>dzisiaj o {0}</value>
+  </data>
+  <data name="Percent" xml:space="preserve">
+    <value>{0}%</value>
+  </data>
+  <data name="ColName" xml:space="preserve">
+    <value>Nazwa</value>
+  </data>
+  <data name="ColOnDisk" xml:space="preserve">
+    <value>Rozmiar na dysku</value>
+  </data>
+  <data name="ColShare" xml:space="preserve">
+    <value>Udział</value>
+  </data>
+  <data name="ColSize" xml:space="preserve">
+    <value>Rozmiar</value>
+  </data>
+  <data name="ColFiles" xml:space="preserve">
+    <value>Pliki</value>
+  </data>
+  <data name="ColFolders" xml:space="preserve">
+    <value>Foldery</value>
+  </data>
+  <data name="ColModified" xml:space="preserve">
+    <value>Data modyfikacji</value>
+  </data>
+  <data name="Link" xml:space="preserve">
+    <value>Łącze</value>
+  </data>
+  <data name="NoAccess" xml:space="preserve">
+    <value>Brak dostępu</value>
+  </data>
+  <data name="MoreItems" xml:space="preserve">
+    <value>Jeszcze {0} ({1})</value>
+  </data>
+  <data name="FirstScan" xml:space="preserve">
+    <value>Ten dysk jest skanowany po raz pierwszy. Na dużym dysku trwa to kilka minut; potem File Size od razu otwiera się z wynikami.</value>
+  </data>
+  <data name="EmptyFolder" xml:space="preserve">
+    <value>Ten folder jest pusty.</value>
+  </data>
+  <data name="MenuOpen" xml:space="preserve">
+    <value>Otwórz</value>
+  </data>
+  <data name="MenuShow" xml:space="preserve">
+    <value>Pokaż w Eksploratorze plików</value>
+  </data>
+  <data name="OpenInExplorer" xml:space="preserve">
+    <value>Otwórz w Eksploratorze plików</value>
+  </data>
+  <data name="MenuCopyPath" xml:space="preserve">
+    <value>Kopiuj ścieżkę</value>
+  </data>
+  <data name="MenuRecycle" xml:space="preserve">
+    <value>Przenieś do Kosza</value>
+  </data>
+  <data name="MenuDelete" xml:space="preserve">
+    <value>Usuń trwale</value>
+  </data>
+  <data name="MenuProperties" xml:space="preserve">
+    <value>Właściwości</value>
+  </data>
+  <data name="RefusedTitle" xml:space="preserve">
+    <value>File Size tego nie usunie</value>
+  </data>
+  <data name="RefusedText" xml:space="preserve">
+    <value>„{0}” należy do systemu Windows lub zawiera foldery, których Windows potrzebuje.</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="RecycleTitle" xml:space="preserve">
+    <value>Przenieść do Kosza?</value>
+  </data>
+  <data name="DeleteTitle" xml:space="preserve">
+    <value>Usunąć trwale?</value>
+  </data>
+  <data name="RecycleOne" xml:space="preserve">
+    <value>„{0}” ({1}) zostanie przeniesiony do Kosza.</value>
+  </data>
+  <data name="DeleteOne" xml:space="preserve">
+    <value>„{0}” ({1}) zostanie usunięty. Tej operacji nie można cofnąć.</value>
+  </data>
+  <data name="RecycleMany" xml:space="preserve">
+    <value>Elementy ({0}, {1}) zostaną przeniesione do Kosza.</value>
+  </data>
+  <data name="DeleteMany" xml:space="preserve">
+    <value>Elementy ({0}, {1}) zostaną usunięte. Tej operacji nie można cofnąć.</value>
+  </data>
+  <data name="CautionNote" xml:space="preserve">
+    <value>Należy do zainstalowanego programu lub aplikacji, które bez tego mogą przestać działać.</value>
+  </data>
+  <data name="RecycleButton" xml:space="preserve">
+    <value>Przenieś do Kosza</value>
+  </data>
+  <data name="DeleteButton" xml:space="preserve">
+    <value>Usuń</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Anuluj</value>
+  </data>
+  <data name="ColType" xml:space="preserve">
+    <value>Typ</value>
+  </data>
+  <data name="ChooseColumns" xml:space="preserve">
+    <value>Wybierz kolumny…</value>
+  </data>
+  <data name="ColumnsTitle" xml:space="preserve">
+    <value>Kolumny</value>
+  </data>
+  <data name="ColumnsHint" xml:space="preserve">
+    <value>Zaznacz kolumny do wyświetlenia i ustaw je w wybranej kolejności.</value>
+  </data>
+  <data name="MoveUp" xml:space="preserve">
+    <value>Przenieś w górę</value>
+  </data>
+  <data name="MoveDown" xml:space="preserve">
+    <value>Przenieś w dół</value>
+  </data>
+  <data name="FilterPlaceholder" xml:space="preserve">
+    <value>Filtruj według nazwy lub .roz</value>
+  </data>
+  <data name="FlatList" xml:space="preserve">
+    <value>Wszystkie pliki na jednej liście</value>
+  </data>
+  <data name="NoMatches" xml:space="preserve">
+    <value>Nic tu nie pasuje do „{0}”.</value>
+  </data>
+  <data name="FlatLargestOnly" xml:space="preserve">
+    <value>Dla tak dużego folderu wyświetlanych jest tylko {0} największych plików dysku.</value>
+  </data>
+  <data name="OfCapacity" xml:space="preserve">
+    <value>z {0}</value>
+  </data>
+  <data name="Scanning" xml:space="preserve">
+    <value>Skanowanie</value>
+  </data>
+  <data name="ScanProgress" xml:space="preserve">
+    <value>Dotąd folderów: {0}, plików: {1}, {2}</value>
+  </data>
+  <data name="LastScanned" xml:space="preserve">
+    <value>Ostatnio skanowano: {0}</value>
+  </data>
+  <data name="SavedHint" xml:space="preserve">
+    <value>Późniejsze zmiany pojawią się po następnym skanie</value>
+  </data>
+  <data name="PcFree" xml:space="preserve">
+    <value>Wolne {0} z {1}</value>
+  </data>
+  <data name="SelectedTitle.Text" xml:space="preserve">
+    <value>Zaznaczone</value>
+  </data>
+  <data name="SelectedEmpty.Text" xml:space="preserve">
+    <value>Zaznacz pliki i foldery w tabeli - w dowolnym folderze i na dowolnym dysku - lub pozwól aplikacji AI zasugerować je przez serwer MCP programu File Size. Przycisk usuwania działa tylko na to, co jest tutaj.</value>
+  </data>
+  <data name="SelectedCount" xml:space="preserve">
+    <value>Elementy: {0}, {1}</value>
+  </data>
+  <data name="ClearSelection" xml:space="preserve">
+    <value>Wyczyść zaznaczenie</value>
+  </data>
+  <data name="RemoveFromSelection" xml:space="preserve">
+    <value>Usuń z zaznaczenia</value>
+  </data>
+  <data name="ResizePane" xml:space="preserve">
+    <value>Przeciągnij, aby zmienić szerokość okienka</value>
+  </data>
+  <data name="SelectionPaneTip" xml:space="preserve">
+    <value>Pokaż lub ukryj zaznaczone elementy</value>
+  </data>
+  <data name="HideSelection" xml:space="preserve">
+    <value>Ukryj</value>
+  </data>
+  <data name="DeleteTooltip" xml:space="preserve">
+    <value>Usuń zaznaczone elementy: do Kosza lub trwale z klawiszem Shift</value>
+  </data>
+  <data name="ClearShort" xml:space="preserve">
+    <value>Wyczyść</value>
+  </data>
+  <data name="SelectedCountOne" xml:space="preserve">
+    <value>Elementy: 1, {1}</value>
+  </data>
+</root>

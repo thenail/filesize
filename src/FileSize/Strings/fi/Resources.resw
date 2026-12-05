@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from tools\strings.json by tools\Generate-Strings.ps1: edit that, not this. -->
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>Asetukset</value>
+  </data>
+  <data name="DrivesGroup.Text" xml:space="preserve">
+    <value>Asemat</value>
+  </data>
+  <data name="OtherDrivesCard.Header" xml:space="preserve">
+    <value>Siirrettävät asemat ja verkkoasemat</value>
+  </data>
+  <data name="OtherDrivesCard.Description" xml:space="preserve">
+    <value>Näytä tietokoneen omien asemien lisäksi USB-asemat, muistikortit ja verkkoasemat. Ne tarkistetaan, kun avaat ne.</value>
+  </data>
+  <data name="OtherDrives.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Siirrettävät asemat ja verkkoasemat</value>
+  </data>
+  <data name="ScansGroup.Text" xml:space="preserve">
+    <value>Tallennetut tarkistukset</value>
+  </data>
+  <data name="SavedScansCard.Header" xml:space="preserve">
+    <value>Tyhjennä tallennetut tarkistukset</value>
+  </data>
+  <data name="SavedScansCard.Description" xml:space="preserve">
+    <value>File Size säilyttää kunkin aseman viimeisimmän tarkistuksen tässä tietokoneessa, joten tulokset näkyvät heti avattaessa.</value>
+  </data>
+  <data name="ClearScansButton.Content" xml:space="preserve">
+    <value>Tyhjennä</value>
+  </data>
+  <data name="AboutGroup.Text" xml:space="preserve">
+    <value>Tietoja</value>
+  </data>
+  <data name="PrivacyCard.Header" xml:space="preserve">
+    <value>Tietosuoja</value>
+  </data>
+  <data name="PrivacyCard.Description" xml:space="preserve">
+    <value>File Size ei kerää mitään tietoja eikä lähetä koskaan mitään minnekään.</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>Käytössä</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Ei käytössä</value>
+  </data>
+  <data name="OpenInFileSize" xml:space="preserve">
+    <value>Avaa File Sizessa</value>
+  </data>
+  <data name="SuggestLooking" xml:space="preserve">
+    <value>Käydään asemia läpi…</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>Valitse kaikki</value>
+  </data>
+  <data name="RecycleWithSize" xml:space="preserve">
+    <value>Siirrä {0} roskakoriin</value>
+  </data>
+  <data name="DoneRecycled" xml:space="preserve">
+    <value>{0} siirretty roskakoriin. Tila vapautuu, kun roskakori tyhjennetään.</value>
+  </data>
+  <data name="DoneDeleted" xml:space="preserve">
+    <value>{0} vapautettu.</value>
+  </data>
+  <data name="EmptyRecycleBin" xml:space="preserve">
+    <value>Tyhjennä roskakori</value>
+  </data>
+  <data name="SuggestCleanup" xml:space="preserve">
+    <value>Välimuistit ja väliaikaiset tiedostot</value>
+  </data>
+  <data name="SuggestCleanupTip" xml:space="preserve">
+    <value>Väliaikaiset tiedostot, välimuistit, kaatumisraportit, vanhat asennusohjelmat Ladatut tiedostot -kansiossa ja kolme kuukautta koskemattomien projektien käännöstulokset. Ne, jotka niitä tarvitsevat, luovat tai lataavat ne uudelleen.</value>
+  </data>
+  <data name="SuggestDuplicates" xml:space="preserve">
+    <value>Kaksoiskappaleet ja levykuvat</value>
+  </data>
+  <data name="SuggestDuplicatesTip" xml:space="preserve">
+    <value>Saman suuren tiedoston kopiot yhtä lukuun ottamatta sekä levykuvat, joita ei ole käytetty kuuteen kuukauteen. Käy ne läpi ennen poistamista.</value>
+  </data>
+  <data name="SuggestOld" xml:space="preserve">
+    <value>Vuosia koskemattomat suuret tiedostot</value>
+  </data>
+  <data name="SuggestOldTip" xml:space="preserve">
+    <value>Vähintään 100 Mt:n tiedostot, joita ei ole muutettu kahteen vuoteen. Vain sinä tiedät, ovatko ne vielä tärkeitä.</value>
+  </data>
+  <data name="SuggestNothingText" xml:space="preserve">
+    <value>Millään tarkistetulla asemalla ei ole mitään tähän luetteloon.</value>
+  </data>
+  <data name="NoteTemp" xml:space="preserve">
+    <value>Väliaikainen tiedosto</value>
+  </data>
+  <data name="NoteCache" xml:space="preserve">
+    <value>Sovelluksen {0} välimuisti, täyttyy uudelleen tarvittaessa</value>
+  </data>
+  <data name="NoteCrashDumps" xml:space="preserve">
+    <value>Kaatumisraportit</value>
+  </data>
+  <data name="NoteBuild" xml:space="preserve">
+    <value>Projektin {0} käännöstulos, muuttumaton {1} lähtien</value>
+  </data>
+  <data name="NoteInstaller" xml:space="preserve">
+    <value>Asennusohjelma, ladattu {0}</value>
+  </data>
+  <data name="NoteDuplicate" xml:space="preserve">
+    <value>Sama kuin {0}, joka säilytetään</value>
+  </data>
+  <data name="NoteDiskImage" xml:space="preserve">
+    <value>Levykuva, muuttumaton {0} lähtien</value>
+  </data>
+  <data name="NoteOld" xml:space="preserve">
+    <value>Muuttumaton {0} lähtien</value>
+  </data>
+  <data name="TagCache" xml:space="preserve">
+    <value>Sovelluksen {0} välimuisti</value>
+  </data>
+  <data name="TagBuild" xml:space="preserve">
+    <value>Projektin {0} käännöstulos</value>
+  </data>
+  <data name="TagInstaller" xml:space="preserve">
+    <value>Asennusohjelma</value>
+  </data>
+  <data name="TagDuplicate" xml:space="preserve">
+    <value>Kopio</value>
+  </data>
+  <data name="TagDiskImage" xml:space="preserve">
+    <value>Levykuva</value>
+  </data>
+  <data name="GroupAi" xml:space="preserve">
+    <value>Tekoälysovelluksen ehdottamat</value>
+  </data>
+  <data name="DeletingCount" xml:space="preserve">
+    <value>Poistetaan… {0} tiedostoa tähän mennessä</value>
+  </data>
+  <data name="GroupWorth" xml:space="preserve">
+    <value>Ehdotettu: {0}</value>
+  </data>
+  <data name="WorthHere" xml:space="preserve">
+    <value>{0} kohteessa {1} kannattaa poistaa</value>
+  </data>
+  <data name="WorthSelect" xml:space="preserve">
+    <value>Valitse ne</value>
+  </data>
+  <data name="WorthShow" xml:space="preserve">
+    <value>Näytä</value>
+  </data>
+  <data name="WorthInside" xml:space="preserve">
+    <value>{0} siivottavaa sisällä</value>
+  </data>
+  <data name="WorthTitle" xml:space="preserve">
+    <value>Kannattaa poistaa</value>
+  </data>
+  <data name="WorthTip" xml:space="preserve">
+    <value>Mitä asemien alla olevat luettelot löysivät kohteesta {0}, kukin syineen.</value>
+  </data>
+  <data name="SuggestRecycle" xml:space="preserve">
+    <value>Roskakori</value>
+  </data>
+  <data name="SuggestRecycleTip" xml:space="preserve">
+    <value>Roskakoriin poistamasi tiedostot vievät tilaa, kunnes roskakori tyhjennetään. Tyhjentäminen poistaa kaiken sen sisällön pysyvästi.</value>
+  </data>
+  <data name="SuggestDownloads" xml:space="preserve">
+    <value>Vanhat lataukset</value>
+  </data>
+  <data name="SuggestDownloadsTip" xml:space="preserve">
+    <value>Vähintään 1 Mt:n tiedostot ja kansiot Ladatut tiedostot -kansiossa, joita ei ole muutettu kolmeen kuukauteen.</value>
+  </data>
+  <data name="SuggestWindows" xml:space="preserve">
+    <value>Windowsin jäänteet</value>
+  </data>
+  <data name="SuggestWindowsTip" xml:space="preserve">
+    <value>Edellinen Windows päivityksen jälkeen, asennettujen päivitysten lataukset ja kaatumisvedokset. Windows pyytää järjestelmänvalvojan lupaa niiden poistamiseen.</value>
+  </data>
+  <data name="SuggestVersions" xml:space="preserve">
+    <value>Sovellusten vanhat versiot</value>
+  </data>
+  <data name="SuggestVersionsTip" xml:space="preserve">
+    <value>SDK:iden ja työkalujen vanhemmat versiot uusimman rinnalla, vanhemmat puhelimen varmuuskopiot ja Unity-editorit, joita mikään projektisi ei käytä.</value>
+  </data>
+  <data name="NoteDownload" xml:space="preserve">
+    <value>Ladatut tiedostot -kansiossa, muuttumaton {0} lähtien</value>
+  </data>
+  <data name="TagWindowsOld" xml:space="preserve">
+    <value>Edellinen Windows</value>
+  </data>
+  <data name="NoteWindowsOld" xml:space="preserve">
+    <value>Windows ennen viimeisintä päivitystä. Ilman sitä et voi enää palata.</value>
+  </data>
+  <data name="TagUpgrade" xml:space="preserve">
+    <value>Päivitystiedostot</value>
+  </data>
+  <data name="NoteUpgrade" xml:space="preserve">
+    <value>Windows-päivityksen jälkeensä jättämiä tiedostoja</value>
+  </data>
+  <data name="TagUpdateCache" xml:space="preserve">
+    <value>Päivityslataus</value>
+  </data>
+  <data name="NoteUpdateCache" xml:space="preserve">
+    <value>Ladattu Windows-päivitys; Windows lataa sen uudelleen tarvittaessa</value>
+  </data>
+  <data name="TagDelivery" xml:space="preserve">
+    <value>Päivitysten jakaminen</value>
+  </data>
+  <data name="NoteDelivery" xml:space="preserve">
+    <value>Päivityksiä, jotka säilytetään jaettaviksi muille tietokoneille</value>
+  </data>
+  <data name="TagSystemDump" xml:space="preserve">
+    <value>Kaatumisvedos</value>
+  </data>
+  <data name="NoteSystemDump" xml:space="preserve">
+    <value>Windowsin kaatumisen yhteydessä kirjoittama, vianmääritystä varten</value>
+  </data>
+  <data name="TagOlderVersion" xml:space="preserve">
+    <value>Vanhempi versio</value>
+  </data>
+  <data name="NoteOlderVersion" xml:space="preserve">
+    <value>Vanhempi versio; {0} on uudempi ja säilyy</value>
+  </data>
+  <data name="TagUnusedEditor" xml:space="preserve">
+    <value>Mikään projekti ei käytä sitä</value>
+  </data>
+  <data name="NoteUnusedEditor" xml:space="preserve">
+    <value>Unity {0}: mikään projektisi tarkistetuilla asemilla ei käytä tätä editoria</value>
+  </data>
+  <data name="TagBackup" xml:space="preserve">
+    <value>Vanhempi varmuuskopio</value>
+  </data>
+  <data name="NoteBackup" xml:space="preserve">
+    <value>Puhelimen varmuuskopio {0}; uudempi säilyy</value>
+  </data>
+  <data name="TagRecycled" xml:space="preserve">
+    <value>Poistettu {0}</value>
+  </data>
+  <data name="NoteRecycled" xml:space="preserve">
+    <value>Poistettu {0}, sijainnista {1}</value>
+  </data>
+  <data name="Cleared" xml:space="preserve">
+    <value>Tyhjennetty</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Versio {0}</value>
+  </data>
+  <data name="DriveUsed" xml:space="preserve">
+    <value>{0} käytössä / {1}</value>
+  </data>
+  <data name="DriveFree" xml:space="preserve">
+    <value>{0} vapaana</value>
+  </data>
+  <data name="StatusShowingSaved" xml:space="preserve">
+    <value>Näytetään viimeisin tarkistus ({0})</value>
+  </data>
+  <data name="StatusLoading" xml:space="preserve">
+    <value>Avataan viimeisintä tarkistusta…</value>
+  </data>
+  <data name="StatusScanned" xml:space="preserve">
+    <value>Tarkistettu {0}</value>
+  </data>
+  <data name="StatusWatching" xml:space="preserve">
+    <value>Pidetään ajan tasalla tiedostojen muuttuessa</value>
+  </data>
+  <data name="StatusNotScanned" xml:space="preserve">
+    <value>Ei vielä tarkistettu</value>
+  </data>
+  <data name="Unreadable" xml:space="preserve">
+    <value>{0} käytetystä tilasta on järjestelmätiedostoissa ja kansioissa, joita File Size ei voi avata.</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Pysäytä</value>
+  </data>
+  <data name="ScanAgain" xml:space="preserve">
+    <value>Tarkista uudelleen</value>
+  </data>
+  <data name="Scan" xml:space="preserve">
+    <value>Tarkista</value>
+  </data>
+  <data name="TodayAt" xml:space="preserve">
+    <value>tänään klo {0}</value>
+  </data>
+  <data name="Percent" xml:space="preserve">
+    <value>{0} %</value>
+  </data>
+  <data name="ColName" xml:space="preserve">
+    <value>Nimi</value>
+  </data>
+  <data name="ColOnDisk" xml:space="preserve">
+    <value>Koko levyllä</value>
+  </data>
+  <data name="ColShare" xml:space="preserve">
+    <value>Osuus</value>
+  </data>
+  <data name="ColSize" xml:space="preserve">
+    <value>Koko</value>
+  </data>
+  <data name="ColFiles" xml:space="preserve">
+    <value>Tiedostot</value>
+  </data>
+  <data name="ColFolders" xml:space="preserve">
+    <value>Kansiot</value>
+  </data>
+  <data name="ColModified" xml:space="preserve">
+    <value>Muokkauspäivä</value>
+  </data>
+  <data name="Link" xml:space="preserve">
+    <value>Linkki</value>
+  </data>
+  <data name="NoAccess" xml:space="preserve">
+    <value>Ei käyttöoikeutta</value>
+  </data>
+  <data name="MoreItems" xml:space="preserve">
+    <value>{0} lisää ({1})</value>
+  </data>
+  <data name="FirstScan" xml:space="preserve">
+    <value>Asemaa tarkistetaan ensimmäistä kertaa. Suurella asemalla tämä kestää muutaman minuutin; sen jälkeen File Size avautuu suoraan tuloksiin.</value>
+  </data>
+  <data name="EmptyFolder" xml:space="preserve">
+    <value>Tämä kansio on tyhjä.</value>
+  </data>
+  <data name="MenuOpen" xml:space="preserve">
+    <value>Avaa</value>
+  </data>
+  <data name="MenuShow" xml:space="preserve">
+    <value>Näytä Resurssienhallinnassa</value>
+  </data>
+  <data name="OpenInExplorer" xml:space="preserve">
+    <value>Avaa Resurssienhallinnassa</value>
+  </data>
+  <data name="MenuCopyPath" xml:space="preserve">
+    <value>Kopioi polku</value>
+  </data>
+  <data name="MenuRecycle" xml:space="preserve">
+    <value>Siirrä Roskakoriin</value>
+  </data>
+  <data name="MenuDelete" xml:space="preserve">
+    <value>Poista pysyvästi</value>
+  </data>
+  <data name="MenuProperties" xml:space="preserve">
+    <value>Ominaisuudet</value>
+  </data>
+  <data name="RefusedTitle" xml:space="preserve">
+    <value>File Size ei poista tätä</value>
+  </data>
+  <data name="RefusedText" xml:space="preserve">
+    <value>”{0}” kuuluu Windowsille tai sisältää kansioita, joita Windows tarvitsee.</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="RecycleTitle" xml:space="preserve">
+    <value>Siirretäänkö Roskakoriin?</value>
+  </data>
+  <data name="DeleteTitle" xml:space="preserve">
+    <value>Poistetaanko pysyvästi?</value>
+  </data>
+  <data name="RecycleOne" xml:space="preserve">
+    <value>”{0}” ({1}) siirretään Roskakoriin.</value>
+  </data>
+  <data name="DeleteOne" xml:space="preserve">
+    <value>”{0}” ({1}) poistetaan. Tätä ei voi kumota.</value>
+  </data>
+  <data name="RecycleMany" xml:space="preserve">
+    <value>{0} kohdetta ({1}) siirretään Roskakoriin.</value>
+  </data>
+  <data name="DeleteMany" xml:space="preserve">
+    <value>{0} kohdetta ({1}) poistetaan. Tätä ei voi kumota.</value>
+  </data>
+  <data name="CautionNote" xml:space="preserve">
+    <value>Se kuuluu asennettuun ohjelmaan tai sovellukseen, joka ei ehkä toimi ilman sitä.</value>
+  </data>
+  <data name="RecycleButton" xml:space="preserve">
+    <value>Siirrä Roskakoriin</value>
+  </data>
+  <data name="DeleteButton" xml:space="preserve">
+    <value>Poista</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Peruuta</value>
+  </data>
+  <data name="ColType" xml:space="preserve">
+    <value>Tyyppi</value>
+  </data>
+  <data name="ChooseColumns" xml:space="preserve">
+    <value>Valitse sarakkeet…</value>
+  </data>
+  <data name="ColumnsTitle" xml:space="preserve">
+    <value>Sarakkeet</value>
+  </data>
+  <data name="ColumnsHint" xml:space="preserve">
+    <value>Valitse näytettävät sarakkeet ja siirrä ne haluamaasi järjestykseen.</value>
+  </data>
+  <data name="MoveUp" xml:space="preserve">
+    <value>Siirrä ylös</value>
+  </data>
+  <data name="MoveDown" xml:space="preserve">
+    <value>Siirrä alas</value>
+  </data>
+  <data name="FilterPlaceholder" xml:space="preserve">
+    <value>Suodata nimen tai .tunnisteen mukaan</value>
+  </data>
+  <data name="FlatList" xml:space="preserve">
+    <value>Kaikki tiedostot yhdessä luettelossa</value>
+  </data>
+  <data name="NoMatches" xml:space="preserve">
+    <value>Mikään ei vastaa hakua ”{0}”.</value>
+  </data>
+  <data name="FlatLargestOnly" xml:space="preserve">
+    <value>Näin suuresta kansiosta näytetään vain aseman {0} suurinta tiedostoa.</value>
+  </data>
+  <data name="OfCapacity" xml:space="preserve">
+    <value>/ {0}</value>
+  </data>
+  <data name="Scanning" xml:space="preserve">
+    <value>Tarkistetaan</value>
+  </data>
+  <data name="ScanProgress" xml:space="preserve">
+    <value>Tähän mennessä {0} kansiota, {1} tiedostoa, {2}</value>
+  </data>
+  <data name="LastScanned" xml:space="preserve">
+    <value>Tarkistettu viimeksi {0}</value>
+  </data>
+  <data name="SavedHint" xml:space="preserve">
+    <value>Sen jälkeiset muutokset näkyvät seuraavan tarkistuksen jälkeen</value>
+  </data>
+  <data name="PcFree" xml:space="preserve">
+    <value>{0} vapaana / {1}</value>
+  </data>
+  <data name="SelectedTitle.Text" xml:space="preserve">
+    <value>Valittu</value>
+  </data>
+  <data name="SelectedEmpty.Text" xml:space="preserve">
+    <value>Valitse taulukosta tiedostoja ja kansioita - mistä tahansa kansiosta ja asemalta - tai anna tekoälysovelluksen ehdottaa niitä File Sizen MCP-palvelimen kautta. Poistopainike koskee vain tässä olevia.</value>
+  </data>
+  <data name="SelectedCount" xml:space="preserve">
+    <value>{0} kohdetta, {1}</value>
+  </data>
+  <data name="ClearSelection" xml:space="preserve">
+    <value>Tyhjennä valinta</value>
+  </data>
+  <data name="RemoveFromSelection" xml:space="preserve">
+    <value>Poista valinnasta</value>
+  </data>
+  <data name="ResizePane" xml:space="preserve">
+    <value>Muuta ruudun leveyttä vetämällä</value>
+  </data>
+  <data name="SelectionPaneTip" xml:space="preserve">
+    <value>Näytä tai piilota valitut kohteet</value>
+  </data>
+  <data name="HideSelection" xml:space="preserve">
+    <value>Piilota</value>
+  </data>
+  <data name="DeleteTooltip" xml:space="preserve">
+    <value>Poista valitut kohteet: Roskakoriin, tai pysyvästi Vaihto-näppäimellä</value>
+  </data>
+  <data name="ClearShort" xml:space="preserve">
+    <value>Tyhjennä</value>
+  </data>
+  <data name="SelectedCountOne" xml:space="preserve">
+    <value>1 kohde, {1}</value>
+  </data>
+</root>

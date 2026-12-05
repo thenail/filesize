@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated from tools\strings.json by tools\Generate-Strings.ps1: edit that, not this. -->
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>Instellingen</value>
+  </data>
+  <data name="DrivesGroup.Text" xml:space="preserve">
+    <value>Stations</value>
+  </data>
+  <data name="OtherDrivesCard.Header" xml:space="preserve">
+    <value>Verwisselbare stations en netwerkstations</value>
+  </data>
+  <data name="OtherDrivesCard.Description" xml:space="preserve">
+    <value>Toon naast de eigen stations van de pc ook USB-sticks, geheugenkaarten en netwerkstations. Ze worden gescand als je ze opent.</value>
+  </data>
+  <data name="OtherDrives.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve">
+    <value>Verwisselbare stations en netwerkstations</value>
+  </data>
+  <data name="ScansGroup.Text" xml:space="preserve">
+    <value>Opgeslagen scans</value>
+  </data>
+  <data name="SavedScansCard.Header" xml:space="preserve">
+    <value>Opgeslagen scans wissen</value>
+  </data>
+  <data name="SavedScansCard.Description" xml:space="preserve">
+    <value>File Size bewaart de laatste scan van elk station op deze pc, zodat het meteen met je resultaten opent.</value>
+  </data>
+  <data name="ClearScansButton.Content" xml:space="preserve">
+    <value>Wissen</value>
+  </data>
+  <data name="AboutGroup.Text" xml:space="preserve">
+    <value>Info</value>
+  </data>
+  <data name="PrivacyCard.Header" xml:space="preserve">
+    <value>Privacy</value>
+  </data>
+  <data name="PrivacyCard.Description" xml:space="preserve">
+    <value>File Size verzamelt geen gegevens en stuurt nooit iets ergens naartoe.</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>Aan</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>Uit</value>
+  </data>
+  <data name="OpenInFileSize" xml:space="preserve">
+    <value>Openen in File Size</value>
+  </data>
+  <data name="SuggestLooking" xml:space="preserve">
+    <value>Stations doorzoeken…</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>Alles selecteren</value>
+  </data>
+  <data name="RecycleWithSize" xml:space="preserve">
+    <value>{0} naar de Prullenbak verplaatsen</value>
+  </data>
+  <data name="DoneRecycled" xml:space="preserve">
+    <value>{0} naar de Prullenbak verplaatst. De ruimte komt vrij zodra de Prullenbak wordt geleegd.</value>
+  </data>
+  <data name="DoneDeleted" xml:space="preserve">
+    <value>{0} vrijgemaakt.</value>
+  </data>
+  <data name="EmptyRecycleBin" xml:space="preserve">
+    <value>Prullenbak leegmaken</value>
+  </data>
+  <data name="SuggestCleanup" xml:space="preserve">
+    <value>Caches en tijdelijke bestanden</value>
+  </data>
+  <data name="SuggestCleanupTip" xml:space="preserve">
+    <value>Tijdelijke bestanden, caches, crashrapporten, oude installatieprogramma&apos;s in Downloads en build-uitvoer van projecten die drie maanden niet zijn aangeraakt. Wat ze nodig heeft, maakt of downloadt ze opnieuw.</value>
+  </data>
+  <data name="SuggestDuplicates" xml:space="preserve">
+    <value>Duplicaten en schijfkopieën</value>
+  </data>
+  <data name="SuggestDuplicatesTip" xml:space="preserve">
+    <value>Kopieën van hetzelfde grote bestand, op één na, en schijfkopieën die zes maanden niet zijn gebruikt. Bekijk ze voordat je verwijdert.</value>
+  </data>
+  <data name="SuggestOld" xml:space="preserve">
+    <value>Grote bestanden die al jaren onaangeroerd zijn</value>
+  </data>
+  <data name="SuggestOldTip" xml:space="preserve">
+    <value>Bestanden van 100 MB of meer die twee jaar niet zijn gewijzigd. Alleen jij weet of ze nog belangrijk zijn.</value>
+  </data>
+  <data name="SuggestNothingText" xml:space="preserve">
+    <value>Geen van de gescande stations heeft iets voor deze lijst.</value>
+  </data>
+  <data name="NoteTemp" xml:space="preserve">
+    <value>Tijdelijk bestand</value>
+  </data>
+  <data name="NoteCache" xml:space="preserve">
+    <value>Cache van {0}, wordt opnieuw gevuld wanneer nodig</value>
+  </data>
+  <data name="NoteCrashDumps" xml:space="preserve">
+    <value>Crashrapporten</value>
+  </data>
+  <data name="NoteBuild" xml:space="preserve">
+    <value>Build-uitvoer van {0}, ongewijzigd sinds {1}</value>
+  </data>
+  <data name="NoteInstaller" xml:space="preserve">
+    <value>Installatieprogramma, gedownload op {0}</value>
+  </data>
+  <data name="NoteDuplicate" xml:space="preserve">
+    <value>Gelijk aan {0}, dat bewaard blijft</value>
+  </data>
+  <data name="NoteDiskImage" xml:space="preserve">
+    <value>Schijfkopie, ongewijzigd sinds {0}</value>
+  </data>
+  <data name="NoteOld" xml:space="preserve">
+    <value>Ongewijzigd sinds {0}</value>
+  </data>
+  <data name="TagCache" xml:space="preserve">
+    <value>Cache van {0}</value>
+  </data>
+  <data name="TagBuild" xml:space="preserve">
+    <value>Build-uitvoer van {0}</value>
+  </data>
+  <data name="TagInstaller" xml:space="preserve">
+    <value>Installatieprogramma</value>
+  </data>
+  <data name="TagDuplicate" xml:space="preserve">
+    <value>Kopie</value>
+  </data>
+  <data name="TagDiskImage" xml:space="preserve">
+    <value>Schijfkopie</value>
+  </data>
+  <data name="GroupAi" xml:space="preserve">
+    <value>Voorgesteld door een AI-app</value>
+  </data>
+  <data name="DeletingCount" xml:space="preserve">
+    <value>Verwijderen… tot nu toe {0} bestanden</value>
+  </data>
+  <data name="GroupWorth" xml:space="preserve">
+    <value>Voorgesteld in {0}</value>
+  </data>
+  <data name="WorthHere" xml:space="preserve">
+    <value>{0} in {1} kan worden verwijderd</value>
+  </data>
+  <data name="WorthSelect" xml:space="preserve">
+    <value>Selecteren</value>
+  </data>
+  <data name="WorthShow" xml:space="preserve">
+    <value>Weergeven</value>
+  </data>
+  <data name="WorthInside" xml:space="preserve">
+    <value>{0} op te ruimen binnenin</value>
+  </data>
+  <data name="WorthTitle" xml:space="preserve">
+    <value>Kan worden verwijderd</value>
+  </data>
+  <data name="WorthTip" xml:space="preserve">
+    <value>Wat de lijsten onder de stations in {0} vonden, elk met de reden.</value>
+  </data>
+  <data name="SuggestRecycle" xml:space="preserve">
+    <value>Prullenbak</value>
+  </data>
+  <data name="SuggestRecycleTip" xml:space="preserve">
+    <value>Wat je naar de Prullenbak verwijdert, neemt ruimte in tot die wordt geleegd. Legen verwijdert alles erin definitief.</value>
+  </data>
+  <data name="SuggestDownloads" xml:space="preserve">
+    <value>Oude downloads</value>
+  </data>
+  <data name="SuggestDownloadsTip" xml:space="preserve">
+    <value>Bestanden en mappen van 1 MB of meer in Downloads die drie maanden niet zijn gewijzigd.</value>
+  </data>
+  <data name="SuggestWindows" xml:space="preserve">
+    <value>Windows-restanten</value>
+  </data>
+  <data name="SuggestWindowsTip" xml:space="preserve">
+    <value>De vorige Windows na een upgrade, downloads van geïnstalleerde updates en crashdumps. Windows vraagt om beheerdersmachtiging om ze te verwijderen.</value>
+  </data>
+  <data name="SuggestVersions" xml:space="preserve">
+    <value>Oude app-versies</value>
+  </data>
+  <data name="SuggestVersionsTip" xml:space="preserve">
+    <value>Oudere versies van SDK&apos;s en tools naast de nieuwste, oudere telefoonback-ups en Unity-editors die geen van je projecten gebruikt.</value>
+  </data>
+  <data name="NoteDownload" xml:space="preserve">
+    <value>In Downloads, ongewijzigd sinds {0}</value>
+  </data>
+  <data name="TagWindowsOld" xml:space="preserve">
+    <value>Vorige Windows</value>
+  </data>
+  <data name="NoteWindowsOld" xml:space="preserve">
+    <value>De Windows van vóór de laatste upgrade. Zonder kun je niet meer terug.</value>
+  </data>
+  <data name="TagUpgrade" xml:space="preserve">
+    <value>Upgradebestanden</value>
+  </data>
+  <data name="NoteUpgrade" xml:space="preserve">
+    <value>Bestanden die een Windows-upgrade heeft achtergelaten</value>
+  </data>
+  <data name="TagUpdateCache" xml:space="preserve">
+    <value>Updatedownload</value>
+  </data>
+  <data name="NoteUpdateCache" xml:space="preserve">
+    <value>Een gedownloade Windows-update; Windows haalt hem opnieuw op als dat nodig is</value>
+  </data>
+  <data name="TagDelivery" xml:space="preserve">
+    <value>Updates delen</value>
+  </data>
+  <data name="NoteDelivery" xml:space="preserve">
+    <value>Updates die bewaard worden om met andere pc&apos;s te delen</value>
+  </data>
+  <data name="TagSystemDump" xml:space="preserve">
+    <value>Crashdump</value>
+  </data>
+  <data name="NoteSystemDump" xml:space="preserve">
+    <value>Door Windows geschreven bij een crash, voor probleemoplossing</value>
+  </data>
+  <data name="TagOlderVersion" xml:space="preserve">
+    <value>Oudere versie</value>
+  </data>
+  <data name="NoteOlderVersion" xml:space="preserve">
+    <value>Een oudere versie; {0} is nieuwer en blijft</value>
+  </data>
+  <data name="TagUnusedEditor" xml:space="preserve">
+    <value>Geen project gebruikt hem</value>
+  </data>
+  <data name="NoteUnusedEditor" xml:space="preserve">
+    <value>Unity {0}: geen van je projecten op de gescande stations gebruikt deze editor</value>
+  </data>
+  <data name="TagBackup" xml:space="preserve">
+    <value>Oudere back-up</value>
+  </data>
+  <data name="NoteBackup" xml:space="preserve">
+    <value>Een telefoonback-up van {0}; een nieuwere blijft</value>
+  </data>
+  <data name="TagRecycled" xml:space="preserve">
+    <value>Verwijderd op {0}</value>
+  </data>
+  <data name="NoteRecycled" xml:space="preserve">
+    <value>Verwijderd op {0}, uit {1}</value>
+  </data>
+  <data name="Cleared" xml:space="preserve">
+    <value>Gewist</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Versie {0}</value>
+  </data>
+  <data name="DriveUsed" xml:space="preserve">
+    <value>{0} van {1} gebruikt</value>
+  </data>
+  <data name="DriveFree" xml:space="preserve">
+    <value>{0} vrij</value>
+  </data>
+  <data name="StatusShowingSaved" xml:space="preserve">
+    <value>De laatste scan wordt getoond, van {0}</value>
+  </data>
+  <data name="StatusLoading" xml:space="preserve">
+    <value>Laatste scan openen…</value>
+  </data>
+  <data name="StatusScanned" xml:space="preserve">
+    <value>Gescand {0}</value>
+  </data>
+  <data name="StatusWatching" xml:space="preserve">
+    <value>Wordt bijgewerkt terwijl bestanden veranderen</value>
+  </data>
+  <data name="StatusNotScanned" xml:space="preserve">
+    <value>Nog niet gescand</value>
+  </data>
+  <data name="Unreadable" xml:space="preserve">
+    <value>{0} van de gebruikte ruimte zit in systeembestanden en mappen die File Size niet kan openen.</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Stoppen</value>
+  </data>
+  <data name="ScanAgain" xml:space="preserve">
+    <value>Opnieuw scannen</value>
+  </data>
+  <data name="Scan" xml:space="preserve">
+    <value>Scannen</value>
+  </data>
+  <data name="TodayAt" xml:space="preserve">
+    <value>vandaag om {0}</value>
+  </data>
+  <data name="Percent" xml:space="preserve">
+    <value>{0}%</value>
+  </data>
+  <data name="ColName" xml:space="preserve">
+    <value>Naam</value>
+  </data>
+  <data name="ColOnDisk" xml:space="preserve">
+    <value>Grootte op schijf</value>
+  </data>
+  <data name="ColShare" xml:space="preserve">
+    <value>Aandeel</value>
+  </data>
+  <data name="ColSize" xml:space="preserve">
+    <value>Grootte</value>
+  </data>
+  <data name="ColFiles" xml:space="preserve">
+    <value>Bestanden</value>
+  </data>
+  <data name="ColFolders" xml:space="preserve">
+    <value>Mappen</value>
+  </data>
+  <data name="ColModified" xml:space="preserve">
+    <value>Gewijzigd op</value>
+  </data>
+  <data name="Link" xml:space="preserve">
+    <value>Koppeling</value>
+  </data>
+  <data name="NoAccess" xml:space="preserve">
+    <value>Geen toegang</value>
+  </data>
+  <data name="MoreItems" xml:space="preserve">
+    <value>Nog {0} ({1})</value>
+  </data>
+  <data name="FirstScan" xml:space="preserve">
+    <value>Dit station wordt voor het eerst gescand. Bij een groot station duurt dat een paar minuten; daarna opent File Size meteen met je resultaten.</value>
+  </data>
+  <data name="EmptyFolder" xml:space="preserve">
+    <value>Deze map is leeg.</value>
+  </data>
+  <data name="MenuOpen" xml:space="preserve">
+    <value>Openen</value>
+  </data>
+  <data name="MenuShow" xml:space="preserve">
+    <value>Weergeven in Verkenner</value>
+  </data>
+  <data name="OpenInExplorer" xml:space="preserve">
+    <value>Openen in Verkenner</value>
+  </data>
+  <data name="MenuCopyPath" xml:space="preserve">
+    <value>Pad kopiëren</value>
+  </data>
+  <data name="MenuRecycle" xml:space="preserve">
+    <value>Naar de Prullenbak verplaatsen</value>
+  </data>
+  <data name="MenuDelete" xml:space="preserve">
+    <value>Definitief verwijderen</value>
+  </data>
+  <data name="MenuProperties" xml:space="preserve">
+    <value>Eigenschappen</value>
+  </data>
+  <data name="RefusedTitle" xml:space="preserve">
+    <value>File Size verwijdert dit niet</value>
+  </data>
+  <data name="RefusedText" xml:space="preserve">
+    <value>&apos;{0}&apos; hoort bij Windows of bevat mappen die Windows nodig heeft.</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="RecycleTitle" xml:space="preserve">
+    <value>Naar de Prullenbak verplaatsen?</value>
+  </data>
+  <data name="DeleteTitle" xml:space="preserve">
+    <value>Definitief verwijderen?</value>
+  </data>
+  <data name="RecycleOne" xml:space="preserve">
+    <value>&apos;{0}&apos; ({1}) wordt naar de Prullenbak verplaatst.</value>
+  </data>
+  <data name="DeleteOne" xml:space="preserve">
+    <value>&apos;{0}&apos; ({1}) wordt verwijderd. Dit kan niet ongedaan worden gemaakt.</value>
+  </data>
+  <data name="RecycleMany" xml:space="preserve">
+    <value>{0} items ({1}) worden naar de Prullenbak verplaatst.</value>
+  </data>
+  <data name="DeleteMany" xml:space="preserve">
+    <value>{0} items ({1}) worden verwijderd. Dit kan niet ongedaan worden gemaakt.</value>
+  </data>
+  <data name="CautionNote" xml:space="preserve">
+    <value>Het hoort bij een geïnstalleerd programma of een app, die zonder misschien niet meer werkt.</value>
+  </data>
+  <data name="RecycleButton" xml:space="preserve">
+    <value>Naar de Prullenbak</value>
+  </data>
+  <data name="DeleteButton" xml:space="preserve">
+    <value>Verwijderen</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Annuleren</value>
+  </data>
+  <data name="ColType" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="ChooseColumns" xml:space="preserve">
+    <value>Kolommen kiezen…</value>
+  </data>
+  <data name="ColumnsTitle" xml:space="preserve">
+    <value>Kolommen</value>
+  </data>
+  <data name="ColumnsHint" xml:space="preserve">
+    <value>Vink de kolommen aan die je wilt zien en zet ze in de gewenste volgorde.</value>
+  </data>
+  <data name="MoveUp" xml:space="preserve">
+    <value>Omhoog</value>
+  </data>
+  <data name="MoveDown" xml:space="preserve">
+    <value>Omlaag</value>
+  </data>
+  <data name="FilterPlaceholder" xml:space="preserve">
+    <value>Filteren op naam of .ext</value>
+  </data>
+  <data name="FlatList" xml:space="preserve">
+    <value>Alle bestanden in één lijst</value>
+  </data>
+  <data name="NoMatches" xml:space="preserve">
+    <value>Niets komt overeen met &apos;{0}&apos;.</value>
+  </data>
+  <data name="FlatLargestOnly" xml:space="preserve">
+    <value>Voor zo&apos;n grote map worden alleen de {0} grootste bestanden van het station getoond.</value>
+  </data>
+  <data name="OfCapacity" xml:space="preserve">
+    <value>van {0}</value>
+  </data>
+  <data name="Scanning" xml:space="preserve">
+    <value>Scannen</value>
+  </data>
+  <data name="ScanProgress" xml:space="preserve">
+    <value>Tot nu toe {0} mappen, {1} bestanden, {2}</value>
+  </data>
+  <data name="LastScanned" xml:space="preserve">
+    <value>Laatst gescand {0}</value>
+  </data>
+  <data name="SavedHint" xml:space="preserve">
+    <value>Wijzigingen sindsdien verschijnen na de volgende scan</value>
+  </data>
+  <data name="PcFree" xml:space="preserve">
+    <value>{0} vrij van {1}</value>
+  </data>
+  <data name="SelectedTitle.Text" xml:space="preserve">
+    <value>Geselecteerd</value>
+  </data>
+  <data name="SelectedEmpty.Text" xml:space="preserve">
+    <value>Vink bestanden en mappen in de tabel aan (in elke map, op elk station) of laat een AI-app ze voorstellen via de MCP-server van File Size. De verwijderknop werkt alleen op wat hier staat.</value>
+  </data>
+  <data name="SelectedCount" xml:space="preserve">
+    <value>{0} items, {1}</value>
+  </data>
+  <data name="ClearSelection" xml:space="preserve">
+    <value>Selectie wissen</value>
+  </data>
+  <data name="RemoveFromSelection" xml:space="preserve">
+    <value>Uit de selectie verwijderen</value>
+  </data>
+  <data name="ResizePane" xml:space="preserve">
+    <value>Sleep om het deelvenster breder te maken</value>
+  </data>
+  <data name="SelectionPaneTip" xml:space="preserve">
+    <value>Geselecteerde items tonen of verbergen</value>
+  </data>
+  <data name="HideSelection" xml:space="preserve">
+    <value>Verbergen</value>
+  </data>
+  <data name="DeleteTooltip" xml:space="preserve">
+    <value>Geselecteerde items verwijderen: naar de Prullenbak, of definitief met Shift</value>
+  </data>
+  <data name="ClearShort" xml:space="preserve">
+    <value>Wissen</value>
+  </data>
+  <data name="SelectedCountOne" xml:space="preserve">
+    <value>1 item, {1}</value>
+  </data>
+</root>

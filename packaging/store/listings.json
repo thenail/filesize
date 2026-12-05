@@ -1,0 +1,496 @@
+{
+  "en-us": {
+    "short": "See what takes up the space on your drives, find what is worth deleting, and free it up safely.",
+    "description": [
+      "File Size scans your drives and shows how much space every folder and file takes, in a table you can sort and open up like File Explorer's. Sizes grow while the scan runs, and stay up to date as files change while File Size is open.",
+      "Below the drives, seven lists show what is usually safe to clear away: caches and temporary files, the Recycle Bin, downloads you haven't touched in months, duplicate files and disk images, what Windows leaves behind after updates, older versions of tools and SDKs, and large files nobody has opened in years. Each item says why it is there.",
+      "Tick what you want to remove, from any list, folder or drive. Everything you tick gathers in one place, with its total, and one button sends it to the Recycle Bin. File Size won't delete Windows itself or the folders Windows needs, and warns you about files that belong to installed programs.",
+      "It keeps the last scan of each drive, so it opens with your results straight away. It needs no account and no administrator rights, and it never sends anything anywhere."
+    ],
+    "features": [
+      "Every folder and file on your drives, sized, in a sortable table",
+      "Sizes fill in while the scan runs, and stay current while the app is open",
+      "Seven lists of what is worth deleting, each item with its reason",
+      "Finds duplicate files, checked byte for byte",
+      "Collect items from anywhere, then delete them in one go, with a confirmation",
+      "Won't delete Windows or the folders it needs",
+      "\"Open in File Size\" on File Explorer's right-click menu",
+      "Lets AI apps on your PC suggest what to delete, through an MCP server. Only you can delete",
+      "No account, no tracking, no administrator rights, and nothing leaves your PC"
+    ],
+    "keywords": ["disk space", "disk usage", "storage", "folder size", "cleanup", "duplicates", "free up space"],
+    "captions": [
+      "A drive, with what is worth deleting ticked and ready to delete",
+      "Caches and temporary files, each with the reason it is listed",
+      "Duplicate files and old disk images"
+    ]
+  },
+  "da": {
+    "short": "Se hvad der fylder på dine drev, find det, der er værd at slette, og frigør plads på en sikker måde.",
+    "description": [
+      "File Size scanner dine drev og viser, hvor meget plads hver mappe og fil fylder, i en tabel, du kan sortere og folde ud som i Stifinder. Størrelserne vokser, mens scanningen kører, og holdes opdateret, når filer ændres, mens File Size er åben.",
+      "Under drevene viser syv lister, hvad der som regel trygt kan ryddes væk: cache og midlertidige filer, papirkurven, overførsler, du ikke har rørt i månedsvis, dubletter og diskbilleder, det Windows efterlader efter opdateringer, ældre versioner af værktøjer og SDK'er og store filer, ingen har åbnet i årevis. Ved hvert element står der, hvorfor det er med.",
+      "Sæt flueben ved det, du vil fjerne, fra en hvilken som helst liste, mappe eller et hvilket som helst drev. Alt, du markerer, samles ét sted med den samlede størrelse, og én knap flytter det til papirkurven. File Size sletter ikke selve Windows eller de mapper, Windows har brug for, og advarer dig om filer, der hører til installerede programmer.",
+      "Den gemmer den seneste scanning af hvert drev, så den åbner med dine resultater med det samme. Den kræver ingen konto og ingen administratorrettigheder, og den sender aldrig noget nogen steder hen."
+    ],
+    "features": [
+      "Alle mapper og filer på dine drev med størrelse, i en tabel, du kan sortere",
+      "Størrelserne fyldes ud under scanningen og holdes opdateret, mens appen er åben",
+      "Syv lister over det, der er værd at slette, hvert element med sin begrundelse",
+      "Finder dubletter, kontrolleret byte for byte",
+      "Saml elementer fra hvor som helst, og slet dem på én gang, med bekræftelse",
+      "Sletter ikke Windows eller de mapper, det har brug for",
+      "\"Åbn i File Size\" i Stifinders højreklikmenu",
+      "Lader AI-apps på din pc foreslå, hvad der kan slettes, via en MCP-server. Kun du kan slette",
+      "Ingen konto, ingen sporing, ingen administratorrettigheder, og intet forlader din pc"
+    ],
+    "keywords": ["diskplads", "pladsforbrug", "lagerplads", "mappestørrelse", "oprydning", "dubletter", "frigør plads"],
+    "captions": [
+      "Et drev, hvor det, der er værd at slette, er markeret og klar til sletning",
+      "Cache og midlertidige filer, hver med begrundelsen for at være på listen",
+      "Dubletter og gamle diskbilleder"
+    ]
+  },
+  "de": {
+    "short": "Sehen Sie, was auf Ihren Laufwerken Platz belegt, finden Sie, was sich zu löschen lohnt, und geben Sie Speicher sicher frei.",
+    "description": [
+      "File Size durchsucht Ihre Laufwerke und zeigt, wie viel Platz jeder Ordner und jede Datei belegt – in einer Tabelle, die Sie sortieren und wie im Datei-Explorer aufklappen können. Die Größen wachsen während der Suche und bleiben aktuell, wenn sich Dateien ändern, solange File Size geöffnet ist.",
+      "Unter den Laufwerken zeigen sieben Listen, was sich meist gefahrlos entfernen lässt: Caches und temporäre Dateien, den Papierkorb, seit Monaten unberührte Downloads, Duplikate und Datenträgerabbilder, was Windows nach Updates zurücklässt, ältere Versionen von Tools und SDKs sowie große Dateien, die seit Jahren niemand geöffnet hat. Bei jedem Eintrag steht, warum er dort ist.",
+      "Haken Sie an, was Sie entfernen möchten – aus jeder Liste, jedem Ordner, jedem Laufwerk. Alles Angehakte sammelt sich an einer Stelle mit der Gesamtgröße, und eine Schaltfläche verschiebt es in den Papierkorb. File Size löscht weder Windows selbst noch die Ordner, die Windows braucht, und warnt Sie vor Dateien, die zu installierten Programmen gehören.",
+      "Die letzte Suche jedes Laufwerks wird gespeichert, sodass Ihre Ergebnisse sofort beim Öffnen da sind. Es braucht kein Konto und keine Administratorrechte und sendet nie etwas irgendwohin."
+    ],
+    "features": [
+      "Jeder Ordner und jede Datei Ihrer Laufwerke mit Größe, in einer sortierbaren Tabelle",
+      "Größen füllen sich während der Suche und bleiben aktuell, solange die App geöffnet ist",
+      "Sieben Listen mit dem, was sich zu löschen lohnt, jeder Eintrag mit Begründung",
+      "Findet doppelte Dateien, Byte für Byte geprüft",
+      "Einträge von überall sammeln und in einem Rutsch löschen, mit Bestätigung",
+      "Löscht weder Windows noch die Ordner, die es braucht",
+      "„In File Size öffnen“ im Kontextmenü des Datei-Explorers",
+      "KI-Apps auf Ihrem PC können über einen MCP-Server vorschlagen, was weg kann. Löschen können nur Sie",
+      "Kein Konto, kein Tracking, keine Administratorrechte, und nichts verlässt Ihren PC"
+    ],
+    "keywords": ["Speicherplatz", "Festplattenbelegung", "Speicher", "Ordnergröße", "Aufräumen", "Duplikate", "Platz freigeben"],
+    "captions": [
+      "Ein Laufwerk, auf dem alles, was sich zu löschen lohnt, angehakt und bereit ist",
+      "Caches und temporäre Dateien, jeweils mit dem Grund für den Eintrag",
+      "Doppelte Dateien und alte Datenträgerabbilder"
+    ]
+  },
+  "es": {
+    "short": "Descubre qué ocupa espacio en tus unidades, encuentra lo que merece la pena borrar y libera espacio con seguridad.",
+    "description": [
+      "File Size analiza tus unidades y muestra cuánto espacio ocupa cada carpeta y cada archivo, en una tabla que puedes ordenar y desplegar como en el Explorador de archivos. Los tamaños crecen mientras avanza el análisis y se mantienen al día cuando los archivos cambian mientras File Size está abierto.",
+      "Debajo de las unidades, siete listas muestran lo que normalmente se puede borrar sin problema: cachés y archivos temporales, la Papelera de reciclaje, descargas que no has tocado en meses, duplicados e imágenes de disco, lo que Windows deja tras las actualizaciones, versiones antiguas de herramientas y SDK, y archivos grandes que nadie ha abierto en años. Cada elemento indica por qué está ahí.",
+      "Marca lo que quieras quitar, de cualquier lista, carpeta o unidad. Todo lo que marcas se reúne en un solo lugar, con su total, y un botón lo envía a la Papelera de reciclaje. File Size no borra Windows ni las carpetas que Windows necesita, y te avisa de los archivos que pertenecen a programas instalados.",
+      "Guarda el último análisis de cada unidad, así que se abre con tus resultados al instante. No necesita cuenta ni permisos de administrador, y nunca envía nada a ningún sitio."
+    ],
+    "features": [
+      "Cada carpeta y archivo de tus unidades, con su tamaño, en una tabla ordenable",
+      "Los tamaños se completan durante el análisis y se mantienen al día con la app abierta",
+      "Siete listas de lo que merece la pena borrar, cada elemento con su motivo",
+      "Encuentra archivos duplicados, comprobados byte a byte",
+      "Reúne elementos de cualquier sitio y bórralos de una vez, con confirmación",
+      "No borra Windows ni las carpetas que necesita",
+      "\"Abrir en File Size\" en el menú contextual del Explorador de archivos",
+      "Permite que las apps de IA de tu PC sugieran qué borrar, mediante un servidor MCP. Solo tú puedes borrar",
+      "Sin cuenta, sin seguimiento, sin permisos de administrador y nada sale de tu PC"
+    ],
+    "keywords": ["espacio en disco", "uso del disco", "almacenamiento", "tamaño de carpeta", "limpieza", "duplicados", "liberar espacio"],
+    "captions": [
+      "Una unidad, con lo que merece la pena borrar marcado y listo para borrar",
+      "Cachés y archivos temporales, cada uno con el motivo por el que aparece",
+      "Archivos duplicados e imágenes de disco antiguas"
+    ]
+  },
+  "fi": {
+    "short": "Näe, mikä vie tilaa asemillasi, löydä poistamisen arvoiset tiedostot ja vapauta tilaa turvallisesti.",
+    "description": [
+      "File Size tutkii asemasi ja näyttää, kuinka paljon tilaa jokainen kansio ja tiedosto vie, taulukossa, jota voit lajitella ja avata kuin Resurssienhallintaa. Koot kasvavat tutkimisen edetessä ja pysyvät ajan tasalla, kun tiedostot muuttuvat File Sizen ollessa auki.",
+      "Asemien alla seitsemän luetteloa näyttää, mitä yleensä voi turvallisesti siivota pois: välimuistit ja väliaikaiset tiedostot, roskakorin, kuukausiin koskemattomat lataukset, kaksoiskappaleet ja levykuvat, Windowsin päivitysten jälkeen jättämät tiedostot, työkalujen ja SDK:iden vanhemmat versiot sekä suuret tiedostot, joita kukaan ei ole avannut vuosiin. Jokaisen kohdan kohdalla kerrotaan, miksi se on mukana.",
+      "Valitse poistettavat kohteet mistä tahansa luettelosta, kansiosta tai asemasta. Kaikki valitsemasi kerätään yhteen paikkaan kokonaiskokoineen, ja yksi painike siirtää ne roskakoriin. File Size ei poista itse Windowsia tai sen tarvitsemia kansioita, ja se varoittaa asennettuihin ohjelmiin kuuluvista tiedostoista.",
+      "Se säilyttää kunkin aseman viimeisimmän tutkimuksen, joten tulokset ovat näkyvissä heti avattaessa. Se ei tarvitse tiliä eikä järjestelmänvalvojan oikeuksia, eikä se lähetä mitään minnekään."
+    ],
+    "features": [
+      "Jokainen asemiesi kansio ja tiedosto kokoineen lajiteltavassa taulukossa",
+      "Koot täydentyvät tutkimuksen aikana ja pysyvät ajan tasalla, kun sovellus on auki",
+      "Seitsemän luetteloa poistamisen arvoisista kohteista, jokaisella syynsä",
+      "Löytää kaksoiskappaleet tavu tavulta tarkistettuina",
+      "Kerää kohteita mistä tahansa ja poista ne kerralla vahvistuksen jälkeen",
+      "Ei poista Windowsia tai sen tarvitsemia kansioita",
+      "”Avaa File Sizessa” Resurssienhallinnan pikavalikossa",
+      "Tietokoneesi tekoälysovellukset voivat ehdottaa poistettavaa MCP-palvelimen kautta. Vain sinä voit poistaa",
+      "Ei tiliä, ei seurantaa, ei järjestelmänvalvojan oikeuksia, eikä mitään lähde koneeltasi"
+    ],
+    "keywords": ["levytila", "levyn käyttö", "tallennustila", "kansion koko", "siivous", "kaksoiskappaleet", "vapauta tilaa"],
+    "captions": [
+      "Asema, jolla poistamisen arvoiset kohteet on valittu ja valmiina poistettaviksi",
+      "Välimuistit ja väliaikaiset tiedostot, jokaisella syy luettelossa oloon",
+      "Kaksoiskappaleet ja vanhat levykuvat"
+    ]
+  },
+  "fr": {
+    "short": "Voyez ce qui occupe l'espace de vos lecteurs, trouvez ce qui mérite d'être supprimé et libérez de la place en toute sécurité.",
+    "description": [
+      "File Size analyse vos lecteurs et montre l'espace occupé par chaque dossier et chaque fichier, dans un tableau que vous pouvez trier et déplier comme dans l'Explorateur de fichiers. Les tailles grandissent pendant l'analyse et restent à jour quand les fichiers changent tant que File Size est ouvert.",
+      "Sous les lecteurs, sept listes montrent ce qui peut généralement être supprimé sans risque : caches et fichiers temporaires, la Corbeille, les téléchargements laissés de côté depuis des mois, les doublons et images disque, ce que Windows laisse après les mises à jour, les anciennes versions d'outils et de SDK, et les gros fichiers que personne n'a ouverts depuis des années. Chaque élément indique pourquoi il est là.",
+      "Cochez ce que vous voulez retirer, depuis n'importe quelle liste, n'importe quel dossier ou lecteur. Tout ce que vous cochez est réuni au même endroit, avec son total, et un seul bouton l'envoie à la Corbeille. File Size ne supprime ni Windows lui-même ni les dossiers dont Windows a besoin, et vous avertit pour les fichiers qui appartiennent à des programmes installés.",
+      "Il conserve la dernière analyse de chaque lecteur, et s'ouvre donc directement sur vos résultats. Il ne demande ni compte ni droits d'administrateur, et n'envoie jamais rien nulle part."
+    ],
+    "features": [
+      "Chaque dossier et fichier de vos lecteurs, avec sa taille, dans un tableau triable",
+      "Les tailles se remplissent pendant l'analyse et restent à jour tant que l'app est ouverte",
+      "Sept listes de ce qui mérite d'être supprimé, chaque élément avec sa raison",
+      "Trouve les fichiers en double, vérifiés octet par octet",
+      "Rassemblez des éléments de partout, puis supprimez-les d'un coup, avec confirmation",
+      "Ne supprime ni Windows ni les dossiers dont il a besoin",
+      "« Ouvrir dans File Size » dans le menu contextuel de l'Explorateur de fichiers",
+      "Les apps d'IA de votre PC peuvent suggérer quoi supprimer via un serveur MCP. Vous seul pouvez supprimer",
+      "Pas de compte, pas de suivi, pas de droits d'administrateur, et rien ne quitte votre PC"
+    ],
+    "keywords": ["espace disque", "utilisation du disque", "stockage", "taille de dossier", "nettoyage", "doublons", "libérer de l'espace"],
+    "captions": [
+      "Un lecteur, avec ce qui mérite d'être supprimé coché et prêt à supprimer",
+      "Caches et fichiers temporaires, chacun avec la raison de sa présence",
+      "Fichiers en double et anciennes images disque"
+    ]
+  },
+  "it": {
+    "short": "Scopri cosa occupa spazio nelle tue unità, trova ciò che vale la pena eliminare e libera spazio in sicurezza.",
+    "description": [
+      "File Size analizza le tue unità e mostra quanto spazio occupa ogni cartella e ogni file, in una tabella che puoi ordinare ed espandere come in Esplora file. Le dimensioni crescono durante l'analisi e restano aggiornate quando i file cambiano mentre File Size è aperto.",
+      "Sotto le unità, sette elenchi mostrano ciò che di solito si può eliminare senza problemi: cache e file temporanei, il Cestino, i download non toccati da mesi, duplicati e immagini disco, ciò che Windows lascia dopo gli aggiornamenti, versioni vecchie di strumenti e SDK e file grandi che nessuno apre da anni. Ogni elemento dice perché si trova lì.",
+      "Seleziona ciò che vuoi rimuovere, da qualsiasi elenco, cartella o unità. Tutto ciò che selezioni si raccoglie in un unico posto, con il totale, e un solo pulsante lo sposta nel Cestino. File Size non elimina Windows né le cartelle di cui Windows ha bisogno, e ti avvisa dei file che appartengono a programmi installati.",
+      "Conserva l'ultima analisi di ogni unità, così si apre subito con i tuoi risultati. Non richiede account né diritti di amministratore e non invia mai nulla da nessuna parte."
+    ],
+    "features": [
+      "Ogni cartella e file delle tue unità, con la sua dimensione, in una tabella ordinabile",
+      "Le dimensioni si completano durante l'analisi e restano aggiornate con l'app aperta",
+      "Sette elenchi di ciò che vale la pena eliminare, ogni elemento con il suo motivo",
+      "Trova i file duplicati, verificati byte per byte",
+      "Raccogli elementi da ovunque ed eliminali in una volta, con conferma",
+      "Non elimina Windows né le cartelle di cui ha bisogno",
+      "\"Apri in File Size\" nel menu contestuale di Esplora file",
+      "Le app di IA del tuo PC possono suggerire cosa eliminare tramite un server MCP. Solo tu puoi eliminare",
+      "Nessun account, nessun tracciamento, nessun diritto di amministratore e nulla lascia il tuo PC"
+    ],
+    "keywords": ["spazio su disco", "uso del disco", "archiviazione", "dimensione cartella", "pulizia", "duplicati", "liberare spazio"],
+    "captions": [
+      "Un'unità, con ciò che vale la pena eliminare selezionato e pronto da eliminare",
+      "Cache e file temporanei, ognuno con il motivo per cui è elencato",
+      "File duplicati e vecchie immagini disco"
+    ]
+  },
+  "ja": {
+    "short": "ドライブの容量を何が使っているかを確認し、削除してよいものを見つけて、安全に空き容量を増やします。",
+    "description": [
+      "File Size はドライブをスキャンし、すべてのフォルダーとファイルが使っている容量を、エクスプローラーのように並べ替えたり展開したりできる表で表示します。サイズはスキャン中に増えていき、File Size を開いている間はファイルの変更に合わせて最新の状態に保たれます。",
+      "ドライブの下にある 7 つのリストには、通常は安全に片付けられるものが表示されます。キャッシュと一時ファイル、ごみ箱、何か月も触れていないダウンロード、重複ファイルとディスク イメージ、更新後に Windows が残したもの、ツールや SDK の古いバージョン、何年も開かれていない大きなファイルです。各項目には、そこにある理由が表示されます。",
+      "削除したいものを、どのリスト、フォルダー、ドライブからでもチェックできます。チェックしたものは合計とともに 1 か所に集まり、ボタン 1 つでごみ箱に移動できます。File Size は Windows 本体や Windows が必要とするフォルダーを削除せず、インストール済みのプログラムに属するファイルについては警告します。",
+      "各ドライブの前回のスキャン結果を保存するため、開いた瞬間に結果が表示されます。アカウントも管理者権限も不要で、どこにもデータを送信しません。"
+    ],
+    "features": [
+      "ドライブ上のすべてのフォルダーとファイルのサイズを、並べ替え可能な表で表示",
+      "サイズはスキャン中に埋まっていき、アプリを開いている間は常に最新",
+      "削除してよいものの 7 つのリスト。各項目に理由を表示",
+      "重複ファイルをバイト単位で確認して検出",
+      "どこからでも項目を集めて、確認のうえ一度に削除",
+      "Windows や Windows が必要とするフォルダーは削除しません",
+      "エクスプローラーの右クリック メニューに「File Size で開く」",
+      "PC 上の AI アプリが MCP サーバー経由で削除候補を提案。削除できるのはあなただけ",
+      "アカウント不要、追跡なし、管理者権限不要。データは PC の外に出ません"
+    ],
+    "keywords": ["ディスク容量", "ディスク使用量", "ストレージ", "フォルダー サイズ", "クリーンアップ", "重複ファイル", "空き容量"],
+    "captions": [
+      "削除してよいものがチェックされ、削除の準備ができたドライブ",
+      "キャッシュと一時ファイル。それぞれに表示される理由つき",
+      "重複ファイルと古いディスク イメージ"
+    ]
+  },
+  "ko": {
+    "short": "드라이브 공간을 무엇이 차지하는지 보고, 삭제해도 될 것을 찾아 안전하게 공간을 확보하세요.",
+    "description": [
+      "File Size는 드라이브를 검사하여 모든 폴더와 파일이 차지하는 공간을 파일 탐색기처럼 정렬하고 펼칠 수 있는 표로 보여 줍니다. 크기는 검사가 진행되는 동안 늘어나며, File Size가 열려 있는 동안 파일이 바뀌면 최신 상태로 유지됩니다.",
+      "드라이브 아래의 일곱 가지 목록은 보통 안전하게 정리할 수 있는 항목을 보여 줍니다. 캐시 및 임시 파일, 휴지통, 몇 달 동안 손대지 않은 다운로드, 중복 파일 및 디스크 이미지, 업데이트 후 Windows가 남긴 파일, 도구와 SDK의 이전 버전, 몇 년 동안 아무도 열지 않은 큰 파일입니다. 각 항목에는 목록에 있는 이유가 표시됩니다.",
+      "어떤 목록, 폴더, 드라이브에서든 제거할 항목을 선택하세요. 선택한 모든 항목은 합계와 함께 한곳에 모이고, 버튼 하나로 휴지통으로 보낼 수 있습니다. File Size는 Windows 자체나 Windows에 필요한 폴더는 삭제하지 않으며, 설치된 프로그램에 속한 파일에 대해서는 경고합니다.",
+      "각 드라이브의 마지막 검사 결과를 보관하므로 열자마자 결과가 표시됩니다. 계정이나 관리자 권한이 필요 없으며, 어떤 데이터도 외부로 보내지 않습니다."
+    ],
+    "features": [
+      "드라이브의 모든 폴더와 파일 크기를 정렬 가능한 표로 표시",
+      "검사 중에 크기가 채워지고 앱이 열려 있는 동안 최신 상태 유지",
+      "삭제해도 될 항목의 일곱 가지 목록, 항목마다 이유 표시",
+      "바이트 단위로 확인하여 중복 파일 찾기",
+      "어디서든 항목을 모아 확인 후 한 번에 삭제",
+      "Windows와 Windows에 필요한 폴더는 삭제하지 않음",
+      "파일 탐색기 오른쪽 클릭 메뉴에 'File Size에서 열기'",
+      "PC의 AI 앱이 MCP 서버를 통해 삭제할 항목을 제안. 삭제는 사용자만 가능",
+      "계정, 추적, 관리자 권한 없음. 어떤 데이터도 PC 밖으로 나가지 않음"
+    ],
+    "keywords": ["디스크 공간", "디스크 사용량", "저장 공간", "폴더 크기", "정리", "중복 파일", "공간 확보"],
+    "captions": [
+      "삭제해도 될 항목이 선택되어 삭제할 준비가 된 드라이브",
+      "캐시 및 임시 파일, 각각 목록에 있는 이유 표시",
+      "중복 파일과 오래된 디스크 이미지"
+    ]
+  },
+  "nb": {
+    "short": "Se hva som tar plass på stasjonene dine, finn det som er verdt å slette, og frigjør plass på en trygg måte.",
+    "description": [
+      "File Size skanner stasjonene dine og viser hvor mye plass hver mappe og fil tar, i en tabell du kan sortere og åpne som i Filutforsker. Størrelsene vokser mens skanningen pågår, og holdes oppdatert når filer endres mens File Size er åpen.",
+      "Under stasjonene viser sju lister det som vanligvis trygt kan ryddes bort: hurtigbuffer og midlertidige filer, papirkurven, nedlastinger du ikke har rørt på flere måneder, duplikater og diskbilder, det Windows etterlater seg etter oppdateringer, eldre versjoner av verktøy og SDK-er, og store filer ingen har åpnet på årevis. Hvert element forteller hvorfor det er der.",
+      "Kryss av for det du vil fjerne, fra hvilken som helst liste, mappe eller stasjon. Alt du krysser av, samles på ett sted med totalstørrelse, og én knapp sender det til papirkurven. File Size sletter ikke selve Windows eller mappene Windows trenger, og advarer deg om filer som hører til installerte programmer.",
+      "Den tar vare på den siste skanningen av hver stasjon, så den åpner med resultatene dine med en gang. Den trenger ingen konto og ingen administratorrettigheter, og den sender aldri noe noe sted."
+    ],
+    "features": [
+      "Alle mapper og filer på stasjonene dine med størrelse, i en sorterbar tabell",
+      "Størrelsene fylles inn under skanningen og holdes oppdatert mens appen er åpen",
+      "Sju lister over det som er verdt å slette, hvert element med begrunnelse",
+      "Finner dupliserte filer, kontrollert byte for byte",
+      "Samle elementer fra hvor som helst, og slett dem på én gang, med bekreftelse",
+      "Sletter ikke Windows eller mappene det trenger",
+      "«Åpne i File Size» på høyreklikkmenyen i Filutforsker",
+      "Lar AI-apper på PC-en foreslå hva som kan slettes, via en MCP-server. Bare du kan slette",
+      "Ingen konto, ingen sporing, ingen administratorrettigheter, og ingenting forlater PC-en"
+    ],
+    "keywords": ["diskplass", "diskbruk", "lagring", "mappestørrelse", "opprydding", "duplikater", "frigjør plass"],
+    "captions": [
+      "En stasjon der det som er verdt å slette, er krysset av og klart til sletting",
+      "Hurtigbuffer og midlertidige filer, hver med grunnen til at den er på listen",
+      "Dupliserte filer og gamle diskbilder"
+    ]
+  },
+  "nl": {
+    "short": "Zie wat de ruimte op je schijven inneemt, vind wat het verwijderen waard is en maak veilig ruimte vrij.",
+    "description": [
+      "File Size scant je schijven en laat zien hoeveel ruimte elke map en elk bestand inneemt, in een tabel die je kunt sorteren en openklappen zoals in Verkenner. De groottes groeien tijdens het scannen en blijven bijgewerkt wanneer bestanden veranderen terwijl File Size open is.",
+      "Onder de schijven tonen zeven lijsten wat meestal veilig kan worden opgeruimd: caches en tijdelijke bestanden, de Prullenbak, downloads die je al maanden niet hebt aangeraakt, duplicaten en schijfkopieën, wat Windows na updates achterlaat, oudere versies van tools en SDK's, en grote bestanden die al jaren niemand heeft geopend. Bij elk item staat waarom het erbij staat.",
+      "Vink aan wat je wilt verwijderen, uit elke lijst, map of schijf. Alles wat je aanvinkt komt op één plek samen, met het totaal, en één knop stuurt het naar de Prullenbak. File Size verwijdert Windows zelf niet, en ook niet de mappen die Windows nodig heeft, en waarschuwt je bij bestanden die bij geïnstalleerde programma's horen.",
+      "Het bewaart de laatste scan van elke schijf, zodat het meteen met je resultaten opent. Je hebt geen account en geen beheerdersrechten nodig, en het stuurt nooit iets ergens naartoe."
+    ],
+    "features": [
+      "Elke map en elk bestand op je schijven, met grootte, in een sorteerbare tabel",
+      "Groottes vullen zich tijdens het scannen en blijven actueel zolang de app open is",
+      "Zeven lijsten met wat het verwijderen waard is, elk item met de reden",
+      "Vindt dubbele bestanden, byte voor byte gecontroleerd",
+      "Verzamel items van overal en verwijder ze in één keer, met bevestiging",
+      "Verwijdert Windows niet, en ook niet de mappen die het nodig heeft",
+      "'Openen in File Size' in het rechtsklikmenu van Verkenner",
+      "AI-apps op je pc kunnen via een MCP-server voorstellen wat weg kan. Alleen jij kunt verwijderen",
+      "Geen account, geen tracking, geen beheerdersrechten, en niets verlaat je pc"
+    ],
+    "keywords": ["schijfruimte", "schijfgebruik", "opslag", "mapgrootte", "opruimen", "duplicaten", "ruimte vrijmaken"],
+    "captions": [
+      "Een schijf waarop alles wat het verwijderen waard is, is aangevinkt en klaarstaat",
+      "Caches en tijdelijke bestanden, elk met de reden dat het in de lijst staat",
+      "Dubbele bestanden en oude schijfkopieën"
+    ]
+  },
+  "pl": {
+    "short": "Zobacz, co zajmuje miejsce na dyskach, znajdź to, co warto usunąć, i bezpiecznie zwolnij miejsce.",
+    "description": [
+      "File Size skanuje dyski i pokazuje, ile miejsca zajmuje każdy folder i plik, w tabeli, którą można sortować i rozwijać jak w Eksploratorze plików. Rozmiary rosną w trakcie skanowania i pozostają aktualne, gdy pliki się zmieniają, dopóki File Size jest otwarty.",
+      "Pod dyskami siedem list pokazuje to, co zwykle można bezpiecznie usunąć: pamięć podręczną i pliki tymczasowe, Kosz, pobrane pliki nieruszane od miesięcy, duplikaty i obrazy dysków, to, co Windows zostawia po aktualizacjach, starsze wersje narzędzi i SDK oraz duże pliki, których nikt nie otwierał od lat. Przy każdym elemencie widać, dlaczego się tam znalazł.",
+      "Zaznacz to, co chcesz usunąć, z dowolnej listy, folderu lub dysku. Wszystko, co zaznaczysz, trafia w jedno miejsce wraz z sumą, a jeden przycisk przenosi to do Kosza. File Size nie usuwa samego systemu Windows ani folderów, których Windows potrzebuje, i ostrzega przed plikami należącymi do zainstalowanych programów.",
+      "Zachowuje ostatnie skanowanie każdego dysku, więc od razu otwiera się z wynikami. Nie wymaga konta ani uprawnień administratora i nigdy niczego nigdzie nie wysyła."
+    ],
+    "features": [
+      "Każdy folder i plik na dyskach z rozmiarem, w tabeli z sortowaniem",
+      "Rozmiary uzupełniają się w trakcie skanowania i są aktualne, gdy aplikacja jest otwarta",
+      "Siedem list tego, co warto usunąć, każdy element z powodem",
+      "Znajduje zduplikowane pliki, sprawdzone bajt po bajcie",
+      "Zbieraj elementy z dowolnego miejsca i usuń je za jednym razem, z potwierdzeniem",
+      "Nie usuwa systemu Windows ani potrzebnych mu folderów",
+      "„Otwórz w File Size” w menu kontekstowym Eksploratora plików",
+      "Aplikacje AI na komputerze mogą przez serwer MCP sugerować, co usunąć. Usuwać możesz tylko Ty",
+      "Bez konta, bez śledzenia, bez uprawnień administratora i nic nie opuszcza komputera"
+    ],
+    "keywords": ["miejsce na dysku", "użycie dysku", "pamięć masowa", "rozmiar folderu", "czyszczenie", "duplikaty", "zwolnij miejsce"],
+    "captions": [
+      "Dysk z zaznaczonymi elementami, które warto usunąć, gotowymi do usunięcia",
+      "Pamięć podręczna i pliki tymczasowe, każdy z powodem umieszczenia na liście",
+      "Zduplikowane pliki i stare obrazy dysków"
+    ]
+  },
+  "pt-br": {
+    "short": "Veja o que ocupa espaço nas suas unidades, encontre o que vale a pena excluir e libere espaço com segurança.",
+    "description": [
+      "O File Size analisa suas unidades e mostra quanto espaço cada pasta e cada arquivo ocupam, em uma tabela que você pode ordenar e expandir como no Explorador de Arquivos. Os tamanhos crescem durante a análise e continuam atualizados quando os arquivos mudam enquanto o File Size está aberto.",
+      "Abaixo das unidades, sete listas mostram o que normalmente pode ser removido com segurança: caches e arquivos temporários, a Lixeira, downloads que você não toca há meses, duplicatas e imagens de disco, o que o Windows deixa para trás após atualizações, versões antigas de ferramentas e SDKs e arquivos grandes que ninguém abre há anos. Cada item diz por que está ali.",
+      "Marque o que você quer remover, de qualquer lista, pasta ou unidade. Tudo o que você marca fica reunido em um só lugar, com o total, e um botão envia tudo para a Lixeira. O File Size não exclui o próprio Windows nem as pastas de que o Windows precisa, e avisa sobre arquivos que pertencem a programas instalados.",
+      "Ele guarda a última análise de cada unidade, então abre com seus resultados na hora. Não precisa de conta nem de permissões de administrador e nunca envia nada para lugar nenhum."
+    ],
+    "features": [
+      "Cada pasta e arquivo das suas unidades, com tamanho, em uma tabela ordenável",
+      "Os tamanhos são preenchidos durante a análise e ficam atualizados com o app aberto",
+      "Sete listas do que vale a pena excluir, cada item com seu motivo",
+      "Encontra arquivos duplicados, verificados byte a byte",
+      "Reúna itens de qualquer lugar e exclua tudo de uma vez, com confirmação",
+      "Não exclui o Windows nem as pastas de que ele precisa",
+      "\"Abrir no File Size\" no menu de contexto do Explorador de Arquivos",
+      "Apps de IA no seu PC podem sugerir o que excluir por meio de um servidor MCP. Só você pode excluir",
+      "Sem conta, sem rastreamento, sem permissões de administrador e nada sai do seu PC"
+    ],
+    "keywords": ["espaço em disco", "uso do disco", "armazenamento", "tamanho de pasta", "limpeza", "duplicatas", "liberar espaço"],
+    "captions": [
+      "Uma unidade com o que vale a pena excluir marcado e pronto para excluir",
+      "Caches e arquivos temporários, cada um com o motivo de estar na lista",
+      "Arquivos duplicados e imagens de disco antigas"
+    ]
+  },
+  "pt-pt": {
+    "short": "Veja o que ocupa espaço nas suas unidades, encontre o que vale a pena eliminar e liberte espaço em segurança.",
+    "description": [
+      "O File Size analisa as suas unidades e mostra quanto espaço ocupa cada pasta e cada ficheiro, numa tabela que pode ordenar e expandir como no Explorador de Ficheiros. Os tamanhos crescem durante a análise e mantêm-se atualizados quando os ficheiros mudam enquanto o File Size está aberto.",
+      "Por baixo das unidades, sete listas mostram o que normalmente pode ser removido em segurança: caches e ficheiros temporários, a Reciclagem, transferências em que não toca há meses, duplicados e imagens de disco, o que o Windows deixa para trás após atualizações, versões antigas de ferramentas e SDKs e ficheiros grandes que ninguém abre há anos. Cada item indica porque está ali.",
+      "Assinale o que pretende remover, a partir de qualquer lista, pasta ou unidade. Tudo o que assinala fica reunido num só lugar, com o total, e um botão envia-o para a Reciclagem. O File Size não elimina o próprio Windows nem as pastas de que o Windows precisa, e avisa-o sobre ficheiros que pertencem a programas instalados.",
+      "Guarda a última análise de cada unidade, por isso abre logo com os seus resultados. Não precisa de conta nem de permissões de administrador e nunca envia nada para lado nenhum."
+    ],
+    "features": [
+      "Cada pasta e ficheiro das suas unidades, com tamanho, numa tabela ordenável",
+      "Os tamanhos são preenchidos durante a análise e mantêm-se atuais com a aplicação aberta",
+      "Sete listas do que vale a pena eliminar, cada item com o seu motivo",
+      "Encontra ficheiros duplicados, verificados byte a byte",
+      "Reúna itens de qualquer lado e elimine-os de uma vez, com confirmação",
+      "Não elimina o Windows nem as pastas de que precisa",
+      "\"Abrir no File Size\" no menu de contexto do Explorador de Ficheiros",
+      "As aplicações de IA do seu PC podem sugerir o que eliminar através de um servidor MCP. Só o utilizador pode eliminar",
+      "Sem conta, sem rastreio, sem permissões de administrador e nada sai do seu PC"
+    ],
+    "keywords": ["espaço em disco", "utilização do disco", "armazenamento", "tamanho da pasta", "limpeza", "duplicados", "libertar espaço"],
+    "captions": [
+      "Uma unidade com o que vale a pena eliminar assinalado e pronto a eliminar",
+      "Caches e ficheiros temporários, cada um com o motivo de estar na lista",
+      "Ficheiros duplicados e imagens de disco antigas"
+    ]
+  },
+  "ru": {
+    "short": "Узнайте, что занимает место на дисках, найдите то, что стоит удалить, и безопасно освободите место.",
+    "description": [
+      "File Size сканирует диски и показывает, сколько места занимает каждая папка и каждый файл, в таблице, которую можно сортировать и раскрывать, как в Проводнике. Размеры растут по ходу сканирования и остаются актуальными при изменении файлов, пока File Size открыт.",
+      "Под дисками семь списков показывают то, что обычно можно безопасно удалить: кэш и временные файлы, корзину, загрузки, к которым вы не прикасались месяцами, дубликаты и образы дисков, то, что Windows оставляет после обновлений, старые версии инструментов и SDK, а также большие файлы, которые никто не открывал годами. У каждого элемента указано, почему он в списке.",
+      "Отметьте то, что хотите удалить, в любом списке, папке или на любом диске. Всё отмеченное собирается в одном месте с общим размером, и одна кнопка отправляет это в корзину. File Size не удаляет саму Windows и нужные ей папки и предупреждает о файлах, принадлежащих установленным программам.",
+      "Приложение сохраняет последнее сканирование каждого диска, поэтому сразу открывается с вашими результатами. Ему не нужны учётная запись и права администратора, и оно никогда ничего никуда не отправляет."
+    ],
+    "features": [
+      "Все папки и файлы на дисках с размерами в сортируемой таблице",
+      "Размеры заполняются во время сканирования и остаются актуальными, пока приложение открыто",
+      "Семь списков того, что стоит удалить, у каждого элемента — причина",
+      "Находит дубликаты файлов с побайтовой проверкой",
+      "Собирайте элементы откуда угодно и удаляйте их за один раз, с подтверждением",
+      "Не удаляет Windows и нужные ей папки",
+      "«Открыть в File Size» в контекстном меню Проводника",
+      "ИИ-приложения на ПК могут предлагать, что удалить, через MCP-сервер. Удалять можете только вы",
+      "Без учётной записи, без отслеживания, без прав администратора, и ничего не покидает ваш ПК"
+    ],
+    "keywords": ["место на диске", "использование диска", "хранилище", "размер папки", "очистка", "дубликаты", "освободить место"],
+    "captions": [
+      "Диск, на котором отмечено и готово к удалению всё, что стоит удалить",
+      "Кэш и временные файлы, у каждого — причина попадания в список",
+      "Дубликаты файлов и старые образы дисков"
+    ]
+  },
+  "sv": {
+    "short": "Se vad som tar plats på dina enheter, hitta det som är värt att ta bort och frigör utrymme på ett säkert sätt.",
+    "description": [
+      "File Size söker igenom dina enheter och visar hur mycket plats varje mapp och fil tar, i en tabell som du kan sortera och fälla ut som i Utforskaren. Storlekarna växer medan genomsökningen pågår och hålls uppdaterade när filer ändras medan File Size är öppet.",
+      "Under enheterna visar sju listor det som oftast går att rensa bort utan risk: cacheminnen och tillfälliga filer, Papperskorgen, hämtade filer du inte rört på flera månader, dubbletter och diskavbildningar, det Windows lämnar kvar efter uppdateringar, äldre versioner av verktyg och SDK:er och stora filer som ingen har öppnat på flera år. Vid varje objekt står det varför det finns med.",
+      "Markera det du vill ta bort, från vilken lista, mapp eller enhet som helst. Allt du markerar samlas på ett ställe med totalstorleken, och en knapp flyttar det till Papperskorgen. File Size tar inte bort själva Windows eller de mappar Windows behöver, och varnar dig för filer som hör till installerade program.",
+      "Den sparar den senaste genomsökningen av varje enhet, så den öppnas med dina resultat direkt. Den behöver inget konto och inga administratörsbehörigheter, och den skickar aldrig något någonstans."
+    ],
+    "features": [
+      "Varje mapp och fil på dina enheter, med storlek, i en sorterbar tabell",
+      "Storlekarna fylls i under genomsökningen och hålls aktuella medan appen är öppen",
+      "Sju listor över det som är värt att ta bort, varje objekt med sin anledning",
+      "Hittar dubbletter, kontrollerade byte för byte",
+      "Samla objekt var som helst ifrån och ta bort dem i ett svep, med bekräftelse",
+      "Tar inte bort Windows eller de mappar det behöver",
+      "”Öppna i File Size” på Utforskarens högerklicksmeny",
+      "Låter AI-appar på datorn föreslå vad som kan tas bort, via en MCP-server. Bara du kan ta bort",
+      "Inget konto, ingen spårning, inga administratörsbehörigheter, och inget lämnar din dator"
+    ],
+    "keywords": ["diskutrymme", "diskanvändning", "lagring", "mappstorlek", "rensning", "dubbletter", "frigör utrymme"],
+    "captions": [
+      "En enhet där det som är värt att ta bort är markerat och klart att tas bort",
+      "Cacheminnen och tillfälliga filer, var och en med anledningen till att den finns med",
+      "Dubbletter och gamla diskavbildningar"
+    ]
+  },
+  "tr": {
+    "short": "Sürücülerinizde neyin yer kapladığını görün, silinmeye değer olanı bulun ve güvenle yer açın.",
+    "description": [
+      "File Size sürücülerinizi tarar ve her klasörün ve dosyanın ne kadar yer kapladığını, Dosya Gezgini'ndeki gibi sıralayıp açabileceğiniz bir tabloda gösterir. Boyutlar tarama sürerken büyür ve File Size açıkken dosyalar değiştikçe güncel kalır.",
+      "Sürücülerin altındaki yedi liste genellikle güvenle temizlenebilecekleri gösterir: önbellekler ve geçici dosyalar, Geri Dönüşüm Kutusu, aylardır dokunmadığınız indirmeler, yinelenen dosyalar ve disk görüntüleri, Windows'un güncellemelerden sonra bıraktıkları, araçların ve SDK'ların eski sürümleri ve yıllardır kimsenin açmadığı büyük dosyalar. Her öğe neden orada olduğunu söyler.",
+      "Kaldırmak istediklerinizi herhangi bir listeden, klasörden ya da sürücüden işaretleyin. İşaretlediğiniz her şey toplam boyutuyla tek bir yerde toplanır ve tek bir düğme hepsini Geri Dönüşüm Kutusu'na gönderir. File Size Windows'un kendisini ya da Windows'un ihtiyaç duyduğu klasörleri silmez ve yüklü programlara ait dosyalar için sizi uyarır.",
+      "Her sürücünün son taramasını saklar, böylece sonuçlarınızla hemen açılır. Hesap ya da yönetici izni gerektirmez ve hiçbir yere hiçbir şey göndermez."
+    ],
+    "features": [
+      "Sürücülerinizdeki her klasör ve dosya, boyutuyla, sıralanabilir bir tabloda",
+      "Boyutlar tarama sırasında dolar ve uygulama açıkken güncel kalır",
+      "Silinmeye değer olanların yedi listesi, her öğe nedeniyle birlikte",
+      "Yinelenen dosyaları bayt bayt kontrol ederek bulur",
+      "Öğeleri her yerden toplayın ve onaylayarak tek seferde silin",
+      "Windows'u ya da ihtiyaç duyduğu klasörleri silmez",
+      "Dosya Gezgini'nin sağ tık menüsünde \"File Size'da aç\"",
+      "Bilgisayarınızdaki yapay zekâ uygulamaları bir MCP sunucusu üzerinden silinecekleri önerebilir. Yalnızca siz silebilirsiniz",
+      "Hesap yok, izleme yok, yönetici izni yok ve hiçbir şey bilgisayarınızdan çıkmaz"
+    ],
+    "keywords": ["disk alanı", "disk kullanımı", "depolama", "klasör boyutu", "temizlik", "yinelenen dosyalar", "yer açma"],
+    "captions": [
+      "Silinmeye değer olanların işaretlendiği ve silinmeye hazır olduğu bir sürücü",
+      "Önbellekler ve geçici dosyalar, her biri listede olma nedeniyle",
+      "Yinelenen dosyalar ve eski disk görüntüleri"
+    ]
+  },
+  "zh-hans": {
+    "short": "查看驱动器空间被什么占用，找出值得删除的内容，安全地释放空间。",
+    "description": [
+      "File Size 会扫描你的驱动器，并在一个可以像文件资源管理器那样排序和展开的表格中，显示每个文件夹和文件占用的空间。扫描进行时大小会不断增长；File Size 打开期间，文件发生变化时也会保持最新。",
+      "驱动器下方的七个列表显示通常可以安全清理的内容：缓存和临时文件、回收站、几个月没碰过的下载、重复文件和磁盘映像、Windows 更新后留下的文件、工具和 SDK 的旧版本，以及多年无人打开的大文件。每一项都会说明它为什么在列表中。",
+      "你可以从任何列表、文件夹或驱动器中勾选要删除的内容。勾选的所有项目会连同总大小汇集到一处，一个按钮即可将它们移到回收站。File Size 不会删除 Windows 本身或 Windows 需要的文件夹，并会就属于已安装程序的文件向你发出提醒。",
+      "它会保存每个驱动器的上一次扫描结果，因此打开后立即显示结果。无需账户，无需管理员权限，也从不向任何地方发送任何内容。"
+    ],
+    "features": [
+      "驱动器上的每个文件夹和文件及其大小，显示在可排序的表格中",
+      "扫描期间逐步填入大小，应用打开期间保持最新",
+      "七个值得删除的内容列表，每一项都附有原因",
+      "逐字节核对，找出重复文件",
+      "从任何地方收集项目，确认后一次性删除",
+      "不会删除 Windows 或它需要的文件夹",
+      "文件资源管理器右键菜单中的“在 File Size 中打开”",
+      "电脑上的 AI 应用可通过 MCP 服务器建议删除哪些内容。只有你能删除",
+      "无需账户，无跟踪，无需管理员权限，任何内容都不会离开你的电脑"
+    ],
+    "keywords": ["磁盘空间", "磁盘使用", "存储", "文件夹大小", "清理", "重复文件", "释放空间"],
+    "captions": [
+      "一个驱动器，值得删除的内容已勾选，准备删除",
+      "缓存和临时文件，每一项都附有列入原因",
+      "重复文件和旧磁盘映像"
+    ]
+  },
+  "zh-hant": {
+    "short": "查看磁碟機空間被什麼佔用，找出值得刪除的內容，安全地釋放空間。",
+    "description": [
+      "File Size 會掃描你的磁碟機，並在一個可以像檔案總管那樣排序和展開的表格中，顯示每個資料夾和檔案佔用的空間。掃描進行時大小會不斷增加；File Size 開啟期間，檔案有變動時也會保持最新。",
+      "磁碟機下方的七個清單會顯示通常可以安全清理的內容：快取和暫存檔案、資源回收筒、好幾個月沒動過的下載、重複檔案和磁碟映像、Windows 更新後留下的檔案、工具和 SDK 的舊版本，以及多年無人開啟的大型檔案。每個項目都會說明它為什麼在清單中。",
+      "你可以從任何清單、資料夾或磁碟機勾選要移除的內容。勾選的所有項目會連同總大小集中在一處，一個按鈕即可將它們移到資源回收筒。File Size 不會刪除 Windows 本身或 Windows 需要的資料夾，並會針對屬於已安裝程式的檔案提醒你。",
+      "它會保留每個磁碟機的上一次掃描結果，因此開啟後立即顯示結果。不需要帳戶，不需要系統管理員權限，也從不將任何內容傳送到任何地方。"
+    ],
+    "features": [
+      "磁碟機上的每個資料夾和檔案及其大小，顯示在可排序的表格中",
+      "掃描期間逐步填入大小，應用程式開啟期間保持最新",
+      "七個值得刪除的內容清單，每個項目都附有原因",
+      "逐位元組比對，找出重複檔案",
+      "從任何地方收集項目，確認後一次刪除",
+      "不會刪除 Windows 或它需要的資料夾",
+      "檔案總管右鍵選單中的「在 File Size 中開啟」",
+      "電腦上的 AI 應用程式可透過 MCP 伺服器建議刪除哪些內容。只有你能刪除",
+      "不需要帳戶、不追蹤、不需要系統管理員權限，任何內容都不會離開你的電腦"
+    ],
+    "keywords": ["磁碟空間", "磁碟使用量", "儲存空間", "資料夾大小", "清理", "重複檔案", "釋放空間"],
+    "captions": [
+      "一個磁碟機，值得刪除的內容已勾選，準備刪除",
+      "快取和暫存檔案，每個項目都附有列入原因",
+      "重複檔案和舊磁碟映像"
+    ]
+  }
+}

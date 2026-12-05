@@ -1,0 +1,41 @@
+namespace FileSize
+{
+    /// One line of a table: a folder, a file, a file type, or the "more"
+    /// line under a long folder. Everything is text ready to show; the
+    /// numbers behind it stay on the C++ side.
+    [Microsoft.UI.Xaml.Data.Bindable]
+    runtimeclass Row : Microsoft.UI.Xaml.Data.INotifyPropertyChanged, Windows.Foundation.IStringable
+    {
+        String Name{ get; };
+        String Glyph{ get; };
+        Microsoft.UI.Xaml.Thickness Indent{ get; };
+        String ExpanderGlyph{ get; };
+        Double ExpanderOpacity{ get; };
+        String OnDisk{ get; };
+        String Size{ get; };
+        Double Share{ get; };
+        String ShareText{ get; };
+        Double ShareOpacity{ get; };
+        String Files{ get; };
+        String Folders{ get; };
+        String Modified{ get; };
+        String Detail{ get; };
+        /// Why a selected item is worth deleting, when an AI app said.
+        String Note{ get; };
+        Microsoft.UI.Xaml.Visibility NoteVisibility{ get; };
+        /// Two columns for the name when there is no note beside it.
+        Int32 NameSpan{ get; };
+        /// Shown where there is no note: the folder an item is in.
+        Microsoft.UI.Xaml.Visibility DetailVisibility{ get; };
+        /// The whole story, as a tooltip: the note's long form, and where.
+        String Hint{ get; };
+        /// A heading of the Selected pane's groups, and its Clear.
+        Microsoft.UI.Xaml.Visibility GroupVisibility{ get; };
+        Microsoft.UI.Xaml.Visibility ActionVisibility{ get; };
+        Double TextOpacity{ get; };
+        /// Ticked: in the selection. Set by its tick box, and by the app.
+        Boolean Ticked;
+        /// Only files and folders have a tick box.
+        Microsoft.UI.Xaml.Visibility TickVisibility{ get; };
+    }
+}
